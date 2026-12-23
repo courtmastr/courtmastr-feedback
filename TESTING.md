@@ -11,7 +11,7 @@ The test site holds three made-up badminton clubs. Several people can test at on
 - Use a laptop (about 1440 wide) and a phone browser (about 390 wide).
 - Start the name of everything you create with `QA-`, and delete it when you finish.
 - Leave tournaments you did not create in place, unless a step says otherwise.
-- Use made-up names and `example.com` emails only. The one exception is signing up as a new user (section 5), which needs an inbox you can open.
+- Use made-up names and `example.com` emails only. The one exception is signing up as a new user (see section 5), which needs an inbox you can open.
 
 **These are not bugs:**
 
@@ -62,110 +62,89 @@ You will be told which login is yours.
 | `summit-checkin` | summit.checkin@example.com | Checks players in, Summit's live tournament |
 | `outsider` | tester.outsider@example.com | Signed in, but belongs to no club |
 
-## 4. Test flows
+## 4. Test plan
 
-Run these in order. Record pass or fail for each one, on laptop and on phone.
-In page addresses, `<id>` is the tournament ID shown in the address bar when you open a tournament.
+Test in rounds, in this order. Finish a round before you start the next one, so that big problems are found early.
 
-| Flow | Login | Steps | What should happen |
+| Round | What to do | Who | Time |
 |---|---|---|---|
-| 1. Sign in | yours | Sign in, sign out, sign in again. | You see only your own club. `outsider` sees no clubs. |
-| 2. Create a tournament | owner or organizer | Create `QA-<date>-<initials>`. Add MS, WS, MD and XD. Set courts and dates. | It saves and shows under your club only. You can edit it. |
-| 3. Add players | organizer | Add at least 8 entries per event, by hand and by import. Try a duplicate and a bad email. Approve some and withdraw one. | Counts are right. Duplicates and bad emails are refused with a clear message. |
-| 4. Self registration | signed out, then `outsider` | Open your tournament's registration link and register. | The entry waits for the organizer's approval. |
-| 5. Check-in | check-in login, then check-in PIN | Check players in at the desk, at `/tournaments/<id>/checkin-access` with the PIN, and on the self check-in page. Undo one. | Status changes everywhere. The history shows who did what. |
-| 6. Draws | organizer | Seed the entries. Make a knockout draw, a pool draw and a round robin. Remake one before play starts. | Draws are correct, byes are in the right places, and nobody appears twice. |
-| 7. Schedule | organizer | Open the planner. Schedule automatically, then move a match. | Nobody is on two courts at once. Players get rest between matches. |
-| 8. Match control | organizer | Start the tournament. Call matches to courts, start them, delay one and move one. | Courts fill in order. If "Call next" is greyed out, it says why. |
-| 9. Score a match | a scorer login | Score a match point by point to the end. Correct a wrong point. Try an impossible score. | Games go to 21, win by 2, with a cap of 30. The winner moves on. |
-| 10. Score with a PIN | scorekeeper PIN, on a phone | Open `/tournaments/<id>/scoring-access` or scan the court QR code. Enter the PIN and score a match. Try one wrong PIN. | You can score without an account. The wrong PIN is refused. |
-| 11. Two scorers, one match | `summit-scorer` and `summit-scorer2` | Open the same match. Both add a point within a second. | One point is saved. The other person is told and sees the new score. Nothing is lost silently. |
-| 12. Pools to knockout | organizer | Finish all pool matches and move to the knockout. | Standings and tie-breaks are right. The right players go through. |
-| 13. Public pages | signed out | Open a live tournament's public page. Look at schedule, bracket and standings. | Easy to read, no sideways scrolling, and no emails or phone numbers. |
-| 14. Displays | organizer | Open Overlays. Show a court, the board and the ticker on a second screen. | They show the live match and update without a reload. |
-| 15. Finish | organizer | Finish every match. Open results and reports, then archive the tournament. | Champions are right. The tournament leaves the active list. |
-| 16. Permissions | each role | Try what your role should not do. See section 6. | Refused, with no private data flashing on screen. |
-| 17. Password | your QA lead only | Try changing a password to one with 7 characters. | Refused. **Do not save a new password on a shared test login.** |
+| 1. Quick check | Sign in with your login. Open a live tournament, a draw and a public page on a laptop and on a phone. Stop and tell your QA lead if this fails. | everyone | 30 minutes |
+| 2. Journeys | All [end-to-end journeys](test-cases/00-journeys.md). | in pairs | 1 to 2 days |
+| 3. Main features | Every P1 case in the feature files below. | one area each | 2 to 3 days |
+| 4. Everything else | Every P2 and P3 case, and the [device, connection and edge cases](test-cases/12-devices-and-edge-cases.md). | one area each, not the area you did in round 3 | 3 to 4 days |
+| 5. Tournament day | Journey F again, with the whole team together. Then one hour each of free exploring. | everyone | half a day |
+| 6. Retest | Every bug marked `fixed-on-staging`, and the journeys once more. | the person who found the bug | as fixes arrive |
 
-## 5. New user: from sign-up to a finished tournament
+The times are a guess for a team of 4 to 6 people. Tell us if they are wrong.
 
-**This is the most important journey to test.** Do it as if you had never seen CourtMastr, and report anything confusing, even if it works.
+**Feature files**
 
-It needs two people: a **new user**, and a **club owner** (`lakeside-owner`, `riverside-owner` or `summit-owner`).
-
-The new user signs up with an email inbox they own, because a code is sent to it. Use a work or spare address, not one of the shared logins.
-Never post that address in a bug report. Write "new user" as the login name instead.
-
-Only a limited number of sign-up emails can be sent each day, so create one account per tester, not many.
-
-### Part A: sign up
-
-| ID | Who | Steps | What should happen |
-|---|---|---|---|
-| N1 | new user | Open the [sign-up page](https://d29e0184zifyr7.cloudfront.net/register). Try a 7-character password, two passwords that do not match, and leaving the terms unticked. | You cannot continue, and it is clear why. |
-| N2 | new user | Fill it in correctly. Enter one wrong code, then the code from your email. | The wrong code is refused. The right one signs you in. |
-| N3 | new user | Look around before anyone adds you to a club. Try to create a tournament. | You see no club data and cannot create one yet. **This is expected.** Is it clear what to do next? If not, report it. |
-
-### Part B: join a club
-
-A new user can create tournaments only after a club adds them.
-
-| ID | Who | Steps | What should happen |
-|---|---|---|---|
-| N4 | club owner | Open **Organization**, then the **Staff** tab. Choose **Add staff**, enter the new user's email, pick **Organizer** and save. | The new user is in the staff list. |
-| N5 | new user | Sign out and sign in again. | You see that club, and only that club. You can now create a tournament. |
-| N6 | club owner, and a second new user | This time, add the email **before** that person signs up. Then they sign up with the same email. | The owner sees a pending invite. The person joins the club when they first sign in. |
-
-### Part C: run your own tournament
-
-Everything here is done by the **new user**, without help from the owner.
-
-| ID | Steps | What should happen |
+| File | What it covers | Cases |
 |---|---|---|
-| N7 | Create `QA-<date>-<initials>-new` with one singles and one doubles event. Set the courts and dates. | It saves and appears under your club. |
-| N8 | Add 8 players to the singles and 4 teams to the doubles. Approve them and check them in. | The counts are right. |
-| N9 | Make the draws and the schedule. | Draws are correct, and nobody is on two courts at once. |
-| N10 | Start the tournament, call matches to courts, and score every match to the end. | Winners move on, and you always know what to do next. |
-| N11 | Open the public page signed out, on a phone, while a match is being played. | Scores, bracket and schedule are right. |
-| N12 | Finish the tournament. Check the champions and the results. | The results match what you scored. |
+| 00 | [End-to-end journeys](test-cases/00-journeys.md): new player, new organizer, new scorer, check-in, pools and knockout, full tournament day | 39 |
+| 01 | [Accounts and sign-in](test-cases/01-accounts.md): sign up, sign in and sign out, staying signed in and protected pages, account with no club, account page: details, password and language, alerts and the notification bell, delete an account | 47 |
+| 02 | [Clubs and roles](test-cases/02-clubs-and-roles.md): club dashboard and tournament list, organization page: profile, organization page: branding and sponsors, organization page: staff, organization page: sponsors and tournaments, public club page, what each role sees | 64 |
+| 03 | [Tournament setup](test-cases/03-tournament-setup.md): tournament list, create a tournament (4 steps), dashboard and Setup Checklist, settings: General, settings: Scoring and ranking, settings: Registration, settings: Logo and sponsors | 73 |
+| 04 | [Players and registration](test-cases/04-players-and-registration.md): player self-registration, adding players and entries by hand, import from a file, approve, reject, withdraw and reinstate, change an entry, search, filters and counts, participants page | 52 |
+| 05 | [Check-in](test-cases/05-check-in.md): front desk: Rapid, doubles partners, front desk: Bulk, check-in from Registrations, history and a new day, volunteer with a PIN, kiosk | 39 |
+| 06 | [Draws and schedule](test-cases/06-draws-and-schedule.md): seeding, single elimination and byes, double elimination and round robin, making a draw again, pools and standings, from pools to the knockout, looking at a draw | 66 |
+| 07 | [Match control](test-cases/07-match-control.md): ready queue, putting a match on court, calling matches, blocked matches, auto-assign and hold, results from Match Control, maintenance, alerts and access | 38 |
+| 08 | [Scoring](test-cases/08-scoring.md): getting in to score, scorekeeper PIN, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 71 |
+| 09 | [Public pages and displays](test-cases/09-public-pages-and-displays.md): tournament page: open and header, tournament page: divisions and tabs, tournament page: search and sharing, tournament page: live updates and privacy, player lookup, player search and champions, club page and other links, home and information pages | 57 |
+| 10 | [Results and reports](test-cases/10-results-and-reports.md): leaderboard, leaderboard export, reports, results after a correction, audit log and activity, finish, reopen and remove | 25 |
+| 11 | [Leagues](test-cases/11-leagues.md): create a league, players, sessions and attendance, lineup, fixtures and scores, close and reopen a session, season table and access | 33 |
+| 12 | [Devices, connection and edge cases](test-cases/12-devices-and-edge-cases.md): phones, tablets and browsers, slow or lost connection, typing and data, doing things twice, or at the same time, larger tournaments, easy to use for everyone, the bug form inside the app | 35 |
 
-When you finish, delete your tournament. Then the club owner removes the new user in the **Staff** tab, and the new user checks that they can no longer open that club.
+**Priorities:** P1 is a main feature, or a place where data could be lost. P2 is important. P3 is minor.
 
-For the whole journey, note how long it took, where you got stuck, and anything you had to ask someone about.
+**Suggested areas for each person**
 
-### Part D: a brand-new club (optional)
+| Person | Main login | Files |
+|---|---|---|
+| Tester 1 | `lakeside-owner` | 03, 04 |
+| Tester 2 | `summit-organizer` | 06, 07 |
+| Tester 3 | `organizer`, `lakeside-scorer`, scorekeeper PIN | 08 |
+| Tester 4 | `riverside-organizer`, `riverside-checkin` | 05, 11 |
+| Tester 5 | `summit-owner`, `outsider`, a new user | 01, 02 |
+| Tester 6 | `riverside-owner`, signed out | 09, 10, 12 |
 
-New clubs are set up by the CourtMastr team. If you want to test this, ask your QA lead to send us the new user's email and a club name starting with `QA`.
-Once it is ready, the new user should see an empty club that they manage, and can repeat part C there.
+- Many cases say `organizer`. Use your own main login instead, in your own `QA-` tournament, so that two people do not share one login.
+- Keep the exact login when a case is about one club, one role or one named tournament. Agree with your team who uses it, and when.
+- With fewer people, one person takes two rows.
 
-## 6. Permission and privacy checks
+## 5. New users, organizers and scorers
 
-"Refused" means a message or an empty page, with no data from the other club.
-**If one of these fails, use the [private report form](https://github.com/courtmastr/courtmastr-feedback/security/advisories/new), not a public bug.**
+These are the most important tests. They are in the [end-to-end journeys](test-cases/00-journeys.md):
 
-| ID | Login | Try this | What should happen |
-|---|---|---|---|
-| P1 | each owner and organizer | Open Tournaments and the club switcher. | Only your own club and its tournaments. |
-| P2 | `riverside-owner` | Open a Summit tournament address that a Summit tester gives you. | Refused. |
-| P3 | `lakeside-scorer` | Open a Summit live match scoring address and try to score. | Refused. The match does not change. |
-| P4 | `outsider` | Open any club's tournament address. | Refused. |
-| P5 | `summit-owner` | Search players. | Only Summit players. |
-| P6 | `riverside-scorer` | Try settings, courts and staff in the live tournament. | You can score, but not change these. |
-| P7 | `summit-checkin` | Check a player in, then try to score a match. | Check-in works. Scoring is refused. |
-| P8 | `summit-scorer` | Open Summit Masters 2026. | Refused. Volunteers see only their own tournament. |
-| P9 | `summit-owner` | Try to create a new club. | Refused. |
-| P10 | signed out | Open [the draft tournament](https://d29e0184zifyr7.cloudfront.net/t/summit-winter-league-2027). | Not found. |
-| P11 | signed out | Open each club's page (links in section 2). | Only that club's tournaments. |
+- **Journey A:** a new player signs up and enters a tournament
+- **Journey B:** a new organizer signs up, joins a club and runs a whole tournament
+- **Journey C:** a new scorer gets a PIN and scores a match
 
-## 7. Test together
+Signing up needs an email inbox you can open, because a code is sent to it. Use a work or spare address, and never post it in a bug report.
+Only a limited number of sign-up emails can be sent each day, for the whole team. Create one account per tester and use it for every "new user" case. Only the person who tests file 01 needs more than one.
+If a code does not arrive, look in your spam folder. If it is not there, try again the next day before you report it.
 
-| ID | Who | Try this | What should happen |
-|---|---|---|---|
-| G1 | three scorers, one per club | Score your live matches at the same time. | All scores save, with no mix-up between clubs. |
-| G2 | a fourth person | Watch the three public pages during G1. | Scores update within about a minute. |
-| G3 | one scorer | Finish a live match. | The winner moves on and the next match is ready. |
+## 6. How to record your results
 
-## 8. Report a bug
+1. Your QA lead imports [test-cases.csv](test-cases.csv) into Google Sheets or Excel. It has every test case, and columns for the result.
+2. Write one result for each case:
+   - **Pass:** everything in "What should happen" is true.
+   - **Fail:** something is different. Add the bug link.
+   - **Blocked:** you could not start or finish it. Say why.
+   - **Skipped:** you did not run it. Say why.
+3. If a step is not clear, or the app looks different from the test, tell your QA lead. The test may be wrong. We want to know that too.
+4. At the end of each day, the QA lead sends us the number of passes, fails and blocked cases, and the S1 and S2 bugs.
+
+**Tests that need care**
+
+- Tests that type a wrong PIN many times can lock PIN entry for everyone on your network for up to 15 minutes. Do them last, and tell your team first.
+- Do not change the password of a shared login.
+- Tests that change a club's profile, logo or staff must be undone afterwards. Write down the old values first.
+- If a permission or privacy test fails, use the [private report form](https://github.com/courtmastr/courtmastr-feedback/security/advisories/new), not a public bug. This is every case that starts with ROLE, and any case where someone sees or changes something they should not.
+
+**Not part of this test:** the phone app, signing in with Google, paid plans, keys for other systems, and pages for the CourtMastr team.
+
+## 7. Report a bug
 
 [Open a bug report](https://github.com/courtmastr/courtmastr-feedback/issues/new/choose). Use one report per problem, and add a screenshot or recording.
 
@@ -177,3 +156,14 @@ Once it is ready, the new user should see an empty club that they manage, and ca
 | S4 Cosmetic | Layout, spelling or alignment |
 
 Tell your QA lead about S1 problems right away.
+
+## 8. Tell us what you think
+
+Bugs are only half of what we need. When you finish, each tester sends the QA lead short answers to these questions. The QA lead sends them to us together.
+
+1. What was the hardest thing to do? Where did you stop and wonder what to do next?
+2. Could a volunteer who has never seen the app score a match or check in players without help?
+3. Which words or buttons were not clear?
+4. Which page felt slow?
+5. What did you expect to find, but it was not there?
+6. Would you trust this app to run a real tournament with 100 players? If not, what must change first?

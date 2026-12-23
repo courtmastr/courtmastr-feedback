@@ -1,0 +1,1610 @@
+﻿ID,Priority,Area,Feature,Login,Steps,What should happen,"Result (Pass, Fail, Blocked, Skipped)",Bug link,Tester,Date,Device and browser,Notes
+JA-01,P1,End-to-end journeys,Journey A: a new player,new user,"1. Open the sign-up page.
+2. Create an account.
+3. Enter the code from your email.",You are signed in and see your own name. You see no club's private data.,,,,,,
+JA-02,P1,End-to-end journeys,Journey A: a new player,new user,"1. Open the registration link for Riverside New Year Smash 2027 (ask the organizer for it).
+2. Register for one singles event.","You get a clear confirmation, and can see that your entry is waiting for approval.",,,,,,
+JA-03,P1,End-to-end journeys,Journey A: a new player,riverside-organizer,"1. Open the tournament's registrations.
+2. Find the new entry and approve it.",The entry is approved and the count changes.,,,,,,
+JA-04,P1,End-to-end journeys,Journey A: a new player,new user,"1. Refresh the page.
+2. Look for your entry.",The entry shows as approved.,,,,,,
+JA-05,P2,End-to-end journeys,Journey A: a new player,new user,"1. Try to open the tournament's settings, match control and registrations by typing their addresses.","You cannot open them, and no private data appears.",,,,,,
+JA-06,P2,End-to-end journeys,Journey A: a new player,signed out,"1. On a phone, open the tournament's public page.
+2. Find the new player.",The player is easy to find. No email address or phone number is shown.,,,,,,
+JB-01,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Sign up and confirm your email.
+2. Look around and try to create a tournament.","You cannot create one yet. It is clear what to do next. If it is not clear, report it.",,,,,,
+JB-02,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,summit-owner,"1. Open Organization, then the Staff tab.
+2. Choose Add staff.
+3. Enter the new user's email, pick Organizer and save.",The new user is in the staff list as an organizer.,,,,,,
+JB-03,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Sign out and sign in again.
+2. Open Tournaments.",You see Summit Smash Badminton Club and no other club. You can create a tournament.,,,,,,
+JB-04,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Create QA-<date>-<initials>-first with one singles event and one doubles event.
+2. Set the dates and at least 2 courts.",The tournament is saved under your club.,,,,,,
+JB-05,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Add 8 singles players and 4 doubles teams.
+2. Approve them and check them in.",The counts are right: 8 players and 4 teams.,,,,,,
+JB-06,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Make a draw for each event.
+2. Make the schedule and publish it.",Everyone is in the draw once. Nobody is on two courts at the same time.,,,,,,
+JB-07,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Start the tournament.
+2. Call matches to courts.
+3. Score every match to the end.",Winners move to the next round. You always know what to do next.,,,,,,
+JB-08,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,signed out,"1. On a phone, open the public page while a match is being played.","The score, draw and schedule are right within about a minute.",,,,,,
+JB-09,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,"1. Finish the tournament.
+2. Check the champions, the leaderboard and the reports.",They match the results you entered.,,,,,,
+JB-10,P2,End-to-end journeys,Journey B: a new organizer runs a first tournament,new user,1. Delete the tournament.,It disappears from the list and its public page no longer opens.,,,,,,
+JB-11,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,summit-owner,"1. Remove the new user in the Staff tab.
+2. Ask them to sign out, sign in and look for the club.",The new user no longer sees the club or any of its tournaments.,,,,,,
+JC-01,P1,End-to-end journeys,Journey C: a new scorer,summit-organizer,"1. Open the QA- tournament's Settings, then the Access tab.
+2. In the Scorekeeper card, click Generate PIN.
+3. Send the Direct Access Link and the PIN to the new scorer privately.","It is clear what to send, and to whom.",,,,,,
+JC-02,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. On the phone, open the link and type the PIN.",You reach the list of matches without an account and without help.,,,,,,
+JC-03,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. Find the match on your court and start it.
+2. Score the whole match, point by point.
+3. Make one mistake and undo it.",Every tap counts once. The right player wins.,,,,,,
+JC-04,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,1. Go on to the next match on the same court.,"You can find it quickly, without asking the organizer.",,,,,,
+JC-05,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. Type the addresses of the tournament's settings, registrations and match control pages.",You cannot open them. A scorer only scores.,,,,,,
+JC-06,P1,End-to-end journeys,Journey C: a new scorer,summit-organizer,"1. When the scorer has finished, make a new Scorekeeper PIN.
+2. Ask the scorer to refresh and score one more point.","The old PIN no longer works, and the scorer cannot score.",,,,,,
+JD-01,P1,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,"1. Signed out, open the check-in access page.
+2. Enter the PIN.",You reach check-in without an account.,,,,,,
+JD-02,P1,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,"1. Check in 10 players as fast as you can.
+2. Undo one of them.",The count is 9. Nothing is slow or skipped.,,,,,,
+JD-03,P1,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,"1. Two testers check in different players at the same time.
+2. Both refresh.","Both see the same, correct list.",,,,,,
+JD-04,P2,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,1. Try to open scoring and settings.,You cannot.,,,,,,
+JE-01,P1,End-to-end journeys,"Journey E: pools, then a knockout",organizer,"1. Create a QA- tournament with one event that uses pools, then a knockout.
+2. Add 12 players and make the pools.",Every player is in exactly one pool.,,,,,,
+JE-02,P1,End-to-end journeys,"Journey E: pools, then a knockout",organizer,1. Play or enter the results of every pool match.,"After each result, the standings match your own count of wins.",,,,,,
+JE-03,P1,End-to-end journeys,"Journey E: pools, then a knockout",organizer,1. Make two players finish level on wins.,The tie is broken in the order the event's ranking rules show.,,,,,,
+JE-04,P1,End-to-end journeys,"Journey E: pools, then a knockout",organizer,1. Move to the knockout.,The right players go through. Nobody is missing or there twice.,,,,,,
+JE-05,P1,End-to-end journeys,"Journey E: pools, then a knockout",organizer,1. Play the knockout to the end.,"There is one champion, and the public page shows them.",,,,,,
+JF-01,P1,End-to-end journeys,"Journey F: a full tournament day, as a team",summit-organizer,"1. Set everything up, make the draws and publish the schedule before the team starts.",Every event is ready to play.,,,,,,
+JF-02,P1,End-to-end journeys,"Journey F: a full tournament day, as a team",check-in PIN,1. One tester checks players in while the organizer calls matches.,Players who are checked in become available for matches without a delay.,,,,,,
+JF-03,P1,End-to-end journeys,"Journey F: a full tournament day, as a team",scorekeeper PIN,1. Two testers score matches on different courts at the same time.,No score appears on the wrong match.,,,,,,
+JF-04,P1,End-to-end journeys,"Journey F: a full tournament day, as a team",summit-organizer,1. Keep all 4 courts busy for 30 minutes.,Courts free up when a match ends. Nobody is called to two courts.,,,,,,
+JF-05,P2,End-to-end journeys,"Journey F: a full tournament day, as a team",signed out,"1. One tester follows only the public page on a phone, as a parent would.","They can always tell who is playing, where, and what is next.",,,,,,
+JF-06,P2,End-to-end journeys,"Journey F: a full tournament day, as a team",summit-organizer,1. A player leaves in the middle of the day. Record a walkover (a win because the other side cannot play).,The opponent moves on and the rest of the day is not blocked.,,,,,,
+JF-07,P1,End-to-end journeys,"Journey F: a full tournament day, as a team",summit-organizer,1. One scorer entered the wrong winner. Correct the result.,"The draw is right afterwards, and you are told what else changes.",,,,,,
+AUTH-01,P1,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page (Register button).
+2. Fill in Display Name, Email, Password and Confirm Password.
+3. Tick the terms box.
+4. Click Create Account.","The page says ""We sent a confirmation code to"" and your email. A Confirmation code field shows. An email with a code arrives.",,,,,,
+AUTH-02,P1,Accounts and sign-in,Sign up,new user,"1. Do AUTH-01 with a new email.
+2. Type the code from the email.
+3. Click Confirm Account.",You are signed in without typing the password again. The dashboard opens with a greeting and your name.,,,,,,
+AUTH-03,P1,Accounts and sign-in,Sign up,new user,"1. Sign up with a new email.
+2. Type a wrong code, for example 000000.
+3. Click Confirm Account.
+4. Type the right code and click Confirm Account.","The wrong code shows ""That confirmation code is not valid"" and you stay on the code step. The right code then works.",,,,,,
+AUTH-04,P2,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page.
+2. Leave one field empty, or leave the terms box empty.
+3. Look at Create Account.
+4. Repeat for each field.",Create Account stays disabled until every field is valid and the box is ticked.,,,,,,
+AUTH-05,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, type a Password with 7 characters.
+2. Add one more character.","With 7 characters the strength text says ""Too short"" and you cannot create the account. With 8 characters the password is accepted.",,,,,,
+AUTH-06,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, type a Password.
+2. Type a different text in Confirm Password.
+3. Leave the field.","""Passwords do not match"" shows. Create Account is disabled.",,,,,,
+AUTH-07,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, fill in every field correctly, but type only one letter in Display Name.
+2. Add a second letter.",With one letter Create Account is disabled. With two letters it is enabled.,,,,,,
+AUTH-08,P3,Accounts and sign-in,Sign up,signed out,"1. Type 8 small letters as the Password.
+2. Add a capital letter.
+3. Add a number and a symbol.","The strength text goes from ""Weak"" to ""Fair"" to ""Strong"".",,,,,,
+AUTH-09,P3,Accounts and sign-in,Sign up,signed out,"1. Type a password in both password fields.
+2. Click the eye icon.
+3. Click it again.","Both passwords become readable, then hidden again.",,,,,,
+AUTH-10,P1,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page.
+2. Use the email of an account you already confirmed.
+3. Click Create Account.","The message ""This email is already registered"" shows. No second account is made.",,,,,,
+AUTH-11,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, fill in some fields.
+2. Click the Terms of Service link, then the Privacy Policy link.
+3. Go back to the sign-up tab.",Each link opens in a new tab. Your typed text is still on the sign-up page.,,,,,,
+AUTH-12,P2,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page as a person who wants to run a tournament.
+2. Read the blue information box.","The box says to create your account first, then email the address shown with your club name. The email link opens a new message. Do not send it.",,,,,,
+AUTH-13,P2,Accounts and sign-in,Sign up,signed out,"1. Sign up with a spare email, but do not type the code.
+2. Open the sign-in page.
+3. Sign in with that email and password.","You are not signed in. The message ""Confirm your email address before signing in"" shows.",,,,,,
+AUTH-14,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, fill in every field correctly, but type an Email with no @ sign.
+2. Click Create Account.",A message asks for a valid email. No account is made and no code step shows.,,,,,,
+AUTH-15,P1,Accounts and sign-in,Sign in and sign out,new user,"1. Open the sign-in page (Login button).
+2. Type your email and password.
+3. Click Sign In.",You are signed in and the dashboard opens.,,,,,,
+AUTH-16,P1,Accounts and sign-in,Sign in and sign out,organizer,"1. Open the sign-in page.
+2. Sign in.","The Tournaments page opens, not the player dashboard.",,,,,,
+AUTH-17,P1,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
+2. Type your new user email and a wrong password.
+3. Click Sign In.","""Invalid email or password"" shows. You stay on the sign-in page.",,,,,,
+AUTH-18,P2,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
+2. Type an email that has no account and any password of 8 characters.
+3. Click Sign In.",You are not signed in. The message does not tell you if the email has an account.,,,,,,
+AUTH-19,P3,Accounts and sign-in,Sign in and sign out,new user,"1. Sign in, but type your email in CAPITAL letters with a space at the end.",Sign-in works. The same account opens.,,,,,,
+AUTH-20,P2,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
+2. Leave Email or Password empty.",Sign In is disabled.,,,,,,
+AUTH-21,P1,Accounts and sign-in,Sign in and sign out,new user,"1. Open the user menu and click Logout.
+2. Press the browser Back button.",The home page opens after Logout. Back does not show your private pages.,,,,,,
+AUTH-22,P3,Accounts and sign-in,Sign in and sign out,new user,"1. While signed in, type the address of the sign-in page.
+2. Do the same for the sign-up page.",Both times the dashboard opens.,,,,,,
+AUTH-23,P3,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
+2. Click Create Account.
+3. Click Sign In on that page.",The links move you between the two pages.,,,,,,
+AUTH-24,P1,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in.
+2. Refresh the page.
+3. Close the tab and open the site again in the same browser.",You are still signed in both times.,,,,,,
+AUTH-25,P2,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in.
+2. Open the site in a second tab.
+3. Open it in a private window too.",The second tab is signed in. The private window is signed out.,,,,,,
+AUTH-26,P1,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in and open two tabs.
+2. Click Logout in the first tab.
+3. Refresh the second tab.","After the refresh, the second tab is signed out too.",,,,,,
+AUTH-27,P1,Accounts and sign-in,Staying signed in and protected pages,signed out,"1. Type the address of the site followed by /profile.
+2. Sign in as new user.","The sign-in page opens first. After sign-in, the Account page opens.",,,,,,
+AUTH-28,P2,Accounts and sign-in,Staying signed in and protected pages,signed out,"1. Type the address of the site followed by /tournaments.
+2. Sign in as new user.","The sign-in page opens first. After sign-in, the Tournaments page opens.",,,,,,
+AUTH-29,P1,Accounts and sign-in,Account with no club,new user,"1. Sign in with an account that has no club and no entries.
+2. Look at the dashboard.","My registrations says ""You have no registrations yet."" and tells you to use the registration link from your club or organizer.",,,,,,
+AUTH-30,P2,Accounts and sign-in,Account with no club,new user,"1. With the same account, open Tournaments.
+2. Click My dashboard.","The page says ""You are not running any tournaments"". There is no Create tournament button. My dashboard opens the dashboard.",,,,,,
+AUTH-31,P3,Accounts and sign-in,Account with no club,new user,1. Open the user menu.,"It shows your name, the word Player, My dashboard, Account, Help Center and Logout.",,,,,,
+AUTH-32,P1,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Change First name and Last name.
+3. Click Save changes.
+4. Refresh the page.","""Details saved."" shows. The new name is in the user menu and is still there after the refresh.",,,,,,
+AUTH-33,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Clear First name.
+3. Try to save.","""Enter your first name."" shows. The old name is kept.",,,,,,
+AUTH-34,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Change First name, but do not save.
+3. Refresh the page.",The old name is back.,,,,,,
+AUTH-35,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Try to change Email.","The email cannot be changed. The text says ""Your sign-in email cannot be changed here.""",,,,,,
+AUTH-36,P1,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Click Change password.
+3. Type your current password and a new one twice.
+4. Click Save password.
+5. Sign out, then sign in with the new password.","""Password changed."" shows. The new password works. The old password does not work.",,,,,,
+AUTH-37,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open Change password.
+2. Type a wrong Current password and a valid new one twice.
+3. Click Save password.","""That is not your current password."" shows. The password is not changed.",,,,,,
+AUTH-38,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open Change password.
+2. Try a new password of 7 characters.
+3. Then try two new passwords that are different.","First ""Use at least 8 characters."" shows. Then ""The two new passwords do not match."" shows.",,,,,,
+AUTH-39,P3,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open Change password and fill in the fields.
+2. Click Cancel.
+3. Open Change password again.",The fields are empty. Your password is not changed.,,,,,,
+AUTH-40,P3,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open the user menu (top right) and choose Account.
+2. Under Language, choose Español.
+3. Refresh the page.
+4. Change it back to English.",The choice is kept after the refresh. Only some pages are translated; the Account page says so.,,,,,,
+AUTH-41,P3,Accounts and sign-in,Alerts and the notification bell,new user,"1. Open the user menu (top right) and choose Account.
+2. Look at Alerts.",Match called and Schedule changes are shown but cannot be changed here. The text says to set alerts in the CourtMastr app.,,,,,,
+AUTH-42,P2,Accounts and sign-in,Alerts and the notification bell,new user,"1. Use a new account.
+2. Click the bell at the top of the page.","The list opens and says ""No notifications"".",,,,,,
+AUTH-43,P2,Accounts and sign-in,Alerts and the notification bell,organizer,"1. Look for a number on the bell. If there is none, write ""Not tested"".
+2. Open the bell and click one unread item.
+3. Open the bell again and click Mark all read.","The number goes down by 1 after the click. After Mark all read, there is no number.",,,,,,
+AUTH-44,P1,Accounts and sign-in,Delete an account,new user,"1. Open the user menu (top right) and choose Account.
+2. Click Delete my account.
+3. Type delete in small letters.
+4. Type DELETE in capital letters.
+5. Click Cancel.",Delete account is disabled for small letters and enabled for DELETE. After Cancel your account still works.,,,,,,
+AUTH-45,P1,Accounts and sign-in,Delete an account,new user,"1. Open the user menu (top right) and choose Account.
+2. Click Delete my account.
+3. Type DELETE.
+4. Click Delete account.
+5. Try to sign in with the same email and password.",You are signed out and the home page opens. You cannot sign in again.,,,,,,
+AUTH-46,P1,Accounts and sign-in,Delete an account,new user,"1. Ask a club owner to add you as an Organizer (see CLUB-13).
+2. Create a tournament named QA-delete-test.
+3. Try to delete your account.
+4. Delete the tournament after the test.",The account is not deleted. A message says you are the last owner of QA-delete-test and must add another owner first.,,,,,,
+AUTH-47,P2,Accounts and sign-in,Delete an account,signed out,"1. Type the address of the site followed by /delete-account.
+2. Read the page.
+3. Click Sign in to delete and sign in as new user.",The page explains what is deleted and what is kept. It opens without sign-in. After sign-in the Account page opens. Nothing is deleted yet.,,,,,,
+CLUB-01,P1,Clubs and roles,Club dashboard and tournament list,lakeside-owner,"1. Sign in.
+2. Look at the Tournaments page.","The list shows Lakeside tournaments, including Lakeside Autumn Classic 2026. Create tournament is shown.",,,,,,
+CLUB-02,P2,Clubs and roles,Club dashboard and tournament list,lakeside-owner,"1. Type the address of the site followed by /dashboard.
+2. Compare the live and upcoming numbers with the tournament list.",The numbers match the list. Live tournaments are under Live now.,,,,,,
+CLUB-03,P2,Clubs and roles,Club dashboard and tournament list,lakeside-owner,"1. On the dashboard, click the button on a tournament under Live now.",The button says Manage. That tournament opens.,,,,,,
+CLUB-04,P1,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open Organization in the left menu.
+2. Click each tab: Profile, Branding, Tournaments, Staff, Sponsors.",The club name is at the top. Each tab opens and shows only Lakeside data.,,,,,,
+CLUB-05,P1,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
+2. Change About / Description.
+3. Click Save Profile.
+4. Refresh the page.","""Organization profile saved"" shows. The new text is still there after the refresh.",,,,,,
+CLUB-06,P2,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
+2. Clear Organization Name.
+3. Try to save.
+4. Refresh the page.",The empty name is not saved. The old name is back after the refresh.,,,,,,
+CLUB-07,P2,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
+2. Type example.com in Website URL, without https://.
+3. Try to save.
+4. Change it to https://example.com and save.",The first value is not accepted. The second value is saved.,,,,,,
+CLUB-08,P3,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
+2. Try Founded Year 1799, then 2101.
+3. Try 2018 and save.",1799 and 2101 are not saved. 2018 is saved.,,,,,,
+CLUB-09,P2,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
+2. Try to change URL Slug (the short club name in the web address).","The field cannot be changed. The text says ""Slug cannot be changed after creation"".",,,,,,
+CLUB-10,P3,Clubs and roles,Organization page: profile,lakeside-owner,"1. Change City / Location, but do not save.
+2. Refresh the page.",The old city is back.,,,,,,
+CLUB-11,P2,Clubs and roles,Organization page: branding and sponsors,summit-owner,"1. Open Organization, then Branding.
+2. Click Upload new logo and choose a PNG smaller than 2 MB.
+3. Click Save Logo.
+4. Refresh the page.","""Logo updated"" shows. The logo is still there after the refresh.",,,,,,
+CLUB-12,P2,Clubs and roles,Organization page: branding and sponsors,summit-owner,"1. On the Branding tab, choose a PDF file as the logo.
+2. Then choose a picture larger than 2 MB.","Both files are refused with a message. The second message says ""Branding assets must be 2 MB or smaller.""",,,,,,
+CLUB-13,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Open Organization, then Staff.
+2. Click Add staff.
+3. Type the email of a new user account that is already confirmed.
+4. Choose Organizer and click Add staff.","""Member added successfully"" shows. The person is in the list as Organizer.",,,,,,
+CLUB-14,P1,Clubs and roles,Organization page: staff,new user,"1. After CLUB-13, refresh the page or sign in again.
+2. Open Tournaments.",You see the Summit tournaments and a Create tournament button. You see no other club.,,,,,,
+CLUB-15,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Add a second new user account with the role Club admin.
+2. Ask that user to refresh and open Organization, then Staff.",The person is in the list as Club admin. They can see Add staff.,,,,,,
+CLUB-16,P2,Clubs and roles,Organization page: staff,summit-owner,"1. Click Add staff.
+2. Type the email of a person who is already in the list.
+3. Click Add staff.",A message says the user is already a member. The list still shows the person once.,,,,,,
+CLUB-17,P2,Clubs and roles,Organization page: staff,summit-owner,"1. Click Add staff.
+2. Type the email of your own login.
+3. Click Add staff.",You are not added again. Your role does not change.,,,,,,
+CLUB-18,P3,Clubs and roles,Organization page: staff,summit-owner,"1. Click Add staff.
+2. Leave Search User empty.
+3. Type an email, then click Cancel.","Add staff is disabled while the field is empty. After Cancel, nobody is added.",,,,,,
+CLUB-19,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Click Add staff.
+2. Type an email you own that has no account yet.
+3. Choose Organizer and click Add staff.","""Invite saved. Share the sign-in link with them."" shows. The email is in the list with the word Pending and an end date 14 days from now.",,,,,,
+CLUB-20,P1,Clubs and roles,Organization page: staff,new user,"1. After CLUB-19, sign up with the invited email.
+2. Confirm the code.
+3. Open Tournaments.","You are a Summit organizer and can create a tournament. In the Staff tab, the person is no longer Pending.",,,,,,
+CLUB-21,P2,Clubs and roles,Organization page: staff,summit-owner,"1. Invite an email with no account as Organizer.
+2. Invite the same email again as Club admin.","There is one invite, not two. It shows Club admin.",,,,,,
+CLUB-22,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Invite an email with no account.
+2. Click the remove button on the Pending row.
+3. Click Cancel, then remove it again and click Confirm.
+4. Sign up with that email.","Cancel keeps the invite. Confirm shows ""Invite removed"". The new account has no club.",,,,,,
+CLUB-23,P3,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, click Copy sign-in link.
+2. Paste it in a private window.","""Sign-in link copied"" shows. The link opens the sign-in page.",,,,,,
+CLUB-24,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Find a new user you added, who has not created a tournament.
+2. Click the remove button and confirm.
+3. Ask the user to refresh and open Tournaments.","""Staff member removed"" shows. The user no longer sees the club or its tournaments.",,,,,,
+CLUB-25,P1,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, find your own row.",There is no remove button on your own row. You cannot leave the club without an admin by mistake.,,,,,,
+CLUB-26,P2,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, look at Tournament volunteers. Volunteers help at one tournament only.",The summit scorer and check-in logins are listed with their tournament and their role.,,,,,,
+CLUB-27,P2,Clubs and roles,Organization page: sponsors and tournaments,summit-owner,"1. Open Organization, then Sponsors.
+2. Type a Sponsor Name without a logo and look at Add Sponsor.
+3. Add a logo picture and click Add Sponsor.
+4. Delete this sponsor.","Add Sponsor is disabled without a logo. Then ""Sponsor added"" shows and the count goes up by 1. After the delete, ""Sponsor removed"" shows.",,,,,,
+CLUB-28,P3,Clubs and roles,Organization page: sponsors and tournaments,summit-owner,"1. Open Organization, then Tournaments.
+2. Click the arrow on one tournament.",Only Summit tournaments are listed. The tournament you clicked opens.,,,,,,
+CLUB-29,P1,Clubs and roles,Public club page,signed out,"1. Open the Lakeside public club page.
+2. Click a tournament.",The page shows the club name and its tournaments without sign-in. The tournament page opens.,,,,,,
+CLUB-30,P2,Clubs and roles,Public club page,lakeside-owner,"1. Change City / Location and save.
+2. Open the public club page in a private window. Refresh it for up to 2 minutes.
+3. Put the old city back.",The public page shows the new city.,,,,,,
+CLUB-31,P3,Clubs and roles,Public club page,signed out,"1. Type the site address followed by /no-such-club-qa.
+2. Click Go Home.","""Organization not found"" shows. Go Home opens the home page.",,,,,,
+ROLE-01,P1,Clubs and roles,What each role sees,lakeside-owner,"1. Open Lakeside Autumn Classic 2026.
+2. Look at the left menu. Open Tournament Settings, Registrations, Match Control and Check-in. Change nothing.",All four pages open.,,,,,,
+ROLE-02,P1,Clubs and roles,What each role sees,organizer,"1. Create a tournament named QA-role-organizer.
+2. Open its Tournament Settings, Registrations, Courts and Categories.",You can create it and all four pages open.,,,,,,
+ROLE-03,P1,Clubs and roles,What each role sees,lakeside-scorer,"1. Sign in.
+2. Open Lakeside Autumn Classic 2026 and its list of matches.","You can open the matches to score. Create tournament, Organization, Players and Tournament Settings are not in the menu.",,,,,,
+ROLE-04,P1,Clubs and roles,What each role sees,lakeside-checkin,"1. Sign in.
+2. Open Check-in for Lakeside Autumn Classic 2026.","The check-in page opens with the players. Create tournament, Organization, Players and Tournament Settings are not in the menu.",,,,,,
+ROLE-05,P1,Clubs and roles,What each role sees,outsider,"1. Sign in.
+2. Open Tournaments.",No club tournaments are listed. There is no Create tournament button and no Organization in the menu.,,,,,,
+ROLE-06,P2,Clubs and roles,What each role sees,signed out,"1. Open the home page, then the public page of Lakeside Autumn Classic 2026.",The public page opens. There are no buttons to change the tournament.,,,,,,
+ROLE-07,P1,Clubs and roles,Typing a page address directly,lakeside-scorer,1. Open the tournament address with /settings at the end.,"Settings do not open. You go to the match list. The message says ""That page is for tournament organizers. Here is what your role can do.""",,,,,,
+ROLE-08,P1,Clubs and roles,Typing a page address directly,lakeside-scorer,"1. Open the tournament address with /registrations, then /match-control, at the end.",Neither page opens. You go to the match list each time.,,,,,,
+ROLE-09,P1,Clubs and roles,Typing a page address directly,lakeside-scorer,1. Open the tournament address with /checkin at the end.,Check-in does not open. You go to the match list.,,,,,,
+ROLE-10,P1,Clubs and roles,Typing a page address directly,lakeside-checkin,1. Open the tournament address with /settings at the end.,Settings do not open. You go to the check-in page with a message.,,,,,,
+ROLE-11,P1,Clubs and roles,Typing a page address directly,lakeside-checkin,1. Open the tournament address with /matches at the end.,You cannot open the scoring list. You go to the check-in page.,,,,,,
+ROLE-12,P1,Clubs and roles,Typing a page address directly,outsider,"1. Open the tournament address with /settings, /registrations and /checkin at the end.","None of the pages open. The message says ""That page is for tournament staff."" and the public page opens. You see no email or phone number.",,,,,,
+ROLE-13,P1,Clubs and roles,Typing a page address directly,outsider,"1. Type the site address followed by /org/profile.
+2. Then try /tournaments/create and /players.","None of the pages open. The message says ""You do not have access to that page."" and the dashboard opens.",,,,,,
+ROLE-14,P1,Clubs and roles,Typing a page address directly,signed out,1. Open the tournament address with /settings at the end.,The sign-in page opens. No tournament data shows.,,,,,,
+ROLE-15,P2,Clubs and roles,Typing a page address directly,lakeside-owner,1. Type the site address followed by /super/dashboard. This page is only for the company that runs CourtMastr.,"The page does not open. The message says ""You do not have access to that page.""",,,,,,
+ROLE-16,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Open Organization, then Staff.","You can see the staff names. There is no Add staff button, no remove button and no email addresses.",,,,,,
+ROLE-17,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Open Organization, then Profile.
+2. Change About / Description and click Save Profile.
+3. Refresh the page.",The change is not saved. The old text is there after the refresh.,,,,,,
+ROLE-18,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Ask lakeside-owner to create a tournament named QA-role-owner.
+2. Open its address with /settings at the end.",The settings do not open. Being a club Organizer does not let you manage a tournament that another person created.,,,,,,
+ROLE-19,P1,Clubs and roles,Club admin and organizer: the difference,lakeside-owner,"1. Open the tournament QA-role-organizer, created by organizer in ROLE-02.
+2. Open Tournament Settings.",The settings open. A Club admin can manage every tournament of the club.,,,,,,
+ROLE-20,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open Tournament Settings of QA-role-owner, then Access.
+2. Under Co-Organizers, click Add organizer.
+3. Enter the email of a confirmed new user account that has no club, and click Add.
+4. Ask that user to refresh and open the tournament settings.","""Organizer added"" shows. The new user can open the settings of this tournament.",,,,,,
+ROLE-21,P1,Clubs and roles,Tournament organizer,new user,"1. After ROLE-20, open Tournaments.
+2. Type the address of Lakeside Autumn Classic 2026 with /settings at the end.",Your list shows only QA-role-owner. The settings of Lakeside Autumn Classic 2026 do not open.,,,,,,
+ROLE-22,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Click Add organizer.
+2. Enter an email that has no account.
+3. Click Add.","""No signed-up user has this email."" shows. Nobody is added.",,,,,,
+ROLE-23,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Remove the new user from Co-Organizers.
+2. Ask the user to refresh the tournament settings page.","""Organizer removed"" shows. The new user can no longer open the settings.",,,,,,
+ROLE-24,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open Co-Organizers when only one organizer is left.
+2. Try to remove that person.",The remove button is disabled. A tournament always has at least one organizer.,,,,,,
+ROLE-25,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open Tournaments, then Organization and its Staff and Tournaments tabs.",Only Riverside tournaments and staff are shown. Nothing from Lakeside or Summit shows.,,,,,,
+ROLE-26,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open the address of Lakeside Autumn Classic 2026 with /settings, then /registrations, at the end.","Neither page opens. The message says ""That page is for tournament staff.""",,,,,,
+ROLE-27,P1,Clubs and roles,Clubs cannot see each other,riverside-scorer,1. Open the address of Lakeside Autumn Classic 2026 with /matches at the end.,The match list for scoring does not open.,,,,,,
+ROLE-28,P1,Clubs and roles,Clubs cannot see each other,summit-organizer,"1. Create a tournament named QA-role-summit.
+2. Ask riverside-organizer to look for it in Tournaments.",The Riverside organizer does not see the tournament.,,,,,,
+ROLE-29,P1,Clubs and roles,Volunteers with a PIN,scorekeeper PIN,"1. Open the /scoring-access page of your club's live tournament.
+2. Type the scorekeeper PIN and click Enter Volunteer Mode.",The scoring page opens. The top says Volunteer mode and the tournament name. There are no settings or registrations.,,,,,,
+ROLE-30,P1,Clubs and roles,Volunteers with a PIN,check-in PIN,"1. Open the /checkin-access page of the live tournament.
+2. Type the check-in PIN and click Enter Volunteer Mode.
+3. Now open the /scoring-access page.",The check-in page opens. The scoring page asks for the Scorekeeper PIN; you cannot score.,,,,,,
+ROLE-31,P2,Clubs and roles,Volunteers with a PIN,signed out,"1. Open the /scoring-access page.
+2. Type 5 digits and click Enter Volunteer Mode.","""PIN must be 6 to 8 digits"" shows. You do not get in.",,,,,,
+ROLE-32,P1,Clubs and roles,Volunteers with a PIN,check-in PIN,"1. Open the /scoring-access page.
+2. Type the check-in PIN once and click Enter Volunteer Mode.","An error shows. You do not get in, because this PIN is for the other job.",,,,,,
+ROLE-33,P2,Clubs and roles,Volunteers with a PIN,scorekeeper PIN,"1. Enter volunteer mode with the PIN.
+2. Click Exit volunteer mode.
+3. Press the browser Back button.",The PIN page shows after you exit. Back does not let you score without the PIN.,,,,,,
+SETUP-01,P1,Tournament setup,Tournament list,lakeside-owner,"1. Sign in.
+2. Click ""Tournaments"" in the left menu.","The page title is ""Tournaments"". Each row shows the name, dates, format, status label and a next step, for example ""Set up categories"" or ""Open match control"". The newest start date is first.",,,,,,
+SETUP-02,P1,Tournament setup,Tournament list,outsider,"1. Sign in.
+2. Type the address of the site followed by /tournaments/create.","The create page does not open. A message says ""You do not have access to that page.""",,,,,,
+SETUP-03,P1,Tournament setup,Tournament list,riverside-owner,"1. Copy the address of the Lakeside Autumn Classic 2026 dashboard from another tester.
+2. Sign in as riverside-owner.
+3. Paste the address with /settings at the end.","The Settings page does not open. A message says ""That page is for tournament staff.""",,,,,,
+SETUP-04,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Open ""Tournaments"" and click ""Create tournament"".
+2. Type the name QA-SETUP and your initials. Choose a start date next week and an end date one day later. Click ""Continue"".
+3. Tick ""Men's Singles"" and ""Women's Doubles"". Click ""Continue"".
+4. Keep ""Court 1"". Click ""Add Court"". Click ""Continue"".
+5. Keep the settings and click ""Create Tournament"".","A message says ""Tournament created."" The dashboard of the new tournament opens with ""Draft Mode"". It has 2 categories (events such as Men's Singles) and 2 courts. Use this tournament in the cases below when they say ""your QA tournament"".",,,,,,
+SETUP-05,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Open ""Create Tournament"".
+2. Leave all fields empty.
+3. Type only 2 letters in ""Tournament Name"" and choose both dates.
+4. Type a third letter.","""Continue"" is disabled when the form is empty and when the name has 2 letters. It is enabled when the name has 3 letters.",,,,,,
+SETUP-06,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Open ""Create Tournament"".
+2. Type a name.
+3. Choose an end date that is before the start date.","The message ""End date must be on or after the start date."" is shown. ""Continue"" stays disabled.",,,,,,
+SETUP-07,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Open ""Create Tournament"" and fill the name and both dates.
+2. In ""Registration Deadline (Optional)"" choose a day after the start date.
+3. Change it to a day before the start date.","First the message ""Registration deadline must be before start date"" is shown and ""Continue"" is disabled. After the change the message goes away.",,,,,,
+SETUP-08,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, go to ""Categories"".
+2. Do not tick anything.","The hint ""Add at least one category to continue."" is shown. ""Continue"" is disabled.",,,,,,
+SETUP-09,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Create a new tournament with a name that starts with QA-CUSTOM.
+2. In ""Categories"" click ""Add Custom Category"".
+3. Type ""Under 15 Fun"" as Category Name. Choose Type ""Doubles"" and Gender ""Open"".
+4. Finish all steps.
+5. Open ""Categories"" in the left menu.","The category ""Under 15 Fun"" is in the new tournament and shows as doubles.",,,,,,
+SETUP-10,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, go to ""Courts"".
+2. Try to delete ""Court 1"" when it is the only court.
+3. Click ""Add Court"" two times.
+4. Delete the middle court.","The only court cannot be deleted. After you add courts there are 3. After the delete there are 2, named ""Court 1"" and ""Court 2"".",,,,,,
+SETUP-11,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, go to ""Settings"".
+2. Open the ""Scoring format"" list.
+3. Turn off ""Allow Self-Registration"".","The list has ""3 games to 21, rally point (BWF)"", ""1 game to 21, rally point"" and ""3 games to 15, rally point"". The first is chosen by default. (Rally point: every rally gives a point. BWF: the world badminton body.) When self-registration is off, ""Require Admin Approval"" is disabled.",,,,,,
+SETUP-12,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, fill the first 3 steps.
+2. Click ""Back"" until you are on the first step.
+3. Click ""Continue"" again.","Your name, dates, categories and courts are still filled in.",,,,,,
+SETUP-13,P3,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Fill the first create step with the name QA-REFRESH. Go to the second step.
+2. Refresh the browser.
+3. Open ""Tournaments"".",The form starts again and is empty. No tournament named QA-REFRESH is in the list.,,,,,,
+SETUP-14,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Fill all create steps with the name QA-DOUBLE and your initials.
+2. On the last step, click ""Create Tournament"" two times very fast.
+3. Open ""Tournaments"".",Only one tournament with this name is in the list.,,,,,,
+SETUP-15,P1,Tournament setup,Create a tournament (4 steps),organizer,"1. Sign in as organizer.
+2. Create a tournament with the name QA-ORG and your initials.",The tournament is created and the dashboard opens. A club organizer can create a tournament.,,,,,,
+SETUP-16,P1,Tournament setup,Dashboard and Setup Checklist,lakeside-owner,"1. Open your QA tournament while it is a draft.
+2. Look at the ""Setup Checklist"" card.","The card shows how many steps are done, for example ""1/7"". ""Courts Configured"" is complete and shows how many courts are ready.",,,,,,
+SETUP-17,P2,Tournament setup,Dashboard and Setup Checklist,lakeside-owner,"1. Open the dashboard of your QA tournament.
+2. Open the ""Manage"" menu.
+3. Click ""Export Backup (.xlsx)"".","A spreadsheet file is downloaded. A message says ""Backup exported"".",,,,,,
+SETUP-18,P2,Tournament setup,Dashboard and Setup Checklist,lakeside-scorer,"1. Sign in.
+2. Open Lakeside Autumn Classic 2026.
+3. Look at the dashboard. Do not change anything.","The main button is ""Score matches"". There is no ""Manage"" menu with ""Settings"" or ""Delete Tournament"".",,,,,,
+SETUP-19,P1,Tournament setup,Settings: General,lakeside-owner,"1. Open your QA tournament. Click ""Tournament Settings"" in the left menu.
+2. Compare Start Date and End Date with the dates you chose when you created it.",The dates are the same as the dates you chose.,,,,,,
+SETUP-20,P1,Tournament setup,Settings: General,lakeside-owner,"1. In the ""General"" tab, change Description and Location.
+2. Click ""Save changes"".
+3. Refresh the page.","Before saving, a bar shows ""Unsaved changes"" and ""Basic information"". After saving, a message says ""Basic information saved"". After the refresh the new text is still there.",,,,,,
+SETUP-21,P2,Tournament setup,Settings: General,lakeside-owner,"1. In the ""General"" tab, change Location.
+2. Click the ""Scoring"" tab, then go back to ""General"".
+3. Refresh the page without saving.",The change is kept when you switch tabs. After the refresh the old saved Location is shown.,,,,,,
+SETUP-22,P2,Tournament setup,Settings: General,lakeside-owner,"1. In the ""General"" tab, set End Date before Start Date.
+2. Click ""Save changes"".
+3. Refresh the page.",An error message is shown. After the refresh the old dates are shown.,,,,,,
+SETUP-23,P2,Tournament setup,Settings: General,lakeside-owner,"1. In ""Scheduling Settings"", change the rest time to 20 minutes and the match duration to 40 minutes.
+2. Click ""Save changes"".
+3. Refresh the page.","A message says ""Scheduling settings saved"". The values are still 20 and 40.",,,,,,
+SETUP-24,P1,Tournament setup,Settings: Scoring and ranking,lakeside-owner,"1. Open the ""Scoring"" tab of a draft QA tournament.
+2. Choose each Scoring Preset: 21x3, 21x1 and 15x3.
+3. Leave 15x3 chosen and click ""Save changes"".
+4. Refresh the page.","""Match Format Preview"" changes with each preset. A message says ""Scoring settings saved"". 15x3 is still chosen after the refresh. (15x3: best of 3 games, first to 15 points.)",,,,,,
+SETUP-25,P2,Tournament setup,Settings: Scoring and ranking,lakeside-owner,"1. Open the ""Scoring"" tab of a draft QA tournament.
+2. Choose 21x3.
+3. Change ""Points to Win Game"" to 11.
+4. Save and refresh.","The preset changes to ""Custom"". The value 11 is still there after the refresh.",,,,,,
+SETUP-26,P2,Tournament setup,Settings: Scoring and ranking,lakeside-owner,"1. In the ""Scoring"" tab, open one category in ""Category Overrides (Optional)"".
+2. Turn on ""Use category-specific scoring"".
+3. Choose different values and click ""Save changes"".
+4. Refresh the page.",The values of this category are saved. The scoring of the tournament and of other categories did not change.,,,,,,
+SETUP-27,P2,Tournament setup,Settings: Scoring and ranking,lakeside-owner,"1. In ""Leaderboard Ranking Settings"", open ""Default Ranking Preset"".
+2. Choose ""Simple Ladder"".
+3. Click ""Save changes"" and refresh.","The choices are ""CourtMastr Default"", ""BWF Strict"" and ""Simple Ladder"". (A ranking preset decides the order when players have equal results.) A message says ""Leaderboard ranking settings saved"". ""Simple Ladder"" is still chosen.",,,,,,
+SETUP-28,P3,Tournament setup,Settings: Scoring and ranking,lakeside-owner,"1. Change ""Default Progression Mode"" to ""Phase Reset (Elimination Only)"".
+2. Click ""Save changes"" and refresh.","The new choice is kept. The other choice is ""Carry Forward (Pool + Elimination)"".",,,,,,
+SETUP-29,P1,Tournament setup,Settings: Registration,lakeside-owner,"1. Open the ""Registration"" tab.
+2. Turn off ""Allow Self-Registration"".
+3. Click ""Save changes"" and refresh.","""Require Admin Approval"" becomes disabled. A message says ""Registration settings saved"". The switch is still off after the refresh.",,,,,,
+SETUP-30,P2,Tournament setup,Settings: Registration,lakeside-owner,"1. Open the ""Registration"" tab.
+2. Change ""Players can check themselves in"" and ""Require check-in before a match"".
+3. Save and refresh.",Both switches keep the new position. (Check-in: the player tells the desk that they are at the venue.),,,,,,
+SETUP-31,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Open the ""Public page"" tab.
+2. Use ""Upload tournament logo"" to choose a PNG or JPEG picture smaller than 2 MB.
+3. Click ""Save changes"" and refresh.","You see a preview of the logo. A message says ""Branding saved"". The logo is still there after the refresh.",,,,,,
+SETUP-32,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Open the ""Public page"" tab.
+2. Choose a picture bigger than 2 MB as the logo.
+3. Click ""Save changes"" if the button is shown.
+4. Refresh the page.","The message ""Branding assets must be 2 MB or smaller."" is shown. The logo did not change.",,,,,,
+SETUP-33,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Open the ""Public page"" tab.
+2. Choose a GIF picture as the logo.
+3. Click ""Save changes"" if the button is shown.
+4. Refresh the page.","The message ""Branding assets must be PNG, JPEG or WebP images."" is shown. The logo did not change.",,,,,,
+SETUP-34,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Click ""Add Sponsor"".
+2. Type a Sponsor Name and choose a Sponsor Logo.
+3. Type https://example.com in ""Website (Optional)"".
+4. Save and refresh.","The sponsor is saved and the counter shows ""1/20"".",,,,,,
+SETUP-35,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Click ""Add Sponsor"".
+2. Click ""Save changes"" with an empty name.
+3. Type a name but no logo. Save again.","First: ""Every sponsor needs a name before saving."" Then a message says that the sponsor needs a logo before saving. The sponsor is not saved.",,,,,,
+SETUP-36,P3,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Add a sponsor with a name and a logo.
+2. Type hello in ""Website (Optional)"".
+3. Click ""Save changes"".",A message says that the sponsor needs a valid website URL. The sponsor is not saved.,,,,,,
+SETUP-37,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab of your QA tournament.
+2. In the ""Scorekeeper"" card click ""Generate PIN"".
+3. Refresh the page.","A new PIN is shown one time. A message says it is shown only once. After the refresh ""Current PIN"" shows ""Configured"" and not the PIN. (PIN: a short number code for volunteers who have no account.)",,,,,,
+SETUP-38,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Check-in"" card, type 5 digits in ""Set or Reset PIN"".
+2. Click ""Save PIN"".","The message ""PIN must be 6 to 8 digits"" is shown. The PIN is not saved.",,,,,,
+SETUP-39,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Check-in"" card, type the same digit 6 times.
+2. Click ""Save PIN"".",An error says to choose a PIN that is not one repeated digit or a run of digits. The PIN is not saved.,,,,,,
+SETUP-40,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper PIN,"1. Copy the Scorekeeper ""Direct Access Link"" of your QA tournament.
+2. Open it in a private window. Type the PIN of your QA tournament and click ""Enter Volunteer Mode"".
+3. In the first window, as the owner, click ""Generate PIN"" in the ""Scorekeeper"" card.
+4. Refresh the private window.","The first PIN opens volunteer mode. After the new PIN is made, the old volunteer session ends. The old PIN does not work. The new PIN works.",,,,,,
+SETUP-41,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper PIN,"1. In a private window, sign in to your QA tournament with its Scorekeeper PIN.
+2. In the first window, as the owner, turn off ""Enable Scorekeeper access"".
+3. Refresh the private window.",The volunteer can no longer work in the tournament. The PIN is refused.,,,,,,
+SETUP-42,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab. Go to ""Co-Organizers"".
+2. Type the email of your ""new user"" account in ""Add organizer"". Click ""Add"".
+3. Sign in as the new user in a private window and open ""Tournaments"".","A message says ""Organizer added"". The new user sees your QA tournament and can open its settings.",,,,,,
+SETUP-43,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In ""Add organizer"", type an email that has no account, for example nobody-qa@example.com.
+2. Click ""Add"".",An error says that no signed-up user has this email. The list does not change.,,,,,,
+SETUP-44,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In ""Co-Organizers"", remove the new user that you added.
+2. As the new user, refresh the settings page of the tournament.","A message says ""Organizer removed"". The new user can no longer open the settings.",,,,,,
+SETUP-45,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open ""Co-Organizers"" in a QA tournament with only one organizer.
+2. Look at the remove button of this person.",The remove button is disabled. The last organizer cannot be removed.,,,,,,
+SETUP-46,P1,Tournament setup,Categories,lakeside-owner,"1. Open ""Categories"" in the left menu of your QA tournament.
+2. Click ""Add Category"".
+3. Open the ""Format"" list.","The formats are ""Single Elimination"" (lose once and you are out), ""Double Elimination"" (lose twice and you are out), ""Round Robin"" (everyone plays everyone) and ""Pool Play to Elimination"" (small groups first, then knockout).",,,,,,
+SETUP-47,P1,Tournament setup,Categories,lakeside-owner,"1. Click ""Add Category"".
+2. Choose Type, Gender, an Age Group and the format ""Round Robin"".
+3. Click ""Add"".
+4. Add one more category with each other format.","""Category Name"" fills in by itself when you change type, gender or age group. A message says ""Category added"" each time. Each new card shows its format.",,,,,,
+SETUP-48,P2,Tournament setup,Categories,lakeside-owner,"1. Click ""Add Category"".
+2. Delete all text in ""Category Name"".
+3. Click ""Add"".
+4. Click ""Cancel"".","The message ""Category name is required"" is shown. After ""Cancel"" no new category is in the list.",,,,,,
+SETUP-49,P1,Tournament setup,Categories,lakeside-owner,"1. On a category card, open the menu with three dots.
+2. Click ""Edit Category"".
+3. Change the name and the format. Click ""Update"".
+4. Refresh the page.","A message says ""Category updated"". The card shows the new name and format after the refresh.",,,,,,
+SETUP-50,P1,Tournament setup,Categories,lakeside-owner,"1. On the card of a QA category with no matches, open the menu and click ""Delete Category"".
+2. Click ""Cancel"".
+3. Repeat and click ""Delete"".","The dialog title is ""Delete Category?"". ""Cancel"" keeps the category. ""Delete"" removes it and shows ""Category deleted"".",,,,,,
+SETUP-51,P1,Tournament setup,Categories,lakeside-owner,"1. Use a QA category that has at least 2 approved entries and no matches.
+2. Open the menu on the card and click ""Open Check-in"".
+3. Open the menu again and click ""Close Check-in"".","The messages are ""Check-in is now open"" and ""Check-in closed"". With fewer than 2 approved entries these menu items are not shown.",,,,,,
+SETUP-52,P1,Tournament setup,Courts and venue,lakeside-owner,"1. Open ""Courts"" in the left menu of your QA tournament.
+2. Click ""Add Court"". Type the name ""Court A"" and a number that is not used.
+3. Save and refresh.","A message says ""Court added"". ""Court A"" is in the list after the refresh.",,,,,,
+SETUP-53,P2,Tournament setup,Courts and venue,lakeside-owner,"1. Click ""Add Multiple"".
+2. Type 0, then 21, and try to add.
+3. Type 3 and add.","For 0 and 21 the message is ""Please enter a number between 1 and 20"". For 3 a message says ""Added 3 courts"".",,,,,,
+SETUP-54,P2,Tournament setup,Courts and venue,lakeside-owner,"1. Open the menu ""More actions"" on the first court.
+2. Click ""Move later"".
+3. Refresh the page.","The court is now second and stays there after the refresh. ""Move earlier"" is disabled for the first court and ""Move later"" is disabled for the last court.",,,,,,
+SETUP-55,P1,Tournament setup,Courts and venue,lakeside-owner,"1. On a court with no match, click ""Set maintenance"".
+2. Try to confirm without a reason.
+3. Type the reason ""Wet floor"" and confirm.
+4. Click ""Set available"".","A reason is needed. Then a message says the court is set to maintenance (it cannot be used for matches). After ""Set available"" a message says the court is now available.",,,,,,
+SETUP-56,P1,Tournament setup,Courts and venue,lakeside-owner,"1. Open the menu on a court with no match and click ""Delete"".
+2. Confirm in the ""Delete Court?"" dialog.","A message says ""Court deleted"". The court is not in the list.",,,,,,
+SETUP-57,P2,Tournament setup,Courts and venue,lakeside-owner,"1. Use a QA tournament that you do not need.
+2. Open ""Courts"" and delete all courts one by one.
+3. Click ""Add Courts"" in the empty page and add 1 court.","After the last delete the page says ""No courts configured. Add courts to start scheduling matches."" After you add a court it is in the list.",,,,,,
+SETUP-58,P3,Tournament setup,Courts and venue,lakeside-owner,"1. Use a QA tournament with no matches. Open ""Courts"". Click ""Edit"" next to ""Plays on: Own courts"".
+2. Type a name that starts with QA-VENUE in ""New venue name"".
+3. Click ""Create and move"".","A message says ""Now playing at"" and the new name. The line ""Plays on"" shows the new venue. (Venue: the place with the courts.)",,,,,,
+SETUP-59,P2,Tournament setup,Courts and venue,lakeside-owner,"1. Open ""Match Control"" in the left menu and click ""Planner"".
+2. Find ""Court time"". Choose a court. Set ""To"" earlier than ""From"".
+3. Set ""To"" later than ""From"" and click ""Add"".
+4. Remove the row again.","""Add"" is disabled while ""To"" is not later than ""From"". Then the messages are ""Court time added"" and ""Court time removed"". (Court time: the hours when a court can be used.)",,,,,,
+SETUP-60,P1,Tournament setup,Public page panel,lakeside-owner,"1. Open the dashboard of a draft QA tournament.
+2. Look at the ""Public Page"" card.","The label is ""Private"". The text says that the public page goes live when you open registration. The button ""Not public yet"" is disabled.",,,,,,
+SETUP-61,P1,Tournament setup,Public page panel,lakeside-owner,"1. Use a QA tournament with open registration.
+2. In the ""Public Page"" card, copy the link.
+3. Open it in a private window without signing in.","The label is ""Public"". The page shows the tournament name and dates to a person who is not signed in.",,,,,,
+SETUP-62,P2,Tournament setup,Public page panel,lakeside-owner,"1. In the ""Public Page"" card of a QA tournament, click the pencil next to the address.
+2. Type QA My Event and your initials. Save.
+3. Open the new address in a private window.","A message says ""URL updated"". Capital letters become small letters and spaces become ""-"". The page opens with the new address.",,,,,,
+SETUP-63,P3,Tournament setup,Public page panel,lakeside-owner,"1. Open the QR button in the ""Public Page"" card of a public QA tournament.
+2. Click ""Download QR"". Then click ""Copy Link"".","The window title is ""Share Public Page"". A QR picture is saved. A message says ""Link copied to clipboard"".",,,,,,
+SETUP-64,P1,Tournament setup,Tournament states,lakeside-owner,"1. Open a draft QA tournament.
+2. Open the ""Manage"" menu and click ""Open Registration"".
+3. Look at the menu again.","The label changes to ""Registration Open"". The main button is ""Review Registrations"". ""Open Registration"" is no longer in the menu.",,,,,,
+SETUP-65,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use a QA tournament with open registration. Open ""Tournament Settings"".
+2. Click the ""Move to"" button at the top.
+3. Click Cancel.
+4. Click it again and click ""Close registration"".","The dialog says ""Close registration?"". Cancel changes nothing. After you confirm, a message says the tournament is now Registration Closed. The top of the page shows that roster registration is closed.",,,,,,
+SETUP-66,P1,Tournament setup,Tournament states,lakeside-owner,"1. Continue with the same QA tournament on ""Tournament Settings"".
+2. Click the ""Move to"" button and confirm, one step at a time, until the tournament is Live.
+3. Read each dialog.","The dialogs come in this order: ""Start seeding?"", ""Finish seeding?"", ""Lock the draw?"", ""Start the tournament?"". You cannot skip a step. At the end the label is Live. (Seeding: strong players are placed apart in the draw.)",,,,,,
+SETUP-67,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use the QA tournament that is Live. Open ""Tournament Settings"" and the ""Scoring"" tab.
+2. Try to change the tournament ""Scoring Preset"".",The tournament scoring fields are disabled. A message says the scoring format is locked in this state.,,,,,,
+SETUP-68,P2,Tournament setup,Tournament states,lakeside-owner,"1. Use the QA tournament that is Live.
+2. Open the ""Manage"" menu on the dashboard and click ""Share Scoring Link"".
+3. Copy the link and open it in a private window.","A message says ""Scoring link copied!"". The link opens the ""Scorekeeper PIN"" page of your QA tournament.",,,,,,
+SETUP-69,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use a QA tournament that is Live and has matches that are not played. No match is on a court.
+2. On ""Tournament Settings"" click the button to move to Completed.
+3. Try to confirm without the tick.
+4. Tick ""I understand unfinished matches will have no result"" and click ""Complete anyway"".","The dialog title is ""Complete with matches unfinished?"" and it shows how many matches are not played. ""Complete anyway"" is disabled until you tick the box. Then the tournament is Completed.",,,,,,
+SETUP-70,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use a QA tournament that is Live and has a match on a court.
+2. Try to complete the tournament.","The tournament is not completed. An error says which matches are called, on court or in progress.",,,,,,
+SETUP-71,P1,Tournament setup,Tournament states,lakeside-owner,"1. Open ""Tournament Settings"" of a completed QA tournament.
+2. Click ""Reopen tournament"" and confirm.","A message says ""Tournament reopened. It is Live again."" Categories, entries and results are still there.",,,,,,
+SETUP-72,P1,Tournament setup,Delete a tournament,lakeside-owner,"1. Open ""Tournament Settings"" of a QA tournament that you do not need. It must not be Live.
+2. In ""Danger Zone"" click ""Delete Tournament"".
+3. Type a wrong name.
+4. Type the exact name and click ""Delete Permanently"".","""Delete Permanently"" is disabled until the name is exactly the same. Then a message says ""Tournament deleted"". The tournament is not in the list.",,,,,,
+SETUP-73,P1,Tournament setup,Delete a tournament,lakeside-owner,"1. Use a QA tournament that is Live and has no match on a court.
+2. Try to delete it in ""Tournament Settings"".
+3. Open the tournament list.","The message ""Failed to delete tournament"" is shown. A Live tournament must be completed before it can be deleted. The tournament is still in the list.",,,,,,
+REG-01,P1,Players and registration,Player self-registration,new user,"1. Open the registration page.
+2. Tick Men's Singles.
+3. Click ""Submit entry"".","You see ""Entry sent"", the event name and ""The organizer will confirm your entry.""",,,,,,
+REG-02,P1,Players and registration,Player self-registration,new user,"1. After REG-01, click ""My dashboard"".
+2. Look under ""My registrations"".",The tournament is listed with Men's Singles (Pending). You see only your own entries.,,,,,,
+REG-03,P1,Players and registration,Player self-registration,new user,"1. Open the registration page.
+2. Tick Men's Doubles.
+3. Type a partner's first and last name. Leave the partner's email empty.
+4. Click ""Submit entry"".",The entry is sent. The organizer sees one doubles entry with both names.,,,,,,
+REG-04,P2,Players and registration,Player self-registration,new user,"1. Open the registration page.
+2. Tick no event.
+3. Click ""Submit entry"".","You see ""Choose at least one event."" Nothing is sent.",,,,,,
+REG-05,P2,Players and registration,Player self-registration,new user,"1. Tick Mixed Doubles.
+2. Leave ""Partner's name"" empty.
+3. Click ""Submit entry"".","You see ""Enter your partner's name."" Nothing is sent.",,,,,,
+REG-06,P1,Players and registration,Player self-registration,new user,"1. After REG-01, open the registration page again.
+2. Tick Men's Singles again.
+3. Click ""Submit entry"".",The second entry is refused with an error message. The organizer still sees one Men's Singles entry for you.,,,,,,
+REG-07,P2,Players and registration,Player self-registration,new user,"1. Open the registration page.
+2. Try to change ""First name"", ""Last name"" and ""Email"".",You cannot change them. They come from your account.,,,,,,
+REG-08,P1,Players and registration,Player self-registration,signed out,"1. Open the registration page.
+2. Sign in as a new user when asked.","You are sent to the sign-in page first. After you sign in, you return to the registration page.",,,,,,
+REG-09,P1,Players and registration,Player self-registration,new user,"1. Ask the organizer to turn off ""Allow Self-Registration"" and save.
+2. Open the registration page.","You see ""Registration is currently closed"". There is no form to send. Turn the setting on again afterwards.",,,,,,
+REG-10,P2,Players and registration,Player self-registration,new user,"1. Ask the organizer to turn off ""Require Admin Approval"" and save.
+2. Enter an event you are not in yet.","You see ""Your entry is confirmed."" The dashboard shows the entry as Approved. Turn the setting on again afterwards.",,,,,,
+REG-11,P3,Players and registration,Player self-registration,new user,"1. Tick an event and type a partner's name.
+2. Refresh the page before you send it.
+3. Ask the organizer to look for your entry.",No half-finished entry was made. You can fill in the form again.,,,,,,
+REG-12,P1,Players and registration,Adding players and entries by hand,organizer,"1. Open Registrations.
+2. In the page's extra menu, choose ""Add Player"".
+3. Enter a made-up first name, last name and example.com email.
+4. Click ""Confirm"".","You see ""Player added successfully"". The player can now be picked in ""Add Registration"".",,,,,,
+REG-13,P1,Players and registration,Adding players and entries by hand,organizer,"1. Click ""Add Registration"".
+2. Pick Men's Singles and the player from REG-12.
+3. Click ""Confirm"".","You see ""Registration added"". The new entry is Approved, and the Approved count goes up by 1.",,,,,,
+REG-14,P1,Players and registration,Adding players and entries by hand,organizer,"1. Add a second player.
+2. Click ""Add Registration"" and pick Men's Doubles, a player and a partner.
+3. Click ""Confirm"".",One entry is added and shows both names. The first player is not offered in the Partner list.,,,,,,
+REG-15,P2,Players and registration,Adding players and entries by hand,organizer,"1. Click ""Add Registration"".
+2. Pick Men's Doubles and a player, but no partner.
+3. Click ""Confirm"".","You see ""Please select a partner for doubles registration"". Nothing is added.",,,,,,
+REG-16,P2,Players and registration,Adding players and entries by hand,organizer,"1. Click ""Add Registration"".
+2. Pick nothing.
+3. Click ""Confirm"".","You see ""Please select category and player"". The window stays open.",,,,,,
+REG-17,P1,Players and registration,Adding players and entries by hand,organizer,1. Add the player from REG-13 to Men's Singles a second time.,"You see ""A player in this entry is already entered in this category."" No second entry appears.",,,,,,
+REG-18,P2,Players and registration,Adding players and entries by hand,organizer,"1. Open ""Add Player"" and fill in all fields.
+2. Click ""Cancel"".
+3. Look for that name in the Player list of ""Add Registration"".",The player was not added.,,,,,,
+REG-19,P1,Players and registration,Import from a file,organizer,"1. Open Registrations and choose ""Import File"" in the extra menu.
+2. On ""Upload File"", choose the valid sample.","The preview says ""Preview (4 rows)"" and shows no issues. Hugo has skill 5, because an empty skill becomes 5.",,,,,,
+REG-20,P1,Players and registration,Import from a file,organizer,"1. After REG-19, click ""Import 4 Rows"".","You see ""Processed 4 row(s), created 4 registration(s)"". All 4 entries are Approved. Ivan and Theo are one doubles entry.",,,,,,
+REG-21,P1,Players and registration,Import from a file,organizer,1. Import the valid sample a second time.,"You see ""Processed 0 row(s), created 0 registration(s) (4 failed)"". No player or entry appears twice.",,,,,,
+REG-22,P1,Players and registration,Import from a file,organizer,"1. Open ""Import File"" and the ""Paste Data"" tab.
+2. Paste the invalid sample.
+3. Click ""Preview Rows"".","You see ""Issues found (5)"" for rows 2 to 6. Each line says what is wrong. The preview shows only Frank Goodrow.",,,,,,
+REG-23,P2,Players and registration,Import from a file,organizer,"1. After REG-22, click ""Import 1 Rows"".",Only Frank Goodrow is added. None of the 5 wrong rows is added.,,,,,,
+REG-24,P2,Players and registration,Import from a file,organizer,"1. Open the ""Paste Data"" tab.
+2. Leave the box empty.
+3. Click ""Preview Rows"".","You see ""Paste data first"".",,,,,,
+REG-25,P2,Players and registration,Import from a file,organizer,"1. Paste one new, valid row and click ""Preview Rows"".
+2. Click ""Start Over"".
+3. Click ""Cancel"".","""Start Over"" brings back the first step. Nothing was added.",,,,,,
+REG-26,P3,Players and registration,Import from a file,organizer,"1. On ""Upload File"", click ""Download Template"".
+2. Open the file.","The first line has the same 11 column names, in the same order, as the samples above.",,,,,,
+REG-27,P1,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Find a Pending entry.
+2. Choose ""Approve"".","You see ""Registration approved"". Pending goes down by 1 and Approved goes up by 1.",,,,,,
+REG-28,P1,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Find another Pending entry.
+2. Choose ""Reject"".","You see ""Registration rejected"". The entry is Rejected and no longer counts in ""Bracket ready"".",,,,,,
+REG-29,P1,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Find an Approved entry.
+2. Choose ""Withdraw"".","You see ""Registration withdrawn"". The entry is still listed as Withdrawn, and ""Bracket ready"" goes down by 1.",,,,,,
+REG-30,P1,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Find the Withdrawn entry.
+2. Choose ""Reinstate"", which means put the entry back.","You see ""Registration reinstated"". The entry is Approved again.",,,,,,
+REG-31,P2,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Tick 3 Pending entries.
+2. Click ""Approve All"".","You see ""3 registrations approved"". Only the 3 ticked entries change.",,,,,,
+REG-32,P2,Players and registration,"Approve, reject, withdraw and reinstate",new user,"1. Ask the organizer to reject your entry.
+2. Refresh your dashboard.
+3. Enter the same event again.",The dashboard shows Rejected. The new entry is accepted.,,,,,,
+REG-33,P2,Players and registration,Change an entry,organizer,"1. Open the three-dot menu of a singles entry.
+2. Choose ""Edit name"".
+3. Change the last name and click ""Save"".","You see ""Player name updated"". The new name shows in the list, also after a refresh.",,,,,,
+REG-34,P2,Players and registration,Change an entry,organizer,"1. Open the three-dot menu of a singles entry.
+2. Choose ""Reassign player"", which means give the entry to another player.
+3. Pick a player who is not in this event and click ""Save"".","You see ""Player reassigned"". The entry shows the new player.",,,,,,
+REG-35,P3,Players and registration,Change an entry,organizer,"1. Open ""Edit name"" for an entry.
+2. Change the name and click ""Cancel"".",The old name stays.,,,,,,
+REG-36,P2,Players and registration,Change an entry,organizer,"1. Open the details of an entry.
+2. Click the ""unpaid"" label next to Payment.
+3. Click it again.","You see ""Marked as paid"", then ""Marked as unpaid"". The label changes each time.",,,,,,
+REG-37,P2,Players and registration,"Search, filters and counts",organizer,"1. Type part of a player's name in Search.
+2. Type letters that match nobody.
+3. Clear the search.","First you see only matching entries, then none, then all entries again.",,,,,,
+REG-38,P2,Players and registration,"Search, filters and counts",organizer,"1. Click each count: Pending, Approved, Withdrawn and Rejected.",The list shows only entries with that status. The number of rows equals the count.,,,,,,
+REG-39,P2,Players and registration,"Search, filters and counts",organizer,"1. Choose Men's Singles in the category filter.
+2. Refresh the page.
+3. Click ""Show All"".","The filter stays after the refresh. A summary shows the players in the bracket and any byes. ""Show All"" brings every event back.",,,,,,
+REG-40,P2,Players and registration,Participants page,organizer,"1. On Registrations, click ""Participants"".","You see players with an Approved or Checked in entry. Players with only pending, rejected or withdrawn entries are not listed.",,,,,,
+REG-41,P2,Players and registration,Participants page,organizer,"1. Click the pencil of a player.
+2. Change the phone number and click ""Save Changes"".
+3. Refresh and open the player's row.","You see ""Player updated successfully"". The new phone number is still there.",,,,,,
+REG-42,P1,Players and registration,Participants page,organizer,"1. Click the bin of a player who has an entry.
+2. Read the question.
+3. Click ""Cancel"".","The app asks ""Delete Player?"" and says it cannot be undone. After ""Cancel"" the player and the entry are still there.",,,,,,
+REG-43,P1,Players and registration,Club players and profiles,organizer,"1. Open Players in the main menu.
+2. Search for a player from the import.","The player is found once, with entries, status and record.",,,,,,
+REG-44,P2,Players and registration,Club players and profiles,organizer,"1. In Players, open someone who played in a finished tournament.
+2. Compare wins, losses and ""Match History"" with that tournament's results.",The numbers and scores match.,,,,,,
+REG-45,P3,Players and registration,Club players and profiles,organizer,"1. In Players, open someone who has never played a match.","You see ""No stats yet. Stats are computed after tournament completion."" and ""No completed matches found.""",,,,,,
+REG-46,P2,Players and registration,Duplicate players,organizer,"1. Make two players with the same full name and different example.com emails. If the app shows possible matches, choose to create a new player.
+2. Open Players.
+3. Click ""Possible duplicates"".","The merge page opens. In Players, the two records show extra text so you can tell them apart.",,,,,,
+REG-47,P2,Players and registration,Duplicate players,organizer,"1. Click ""Merge players"".
+2. Pick the duplicate under ""Player One"" and the record to keep under ""Player Two"".
+3. Click ""Confirm Merge"".
+4. In the question, click ""Merge Players"".","You see ""Merge requested. A platform admin will review it."" Both players are still in the list.",,,,,,
+REG-48,P2,Players and registration,Duplicate players,organizer,"1. Pick two players on the merge page.
+2. Click ""Confirm Merge"".
+3. In the question, click ""Cancel"".",No request is sent. Both players stay the same.,,,,,,
+REG-49,P3,Players and registration,Duplicate players,organizer,1. Repeat REG-47 with the same duplicate player.,"The second request is refused, because the player already has an open merge request.",,,,,,
+REG-50,P1,Players and registration,Who can open these pages,outsider,"1. Copy the address of the Lakeside tournament's Registrations page.
+2. Open it as this login.","You see ""That page is for tournament staff."" You do not see the entries, emails or phone numbers.",,,,,,
+REG-51,P1,Players and registration,Who can open these pages,riverside-organizer,1. Open the same Lakeside address.,"You see ""That page is for tournament staff."" You cannot see or change Lakeside's entries.",,,,,,
+REG-52,P1,Players and registration,Who can open these pages,lakeside-checkin,1. Open the Registrations address of Lakeside Autumn Classic 2026.,"You see ""That page is for tournament organizers. Here is what your role can do."" The Check-in page opens instead.",,,,,,
+CHK-01,P1,Check-in,Front desk: Rapid,organizer,"1. Open Check-in.
+2. Type 2 or more letters of a singles player's name.
+3. Click ""Check In"" on that player's row.","You see the player's name with ""checked in"" and a bib number. The count goes up by 1. The player is first in ""Recent Check-ins"".",,,,,,
+CHK-02,P1,Check-in,Front desk: Rapid,organizer,"1. Check in the player who is in both singles and doubles.
+2. Open Registrations and look at both events.",The player is counted once at the desk. The singles entry is Checked in. The doubles entry stays Approved until the partner is checked in too.,,,,,,
+CHK-03,P1,Check-in,Front desk: Rapid,organizer,"1. Check in one player.
+2. Click ""Undo last check-in"".","You see ""Last check-in undone: the player is absent in all their events today"". The count goes down by 1.",,,,,,
+CHK-04,P2,Check-in,Front desk: Rapid,organizer,"1. After CHK-03, type that player's bib number in the box.
+2. Click the large ""Check In"" button.",The same player is checked in and keeps the same bib number.,,,,,,
+CHK-05,P2,Check-in,Front desk: Rapid,organizer,"1. Type a bib number that nobody has.
+2. Click the large ""Check In"" button.","You see ""Check-in failed"" and ""No matching participant for scanned code"". The count stays the same.",,,,,,
+CHK-06,P2,Check-in,Front desk: Rapid,organizer,1. Type a name that is not in the tournament.,"You see ""No player matches"" with the text you typed.",,,,,,
+CHK-07,P1,Check-in,Front desk: Rapid,organizer,1. Search for a player who is already checked in.,"The row says the player is checked in and has no ""Check In"" button.",,,,,,
+CHK-08,P2,Check-in,Front desk: Rapid,organizer,"1. Type part of a name.
+2. Use the down arrow key to choose a row and press Enter.
+3. Type another name and press Escape.",Enter checks in the chosen player. Escape clears the box and checks in nobody.,,,,,,
+CHK-09,P2,Check-in,Front desk: Rapid,organizer,"1. Click ""Bib start"" and enter 500.
+2. Check in a player who has no bib yet.
+3. Check in one more.",The bibs are the next free numbers from 500 up. No two players have the same bib.,,,,,,
+CHK-10,P2,Check-in,Front desk: Rapid,organizer,"1. Check in two players.
+2. Refresh the page.","The count is the same. Both players are still in ""Recent Check-ins"".",,,,,,
+CHK-11,P1,Check-in,Doubles partners,organizer,"1. Check in one player of a doubles pair.
+2. Read the message, then click ""Dismiss"".","The message says that the partner is not here yet. The partner stays absent, and the pair shows ""1 of 2 here"".",,,,,,
+CHK-12,P1,Check-in,Doubles partners,organizer,"1. Check in one player of another pair.
+2. Click ""Check in partner too"".",Both players are checked in. The count goes up by 2 in total.,,,,,,
+CHK-13,P1,Check-in,Front desk: Bulk,organizer,"1. Click ""Bulk"".
+2. Tick 3 players.
+3. Click ""Check In Selected (3)"".","You see ""3 participants checked in"". Only those 3 change. Each has a bib.",,,,,,
+CHK-14,P1,Check-in,Front desk: Bulk,organizer,"1. Check in 2 players with Bulk.
+2. Click ""Undo Bulk"" within 10 seconds.","You see ""Bulk undo complete (2 restored)"". Both players are Approved again and can be ticked.",,,,,,
+CHK-15,P3,Check-in,Front desk: Bulk,organizer,"1. Open Bulk with nobody ticked.
+2. Look at a player who is already checked in.","""Check In Selected (0)"" cannot be clicked. The checked-in player has no tick box.",,,,,,
+CHK-16,P2,Check-in,Check-in from Registrations,organizer,"1. Open Registrations and its ""Check-In"" tab.
+2. Check in one singles entry.
+3. Open the front desk.",The same player is checked in at the front desk too.,,,,,,
+CHK-17,P2,Check-in,Check-in from Registrations,organizer,"1. Try to check in an entry that is Pending, and one that is Withdrawn.","Neither has a ""Check In"" button in Registrations. Neither is found at the front desk, unless the player has another approved entry.",,,,,,
+CHK-18,P1,Check-in,Check-in from Registrations,organizer,"1. Do this after the draw is made, in a tournament that has started.
+2. Put a match with a checked-in player on a court.
+3. In Registrations, choose ""Undo Check-In"" for that player.",The undo is refused with a message. The player stays checked in and the match is not changed.,,,,,,
+CHK-19,P2,Check-in,History and a new day,organizer,"1. Check in 2 singles players.
+2. Open the ""History"" tab.
+3. Look at the ""Next day"" button.","Both players are listed with event and time, and are marked ""Staff"". The ""Next day"" button cannot be clicked today.",,,,,,
+CHK-20,P2,Check-in,History and a new day,organizer,"1. Open ""History"" one day after you checked players in. The day follows the club's time zone.
+2. Click ""Previous day"".",You see the players who were checked in on that day.,,,,,,
+CHK-21,P1,Check-in,History and a new day,organizer,1. Open the front desk one day after you checked players in. The day follows the club's time zone.,Players must check in again: the count starts at 0. Bib numbers stay the same.,,,,,,
+CHK-22,P1,Check-in,Volunteer with a PIN,organizer,"1. Open the tournament settings, then the Access tab.
+2. On the Check-in card, click ""Generate PIN"".
+3. Copy the PIN and the link.
+4. Refresh the page.","You see ""New Check-in PIN generated. It is shown only once."" After the refresh the PIN is no longer shown.",,,,,,
+CHK-23,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Signed out, open the link from CHK-22.
+2. Enter the PIN.
+3. Click ""Enter Volunteer Mode"".","The check-in desk opens without an account. The page shows the tournament's name and ""Volunteer mode"".",,,,,,
+CHK-24,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Search for a player and click ""Check In"".
+2. Click ""Undo"" in ""Recent Check-ins"".","The count goes up by 1, then down by 1. The player can be checked in again.",,,,,,
+CHK-25,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. On the PIN page, enter a wrong 6-digit PIN.","You see ""The tournament, role or PIN is not valid."" You stay on the PIN page.",,,,,,
+CHK-26,P3,Check-in,Volunteer with a PIN,check-in PIN,"1. Enter only 4 digits.
+2. Click ""Enter Volunteer Mode"".","You see ""PIN must be 6 to 8 digits"".",,,,,,
+CHK-27,P2,Check-in,Volunteer with a PIN,check-in PIN,"1. Do this case last, because it can block PIN sign-in from your office for up to 15 minutes.
+2. Enter a wrong 6-digit PIN 5 times, one after the other.
+3. Enter the right PIN.","You see ""Too many failed PIN attempts. Try again later or ask an organizer."" The right PIN works again after at most 15 minutes.",,,,,,
+CHK-28,P2,Check-in,Volunteer with a PIN,check-in PIN,"1. At the desk, click ""Exit volunteer mode"".
+2. Press the browser's Back button.",You are back at the PIN page. You must enter the PIN again to use the desk.,,,,,,
+CHK-29,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Ask the organizer to generate a new check-in PIN.
+2. On the PIN page, enter the old PIN.
+3. Enter the new PIN.",The old PIN is refused. The new PIN opens the desk.,,,,,,
+CHK-30,P1,Check-in,Kiosk,check-in PIN,"1. As organizer, open Categories and choose ""Open Check-in"" in the menu of Men's Singles.
+2. In a new private window, open the self check-in page.
+3. Enter the PIN under ""Front-desk PIN"" and click ""Unlock Kiosk"".
+4. Type a singles player's name, choose it and click ""Check In Me"".",You see that the player is checked in. After about 2 seconds the page clears itself for the next player.,,,,,,
+CHK-31,P2,Check-in,Kiosk,check-in PIN,"1. As organizer, choose ""Open Check-in"" for Men's Doubles.
+2. At the kiosk, choose a doubles pair.
+3. Click ""Check In Me + Partner"".",You see that the player and partner are checked in. Both count at the front desk.,,,,,,
+CHK-32,P2,Check-in,Kiosk,check-in PIN,"1. As organizer, choose ""Close Check-in"" for Men's Singles.
+2. At the kiosk, search for a player who is only in Men's Singles.","You see ""No matching participants found."" Choose ""Open Check-in"" again afterwards.",,,,,,
+CHK-33,P1,Check-in,Players check themselves in,new user,"1. Make sure you have an approved singles entry and check-in is open for it.
+2. Open the self check-in page.
+3. Click ""Check in"".","You see ""You are checked in."" and the time. You also count as checked in at the front desk.",,,,,,
+CHK-34,P1,Check-in,Players check themselves in,new user,"1. Ask the organizer to choose ""Close Check-in"" for your event.
+2. Open the self check-in page before you are checked in.","You see ""Check-in is not open yet."" There is no ""Check in"" button.",,,,,,
+CHK-35,P2,Check-in,Players check themselves in,new user,"1. Ask the organizer to turn off ""Players can check themselves in"" on the Registration tab of the settings, and save.
+2. Open the self check-in page before you are checked in.","You see ""Self check-in is off for this tournament. See the front desk.""",,,,,,
+CHK-36,P2,Check-in,Players check themselves in,outsider,1. Open the self check-in page of a tournament you have not entered.,"You see ""No entry found"". You cannot search for or check in other players.",,,,,,
+CHK-37,P1,Check-in,"Two people at once, and permissions",organizer,"1. Two testers open the front desk in two browsers.
+2. Both search for the same player.
+3. Both click ""Check In"" at the same moment.
+4. Both refresh.",The player is counted once and has one bib number. Both testers see the same count.,,,,,,
+CHK-38,P1,Check-in,"Two people at once, and permissions",lakeside-checkin,"1. Sign in.
+2. Open Check-in for Lakeside Autumn Classic 2026. Do not check anyone in.
+3. Type the address of that tournament's settings.","The Check-in page opens. The settings do not open, and a message says the page is for tournament organizers.",,,,,,
+CHK-39,P1,Check-in,"Two people at once, and permissions",lakeside-scorer,1. Type the Check-in address of Lakeside Autumn Classic 2026.,The Check-in page does not open. You are sent to the match list.,,,,,,
+DRAW-01,P1,Draws and schedule,Seeding,organizer,"1. In your QA- tournament, add a Single Elimination category with Enable Seeding on. A seed is a rank given to a strong player.
+2. Add and approve 8 entries.
+3. On the Categories page, open the three-dot menu of the category and choose Seeds.
+4. Press Auto-assign Top 4, then Done.
+5. Open Seeds again.","The Manage Seeds window shows ""8 players"". You see ""Auto-assigned top 4 seeds"". The first 4 players in the list have seeds 1 to 4 and the others show Unseeded. This is the same after you open it again.",,,,,,
+DRAW-02,P2,Draws and schedule,Seeding,organizer,"1. Open Manage Seeds for a category with 8 approved entries and no draw.
+2. Press Auto-assign All.
+3. Press Clear All.","First you see ""Auto-assigned all 8 seeds"" and seeds 1 to 8 with no repeats. Then you see ""All seeds cleared"" and every player shows Unseeded.",,,,,,
+DRAW-03,P2,Draws and schedule,Seeding,organizer,"1. Open Manage Seeds when players A, B and C have seeds 1, 2 and 3.
+2. Type 1 for an unseeded player D and press Enter.","D gets seed 1. A moves to 2, B to 3 and C to 4. No seed number is used twice.",,,,,,
+DRAW-04,P3,Draws and schedule,Seeding,organizer,"1. Open Manage Seeds.
+2. Type a new number for a player, but do not press Enter.
+3. Press the Esc key.",The typed number goes away and the old value comes back. Nothing is saved.,,,,,,
+DRAW-05,P2,Draws and schedule,Seeding,organizer,"1. Open Manage Seeds and set one seed.
+2. Refresh the browser page.
+3. Open Manage Seeds again.",The seed you set is still there.,,,,,,
+DRAW-06,P2,Draws and schedule,Seeding,organizer,"1. Add a category with Enable Seeding on and 6 entries. Approve 4 and leave 2 pending.
+2. Look at the category card.
+3. Open Manage Seeds.",Only the 4 approved players are in the list. The card warns that 2 are pending and will not be in the bracket until approved.,,,,,,
+DRAW-07,P3,Draws and schedule,Seeding,organizer,"1. Add a category with Enable Seeding on and only 3 approved entries.
+2. Open its three-dot menu on the Categories page.",There is no Seeds choice in the menu. It appears when the category has 4 approved entries.,,,,,,
+DRAW-08,P1,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category (one loss and you are out) with 8 approved entries. Seed them 1 to 8.
+2. On the Categories page, press Generate Bracket on its card.","You see ""Bracket generated successfully!"" and the Brackets page opens. Round 1 has 4 matches: seeds 1 v 8, 4 v 5, 2 v 7 and 3 v 6. There are 3 rounds and 7 matches in total.",,,,,,
+DRAW-09,P1,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with 5 approved entries. Seed them 1 to 5.
+2. Read the message on the card.
+3. Press Generate Bracket.","The card says that 5 players will create a bracket of 8 with 3 byes. A bye means the player goes to the next round without playing. Seeds 1, 2 and 3 get the byes. Only 1 match is played in round 1: seed 4 v seed 5. In total 4 matches are played.",,,,,,
+DRAW-10,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 2 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw has 1 match, the final. There are no byes.",,,,,,
+DRAW-11,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 3 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw has 1 bye and 2 rounds. One match is played in round 1, then the final. In total 2 matches are played.",,,,,,
+DRAW-12,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 6 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw has 2 byes and 3 rounds. In round 1, 2 matches are played. In total 5 matches are played. No player starts in two places.",,,,,,
+DRAW-13,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 7 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw has 1 bye and 3 rounds. In round 1, 3 matches are played. In total 6 matches are played.",,,,,,
+DRAW-14,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 9 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw has 16 places, 7 byes and 4 rounds. In round 1, only 1 match is played. In total 8 matches are played.",,,,,,
+DRAW-15,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with exactly 16 approved entries.
+2. Press Generate Bracket on its card.
+3. Look at the draw.","The draw is full, with no byes. It has 4 rounds, 8 matches in round 1 and 15 matches in total.",,,,,,
+DRAW-16,P1,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with only 1 approved entry.
+2. Look at the card and its three-dot menu.",Generate Bracket is not offered. You cannot make a draw with fewer than 2 approved entries.,,,,,,
+DRAW-17,P2,Draws and schedule,Single elimination and byes,organizer,"1. Add a Single Elimination category with 5 entries. Approve 4 and leave 1 pending.
+2. Press Generate Bracket.",The draw has only the 4 approved players. The pending player is not in it.,,,,,,
+DRAW-18,P1,Draws and schedule,Double elimination and round robin,organizer,"1. Add a Double Elimination category (a player is out after 2 losses) with 4 approved entries.
+2. Generate the bracket.
+3. Play every match. Let the player without a loss win the grand final.",A player who loses once moves to the losers side and plays again. A player who loses twice is out. In total 6 matches are played. No second grand final is needed.,,,,,,
+DRAW-19,P2,Draws and schedule,Double elimination and round robin,organizer,"1. Make another Double Elimination category with 4 approved entries and generate the bracket.
+2. Play it so that the player from the losers side wins the first grand final.","A second grand final must now be played, because both players have one loss. In total 7 matches are played. The winner of the second grand final is the champion.",,,,,,
+DRAW-20,P1,Draws and schedule,Double elimination and round robin,organizer,"1. Add a Round Robin category (everyone plays everyone) with 5 approved entries.
+2. Generate the draw.
+3. Count the matches on the Brackets page.",There are 10 matches. Every player meets each other player exactly once.,,,,,,
+DRAW-21,P2,Draws and schedule,Double elimination and round robin,organizer,"1. Generate the draw for a Round Robin category with 2 approved entries.
+2. Generate the draw for a Round Robin category with 6 approved entries.",With 2 entries there is 1 match. With 6 entries there are 15 matches.,,,,,,
+DRAW-22,P1,Draws and schedule,Making a draw again,organizer,"1. Open the Categories page for a category with a Single Elimination draw. Its schedule must not be published.
+2. In its three-dot menu choose Regenerate Bracket.
+3. Read the window and press Cancel.","The window ""Regenerate Bracket?"" warns that all matches and scores will be cleared. After Cancel, the draw and scores are the same as before.",,,,,,
+DRAW-23,P1,Draws and schedule,Making a draw again,organizer,"1. Generate a Single Elimination draw with 8 seeded players and enter one result.
+2. In the three-dot menu choose Regenerate Bracket, then confirm.","You see a message that starts with ""Bracket regenerated successfully!"". There is one new draw with the same 8 players and seeds. The old result is gone.",,,,,,
+DRAW-24,P2,Draws and schedule,Making a draw again,organizer,"1. Generate a bracket and publish its schedule.
+2. Open the three-dot menu of the category.",Regenerate Bracket is not in the menu while the schedule is published.,,,,,,
+DRAW-25,P2,Draws and schedule,Making a draw again,organizer,"1. Generate a bracket for a category.
+2. Look at the buttons on its card and in its three-dot menu.","Generate Bracket is no longer offered, so you cannot put a second draw on top of the first one. Delete Category cannot be used now.",,,,,,
+DRAW-26,P1,Draws and schedule,Making a draw again,lakeside-owner and organizer,"1. Open the Categories page of the same QA- tournament in two browsers, one for each login.
+2. Prepare a category with 8 approved entries and no draw.
+3. Press Generate Bracket in both browsers at almost the same time.
+4. Refresh both.","Only one draw is made. The other person may see an error message. Both browsers show the same draw after the refresh, and no match is doubled.",,,,,,
+DRAW-27,P1,Draws and schedule,Pools and standings,organizer,"1. Add a Pool Play to Elimination category with Teams per Pool set to 4. A pool is a small group where everyone plays everyone.
+2. Add 8 approved entries and seed them. Keep the draw method Balanced (Serpentine).
+3. Press Generate Pools.
+4. Open the Pool Play tab on the Brackets page.",There are 2 pools with 4 players each and 12 matches in total. Seeds 1 and 2 are in different pools. There is no knockout draw yet.,,,,,,
+DRAW-28,P2,Draws and schedule,Pools and standings,organizer,"1. Add a Pool Play to Elimination category with Teams per Pool 4 and 5 approved entries. Generate the pools.
+2. Do the same with 9 approved entries in another category.",With 5 entries there are 2 pools (3 and 2 players) and 4 matches to play. With 9 entries there are 3 pools of 3 players and 9 matches to play.,,,,,,
+DRAW-29,P2,Draws and schedule,Pools and standings,organizer,"1. Generate pools, but do not publish the schedule or play a match.
+2. In the three-dot menu choose Regenerate Pools.
+3. Confirm in the window.","The window warns that scores and schedule times will be lost. Then you see ""Pools regenerated successfully!"". Every player is in exactly one pool.",,,,,,
+DRAW-30,P1,Draws and schedule,Pools and standings,organizer,"1. Generate pools and finish one pool match.
+2. If Regenerate Pools is in the three-dot menu, choose it and confirm.","The pools do not change and the result is still there. If the choice was offered, you see an error message.",,,,,,
+DRAW-31,P1,Draws and schedule,Pools and standings,organizer,"1. Make one pool of 3 players: A, B and C.
+2. Enter A beats B 21-10, 21-10.
+3. Enter B beats C 21-10, 21-10.
+4. Enter C beats A 21-19, 21-19.
+5. Open the Standings tab.","Each player has 1 win, 1 loss and 3 match points (a win gives 2, a loss gives 1). The game difference is 0 for all. The point difference decides: A is first (+18), B is second (0), C is third (-18).",,,,,,
+DRAW-32,P1,Draws and schedule,Pools and standings,organizer,"1. Make one pool of 4 players: A, B, C and D.
+2. Enter A beats B 2 games to 1, A beats C 2-1 and D beats A 2-0.
+3. Enter B beats C 2-0, B beats D 2-0 and C beats D 2-0.
+4. Open the Standings tab.","A and B both have 2 wins. A is first because A won the match against B, even though B has a better game difference. C is third and D is fourth.",,,,,,
+DRAW-33,P1,Draws and schedule,From pools to the knockout,organizer,"1. Play all matches of a category with 2 pools of 4.
+2. On the Categories page press Advance to Elimination.
+3. Choose the ranking method Top N per Pool and 2 qualifiers per pool.
+4. Read the preview, then press Create knockout draw.","The preview marks 4 players as Advances and 4 as Eliminated. You see ""Bracket generated — 4 players advancing"". The semi-finals are the Pool 1 winner v the Pool 2 second, and the Pool 2 winner v the Pool 1 second.",,,,,,
+DRAW-34,P2,Draws and schedule,From pools to the knockout,organizer,"1. Open Advance to Elimination for a finished pool stage and choose Global Top N.
+2. Lower the number of players advancing as far as you can.
+3. Raise it as far as you can.
+4. Press Cancel.",You cannot go below 2 or above the number of players. The preview changes each time. After Cancel there is no knockout draw.,,,,,,
+DRAW-35,P2,Draws and schedule,From pools to the knockout,organizer,"1. Make one pool of 3 players: A, B and C.
+2. Enter A beats B, B beats C and C beats A, all 21-15, 21-15.
+3. Open Advance to Elimination and choose Top N per Pool with 2 qualifiers.",The window says that the players are level and asks you to choose who advances. Create knockout draw stays off until you choose the players or press Draw lots.,,,,,,
+DRAW-36,P2,Draws and schedule,From pools to the knockout,organizer,"1. Create the knockout draw from the pools.
+2. On the Brackets page, open the Pool Play tab and then the Bracket tab.
+3. Refresh the page and open both tabs again.","The Bracket tab shows the knockout draw. The Pool Play tab still shows the pool results, and they have not changed.",,,,,,
+DRAW-37,P3,Draws and schedule,From pools to the knockout,organizer,"1. Finish all pool matches in a Pool Play to Elimination category with 8 players, but do not create the knockout draw.
+2. In its three-dot menu choose Regenerate Levels. Levels split players into groups of similar strength.
+3. Set 2 levels and the mode Global Bands. Enter the counts 4 and 3.
+4. Change the counts to 4 and 4, then press Generate Levels.","With 4 and 3 there is a warning that the counts must total 8, and Generate Levels is off. With 4 and 4 you see ""Level brackets generated successfully"". The Brackets page then has a list named ""Select Level Bracket (Optional)"".",,,,,,
+DRAW-38,P1,Draws and schedule,Looking at a draw,lakeside-scorer,"1. Open the Brackets page of Lakeside Autumn Classic 2026.
+2. Choose a category that has a draw.
+3. Look for a button that makes, changes or deletes a draw.","You can read the draw. There is no button to make, change or delete it.",,,,,,
+DRAW-39,P2,Draws and schedule,Looking at a draw,organizer,"1. Open the Brackets page of a category with a draw in one browser window.
+2. In a second window, finish a match of that category.
+3. Go back to the first window and wait. Do not refresh.",The result appears and the winner moves to the next match without a refresh.,,,,,,
+DRAW-40,P3,Draws and schedule,Looking at a draw,organizer,"1. Open the Brackets page and choose no category.
+2. Choose a category that has no draw yet.","First you see ""Select a category to view its bracket"". Then you see a clear message that there is no bracket or pool draw yet, not a broken page.",,,,,,
+SCHED-01,P1,Draws and schedule,Planning a day,organizer,"1. In your QA- tournament with 2 courts and a draw of 8, open the Planner.
+2. Choose the day, add the category and keep the other settings.
+3. Press Preview.
+4. Refresh the page.","Preview says how many matches would be planned and shows them in the grid. After the refresh they are gone, because Preview saves nothing.",,,,,,
+SCHED-02,P1,Draws and schedule,Planning a day,organizer,"1. Set up the same plan again.
+2. Press Apply.
+3. Refresh the page.","You see ""Schedule applied for"" and the day. The matches are in the grid as Draft and are still there after the refresh. No court has two matches at the same time.",,,,,,
+SCHED-03,P2,Draws and schedule,Planning a day,organizer,"1. Open the Planner and leave out every category. Press Preview.
+2. Add a category and set End earlier than Start. Press Preview.","First you see ""Pick at least one category."" Then you see ""The end time must be after the start time."" Nothing is planned.",,,,,,
+SCHED-04,P2,Draws and schedule,Planning a day,organizer,"1. Set Match length to 0 and press Preview.
+2. Set Match length to 601 and press Preview.
+3. Set Match length to 30 and Rest between matches to 601. Press Preview.","For 0 and 601 you see ""Match length must be 1 to 600 minutes."" For the rest time you see ""Rest must be 0 to 600 minutes.""",,,,,,
+SCHED-05,P2,Draws and schedule,Planning a day,organizer,"1. Use a draw of 8 with 1 court.
+2. Set Start 09:00, End 10:00 and Match length 30.
+3. Press Preview.","No more than 2 matches are planned, all between 09:00 and 10:00. The others are in the ""Not planned"" list, each with a reason.",,,,,,
+SCHED-06,P1,Draws and schedule,Planning a day,organizer,"1. Put the same player in two categories and generate both draws.
+2. Plan both categories on one day with Rest between matches 15.
+3. Press Apply and check every match of that player.",The player is never on two courts at once. There are at least 15 minutes between the end of one match and the start of the next.,,,,,,
+SCHED-07,P2,Draws and schedule,Planning a day,organizer,"1. Plan 2 categories with 2 courts and choose One after another. Press Preview.
+2. Choose Split courts with Borrow idle courts off. Press Preview.","With One after another, the first category in the list has priority. With Split courts, each category uses its own court.",,,,,,
+SCHED-08,P2,Draws and schedule,Planning a day,organizer,"1. Plan a Single Elimination draw of 8 and press Apply.
+2. Look at the semi-finals and the final in the grid.","Later rounds also have times, before the players are known. They show a placeholder instead of names. Each later round starts after the matches that lead to it have ended.",,,,,,
+SCHED-09,P2,Draws and schedule,Planning a day,organizer,"1. Plan a Single Elimination draw with 5 entries and press Apply.
+2. Count the planned matches.",4 matches are planned. The 3 byes have no time and no court.,,,,,,
+SCHED-10,P3,Draws and schedule,Planning a day,organizer,"1. Apply a plan.
+2. Press Export to Excel.
+3. Open the file.","The file has the same matches, courts and times as the grid.",,,,,,
+SCHED-11,P1,Draws and schedule,Moving and locking matches,organizer,"1. Apply a plan that leaves free time on a court.
+2. On a draft match press ""Move this match"".
+3. Choose another court and a free time. Press Save.
+4. Refresh the page.","You see ""Match moved"". The match is at the new court and time, also after the refresh.",,,,,,
+SCHED-12,P1,Draws and schedule,Moving and locking matches,organizer,"1. Open ""Move this match"" for a draft match.
+2. Choose the court and start time of another match with different players. Press Save.",The move is refused. The message says which match has the court. The match stays where it was.,,,,,,
+SCHED-13,P1,Draws and schedule,Moving and locking matches,organizer,"1. Find a player with two planned matches in different categories.
+2. Move one of them to a free court at the same time as the other. Press Save.",The move is refused because the player is already playing at that time. You cannot choose to do it anyway.,,,,,,
+SCHED-14,P2,Draws and schedule,Moving and locking matches,organizer,"1. Find a player with two planned matches.
+2. Move one so that it starts 5 minutes after the other ends, on a free court. Press Save.
+3. In the ""Move anyway?"" window leave the reason empty.
+4. Press Cancel.",The window says that the player would not get the minimum rest. Without a reason you cannot continue. After Cancel the match has not moved.,,,,,,
+SCHED-15,P2,Draws and schedule,Moving and locking matches,organizer,"1. Do the same move as in SCHED-14.
+2. Enter a reason and press Move anyway.",The match moves to the new time.,,,,,,
+SCHED-16,P1,Draws and schedule,Moving and locking matches,organizer,"1. Press the lock icon on a draft match.
+2. Try to move this match to a free time.
+3. Change the start time of the plan and press Apply again.","The move is refused until you unlock the match. After Apply, the locked match has the same court and time as before. The other draft matches are planned again around it.",,,,,,
+SCHED-17,P2,Draws and schedule,Moving and locking matches,organizer,"1. Open ""Move this match"" for a draft match.
+2. Press Take off the plan.
+3. In the list of matches not yet scheduled, choose the match.
+4. Pick a court and time and press Save.","You see ""Match taken off the plan"" and the match is in the not yet scheduled list. After Save it is in the grid again.",,,,,,
+SCHED-18,P2,Draws and schedule,Court time,organizer,"1. In the Planner, find the Court time card. Court time is the period when your tournament may use a court.
+2. Add Court 1 from 09:00 to 12:00.
+3. Try to move a match to Court 1 at 13:00.","You see ""Court time added"". The move is refused, because it is outside the court time of the tournament for that day.",,,,,,
+SCHED-19,P2,Draws and schedule,Court time,organizer,"1. Add Court time for a court and plan one match inside it.
+2. Try to remove that Court time.",It is refused. The message says that 1 planned match is in this time and that you must move it first.,,,,,,
+SCHED-20,P1,Draws and schedule,Publishing and delays,"organizer, then signed out","1. As organizer, apply a plan but do not publish it.
+2. Signed out, open the public schedule of the tournament.
+3. As organizer, press Publish for the category in the Planner.
+4. Refresh the public page.","Before Publish, the times are not on the public page. After Publish, the public page shows the same courts and times as the Planner.",,,,,,
+SCHED-21,P1,Draws and schedule,Publishing and delays,"organizer, then signed out","1. Publish a category in the Planner.
+2. Press Unpublish for it.
+3. Look at the grid.
+4. Signed out, refresh the public schedule.",The matches are Draft again and keep their court and time in the Planner. The public page no longer shows those times.,,,,,,
+SCHED-22,P2,Draws and schedule,Publishing and delays,organizer,"1. Publish a category.
+2. Press ""Move this match"" on a published match.
+3. Try to save a new time, then try to take it off the plan.",Both are refused. You are told to unlock or unpublish it first.,,,,,,
+SCHED-23,P2,Draws and schedule,Publishing and delays,organizer,"1. Publish the schedule of a category.
+2. On the Categories page open its three-dot menu and choose Unpublish Schedule.
+3. Open the Planner.",You see that the published schedule was cleared for matches that have not started. In the Planner these matches have no time. Finished matches and matches on court do not change.,,,,,,
+SCHED-24,P2,Draws and schedule,Publishing and delays,"organizer, then signed out","1. Plan and publish one match that starts 5 minutes from now.
+2. Do not start it. Wait until 5 minutes after its start time.
+3. Signed out, open the public schedule.",The match is marked Delayed.,,,,,,
+SCHED-25,P2,Draws and schedule,Two organizers and access,lakeside-owner and organizer,"1. Open the Planner for the same QA- tournament and day in two browsers.
+2. Move a match in the first browser.
+3. In the second browser, without a refresh, move a different match to the same court and time.",The second move is refused with a clear reason. No court has two matches at once. Both browsers show the same plan after a refresh.,,,,,,
+SCHED-26,P1,Draws and schedule,Two organizers and access,"lakeside-scorer, then signed out","1. Copy the address of the Planner of Lakeside Autumn Classic 2026 from an organizer.
+2. Open it as lakeside-scorer.
+3. Sign out and open it again.","The scorer cannot open the Planner. When signed out, you are sent to the sign-in page.",,,,,,
+CTRL-01,P1,Match control,Ready queue,organizer,"1. Open Match Control in a QA- tournament that is running, with 2 courts, published times and checked-in players.
+2. Compare the numbers at the top with the courts and the Ready Queue. The queue is the list of matches waiting for a court.","The numbers for live, courts free, in queue and done match what you see on the page.",,,,,,
+CTRL-02,P2,Match control,Ready queue,organizer,"1. Choose one category in the Category filter.
+2. Choose All Categories again.",First the queue shows only matches of that category. Then all waiting matches are back.,,,,,,
+CTRL-03,P1,Match control,Ready queue,organizer,"1. Generate a draw and plan it in the Planner, but do not publish it.
+2. Open Match Control and look at the queue.
+3. Press Publish schedule and confirm.","Before publishing, the matches show ""Needs a published time"" and cannot go on court. After you confirm, you see ""Schedule published for"" and the number of matches.",,,,,,
+CTRL-04,P1,Match control,Ready queue,organizer,"1. Publish a match where one player is not checked in.
+2. Look at it in the queue.
+3. Check in the player and go back to Match Control.","First the match shows that it waits for check-in, and it has no Assign button. After the check-in, it can go on court.",,,,,,
+CTRL-05,P3,Match control,Ready queue,organizer,"1. Put every waiting match on court or finish it.
+2. Look at the queue.","The queue says ""No matches ready"" and ""All caught up!"".",,,,,,
+CTRL-06,P1,Match control,Putting a match on court,organizer,"1. Press Assign on a ready match in the queue.
+2. Choose a free court and confirm.","You see ""Court assigned - match is now live"". The match is on that court card and is no longer in the queue. The number of free courts goes down by 1.",,,,,,
+CTRL-07,P1,Match control,Putting a match on court,organizer,"1. Press Assign on a free court card.
+2. Choose a match and press Assign to Court.","You see ""Match assigned to court!"". The right players are on that court.",,,,,,
+CTRL-08,P2,Match control,Putting a match on court,organizer,"1. Put a match on Court 1.
+2. Press Assign on another match in the queue and look at the list of courts.
+3. Press Cancel.",Court 1 is not in the list. After Cancel nothing has changed.,,,,,,
+CTRL-09,P2,Match control,Putting a match on court,organizer,"1. Put a match on court.
+2. Refresh the browser page.",The match is still on the same court with the same score.,,,,,,
+CTRL-10,P1,Match control,Putting a match on court,organizer,"1. Put a match on Court 1 and score a few points.
+2. Press Release on the court card.
+3. Choose ""Keep scores and continue later"" and press Release.
+4. Assign the match to Court 2.",The match goes back to the queue and Court 1 is free. On Court 2 the match continues with the same points.,,,,,,
+CTRL-11,P2,Match control,Putting a match on court,organizer,"1. Put a match on court and score a few points.
+2. Press Release.
+3. Choose ""Clear scores and restart match"" and press Release.
+4. Assign the match to a court again.",The match starts again at 0-0 with no old points.,,,,,,
+CTRL-12,P2,Match control,Putting a match on court,organizer,"1. Put a match on court.
+2. Press Release, then press Cancel.",The match is still on court and its score has not changed.,,,,,,
+CTRL-13,P1,Match control,Calling matches,organizer,"1. Press Call next on a free court. Calling tells players to come to a court before the match starts.
+2. Choose a match.","You see ""Called to"" and the court name. The court card says ""Called to court"" and shows how long ago. The match has not started.",,,,,,
+CTRL-14,P1,Match control,Calling matches,organizer,"1. Call a match to a free court.
+2. Press Start on the court card.","You see ""Match started on"" and the court name. The match is now live on that court.",,,,,,
+CTRL-15,P2,Match control,Calling matches,organizer,"1. Call a match to a free court.
+2. Press Undo.",You see that the call was withdrawn. The match is waiting in the queue and the court is free.,,,,,,
+CTRL-16,P2,Match control,Calling matches,organizer,"1. Call a match to a free court.
+2. Press Replace and choose another match.",You see that the call was replaced. The new match is called to the court and the first match is back in the queue.,,,,,,
+CTRL-17,P1,Match control,Calling matches,organizer,"1. While a match is playing on Court 1, press Call next on that court.
+2. Choose a match with other players.
+3. Finish the match that is playing.","The called match is shown under ""On deck"", which means it is next. When the first match ends, the called match takes the court. You do not have to call it again.",,,,,,
+CTRL-18,P2,Match control,Calling matches,organizer,"1. Make sure that no match is waiting.
+2. Look at Call next on a free court.","Call next is off and the reason is ""No match is waiting"".",,,,,,
+CTRL-19,P2,Match control,Calling matches,organizer,"1. Make sure that every waiting match is blocked, for example because no player is checked in.
+2. Look at Call next on a free court.",Call next is off and a reason is shown. The queue also shows why each match is blocked.,,,,,,
+CTRL-20,P1,Match control,Blocked matches,organizer,"1. Put player A in two categories.
+2. Put a match of player A on Court 1.
+3. Find the other match of player A in the queue.","The other match says that player A is on Court 1. It cannot be called to a court, and it has no Override button.",,,,,,
+CTRL-21,P1,Match control,Blocked matches,organizer,"1. Keep the minimum rest time of the tournament at 15 minutes.
+2. Finish a match of player A, who also has another match waiting.
+3. Look at that match in the queue right away.","The match says that player A is resting, and until what time. Override is offered.",,,,,,
+CTRL-22,P2,Match control,Blocked matches,organizer,"1. On a match that is blocked only by rest, press Override.
+2. Choose a court and leave the reason empty.
+3. Enter a reason and press ""Override and call"".","You cannot continue without a reason. With a reason, the match is called to the court.",,,,,,
+CTRL-23,P3,Match control,Blocked matches,organizer,"1. Press Override on a match that is blocked only by rest.
+2. Enter a reason, then press Cancel.",The match is still in the queue and is still blocked by rest.,,,,,,
+CTRL-24,P1,Match control,Auto-assign and hold,organizer,"1. Publish a match that starts within 10 minutes. Its players are checked in and rested, and a court is free.
+2. Turn on Auto-assign and stay on the page.","The match goes to a free court without any other click. You see ""Auto-assigned to"" and the court name.",,,,,,
+CTRL-25,P2,Match control,Auto-assign and hold,organizer,"1. Turn off Auto-assign.
+2. Refresh the page.
+3. Leave a ready match and a free court for 2 minutes.",The switch is still off after the refresh. No match goes on court by itself.,,,,,,
+CTRL-26,P2,Match control,Auto-assign and hold,organizer,"1. With Auto-assign on, press Release on a court with a match.
+2. Keep ""Hold this match (do not auto-assign it again)"" checked and press Release.
+3. Wait 1 minute, then press Resume on the match.",The match shows On hold and does not go back on court by itself. After Resume you see that it is back in the queue.,,,,,,
+CTRL-27,P1,Match control,Results from Match Control,organizer,"1. Put a match on court.
+2. Press Enter final score on the court card.
+3. Enter 21-15 and 21-18. Leave game 3 empty. Press Save Scores.","You see ""Scores saved"". The match is finished with the right winner. The court is free and the draw shows the result.",,,,,,
+CTRL-28,P1,Match control,Results from Match Control,organizer,"1. Open Enter final score for a match on court.
+2. Enter 20-15 in game 1 and press Save Scores.
+3. Change it to 25-10 and press Save Scores.",Both are refused. For 20-15 you see that game 1 is not finished. For 25-10 you see that it is not a possible score. The match is still on court.,,,,,,
+CTRL-29,P2,Match control,Results from Match Control,organizer,"1. Open Enter final score for a match on court.
+2. Enter 30-29 and 22-20 for the same player. Press Save Scores.","The scores are accepted. 30 is the highest score in a game. From 20-20, a player must lead by 2 or reach 30 first.",,,,,,
+CTRL-30,P2,Match control,Results from Match Control,organizer,"1. Open Enter final score.
+2. Enter 21-10, 21-10 and 21-10. Try to save.
+3. Clear game 2 and game 3. Try to save.","First you see that game 3 was not needed. Then you see ""Enter enough games for one side to win 2."" Nothing is saved.",,,,,,
+CTRL-31,P1,Match control,Results from Match Control,organizer,"1. Put a match on court and score no points.
+2. Press Enter final score, then End match early.
+3. Choose Walkover (one side did not play) and choose the winner.
+4. Press Record walkover.","You see ""Walkover recorded."" and the name of the winner. The winner moves on in the draw. No points are recorded and the court is free.",,,,,,
+CTRL-32,P1,Match control,Results from Match Control,organizer,"1. Put a match on court and score a few points.
+2. Press Enter final score, then End match early.
+3. Try to choose Walkover.
+4. Choose the winner and press Record retirement.","Walkover is off, because play has started. A retirement means that one side stopped during the match. You see ""Retirement recorded."" and the name of the winner.",,,,,,
+CTRL-33,P1,Match control,"Maintenance, alerts and access",organizer,"1. On the Courts page, press Set maintenance on a free court. Maintenance means that the court cannot be used for now.
+2. Try to confirm with an empty reason.
+3. Enter a reason and confirm.
+4. Go to Match Control.","You cannot confirm without a reason. After you confirm, Match Control has an alert that the court is in maintenance. The court is not in the list when you assign a match.",,,,,,
+CTRL-34,P2,Match control,"Maintenance, alerts and access",organizer,"1. On the Courts page, press Set available on the court in maintenance.
+2. Go to Match Control.","You see that the court is now available, and you can put a match on it.",,,,,,
+CTRL-35,P1,Match control,"Maintenance, alerts and access",organizer,"1. Call a match to a free court in Match Control.
+2. On the Courts page, try to set that court to maintenance.",It is refused with an error message. The match is still called to that court.,,,,,,
+CTRL-36,P3,Match control,"Maintenance, alerts and access",organizer,"1. Leave a match on court for more than 30 minutes.
+2. Look at the Alerts panel.","There is an alert named ""Match Running Long"" for that match.",,,,,,
+CTRL-37,P1,Match control,"Maintenance, alerts and access",lakeside-owner and organizer,"1. Open Match Control of the same QA- tournament in two browsers. Only one court is free.
+2. In both browsers, press Assign on that court and choose different matches.
+3. Confirm in both at almost the same time.
+4. Refresh both.","Only one match goes on the court. The other person gets a clear message, and that match is still in the queue. Both browsers show the same thing.",,,,,,
+CTRL-38,P1,Match control,"Maintenance, alerts and access","lakeside-scorer, then signed out","1. Copy the address of Match Control of Lakeside Autumn Classic 2026 from an organizer.
+2. Open it as lakeside-scorer.
+3. Sign out and open it again.","The scorer cannot open Match Control. When signed out, you are sent to the sign-in page.",,,,,,
+SCORE-01,P1,Scoring,Getting in to score,scorekeeper PIN,"1. Use a phone where nobody is signed in. Open the scorekeeper Direct Access Link from the Access tab.
+2. Type the PIN and press **Enter Volunteer Mode**.
+3. Find a match under ""Ready to Play"" and press **Score**.
+4. Choose who serves first and press **Start Match**.
+5. Score the match to the end.","You need no account and no help. The page says ""Scorekeeper PIN"" and shows your tournament name. After the PIN you see ""Score matches"". At the end you see ""Match Complete"" and the right winner.",,,,,,
+SCORE-02,P1,Scoring,Getting in to score,new user,"1. Sign up with a new test email. Sign out.
+2. As lakeside-owner, open Settings of your QA- tournament, Access tab, Co-Organizers. Type the new email in ""Add organizer"" and press **Add**.
+3. Sign in as the new user and open the tournament.
+4. Open a match that is in progress and score one point.","The new user appears in the Co-Organizers list. They can find the tournament, open the score page and add the point. (This gives organizer rights, not only scoring.)",,,,,,
+SCORE-03,P1,Scoring,Getting in to score,lakeside-scorer,"1. Sign in.
+2. Open Lakeside Autumn Classic 2026.
+3. Press **Score matches**.","The match list opens with the title ""Score matches"".",,,,,,
+SCORE-04,P1,Scoring,Getting in to score,lakeside-scorer,"1. In the match list, press **Score** on a match under ""In Progress"".
+2. Press the back arrow.",The score page opens with two large score boxes. The back arrow returns you to the match list.,,,,,,
+SCORE-05,P2,Scoring,Getting in to score,lakeside-scorer,"1. On the tournament's dashboard, find ""Ready Queue"".
+2. Tap a match that is marked ready.","The score page opens. It asks ""Who serves first?"" and has a **Start Match** button. Leave without starting.",,,,,,
+SCORE-06,P1,Scoring,Getting in to score,lakeside-scorer,"1. Copy the address of Match Control and of Settings from an organizer's browser.
+2. Open each address as the scorekeeper.",Both are refused. You are sent to a page you may use and see a message about your role.,,,,,,
+SCORE-07,P1,Scoring,Getting in to score,outsider,"1. Copy the address of a score page from an organizer's browser.
+2. Open it.",You cannot score. You are sent to another page.,,,,,,
+SCORE-08,P1,Scoring,Getting in to score,signed out,1. Open the address of a score page that an organizer used.,The sign-in page opens. No score can be changed.,,,,,,
+SCORE-09,P2,Scoring,Scorekeeper PIN,signed out,"1. Open the scorekeeper Direct Access Link of your QA- tournament.
+2. Leave the PIN empty.
+3. Type 5 digits and press **Enter Volunteer Mode**.","The button cannot be pressed while the PIN is empty. With 5 digits you see ""PIN must be 6 to 8 digits"".",,,,,,
+SCORE-10,P1,Scoring,Scorekeeper PIN,signed out,"1. Open the same link.
+2. Type a wrong 6-digit PIN once and press **Enter Volunteer Mode**.
+3. Type the right PIN.","The wrong PIN shows ""The tournament, role or PIN is not valid."" The right PIN then works.",,,,,,
+SCORE-11,P2,Scoring,Scorekeeper PIN,signed out,"1. Do this last: it can block other testers on the same internet connection for up to 15 minutes.
+2. Type a wrong PIN 5 times in your QA- tournament.
+3. Type the right PIN.","The right PIN is refused with ""Too many failed PIN attempts. Try again later or ask an organizer."" It works again within 15 minutes.",,,,,,
+SCORE-12,P2,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Press **Exit volunteer mode**.
+2. Press the browser's Back button.",You are out. You must type the PIN before you can score again.,,,,,,
+SCORE-13,P1,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Start scoring a match.
+2. On another device, as organizer, press **Generate PIN** for Scorekeeper in Settings, Access.
+3. On the first device add a point.","A box named ""Session expired"" opens and asks for the PIN. It cannot be closed without a PIN.",,,,,,
+SCORE-14,P1,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. In the ""Session expired"" box, type the old PIN.
+2. Then type the new PIN and press **Renew session**.","The old PIN is refused. With the new PIN you see ""Session renewed. Points saved on this device are syncing now."" The point you added is kept, once.",,,,,,
+SCORE-15,P2,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Open a match on the score page that is in progress.
+2. Look for ways to type a final score, end the match early or correct a result.","There are none. You see ""Need to fix a result or record a walkover? Ask the organizer.""",,,,,,
+SCORE-16,P1,Scoring,Court QR code,organizer,"1. Open your tournament's dashboard menu and choose **Mobile App QR Codes**.
+2. Choose **Court stickers**, pick 24 hours and press **Print**.","A new tab opens with one QR code for each court, each with its court name.",,,,,,
+SCORE-17,P1,Scoring,Court QR code,scorekeeper PIN,"1. Scan the QR code of a court that has a match, with a phone camera.
+2. Press **Score on the web with the PIN** and type the PIN.","The page is named ""Score"" and the court name. After the PIN, the match on that court opens for scoring.",,,,,,
+SCORE-18,P2,Scoring,Court QR code,scorekeeper PIN,"1. Open the page of a court that has no match.
+2. On another device, as organizer, assign a match to that court.
+3. Wait. Do not refresh.","First you see ""Waiting for match assignment"". Then the match appears by itself.",,,,,,
+SCORE-19,P1,Scoring,Court QR code,scorekeeper PIN,"1. On the court page, score the match to the end.
+2. As organizer, assign the next match to the same court.",The page moves to the next match by itself. It starts at 0-0 with the new names. The finished score does not change.,,,,,,
+SCORE-20,P1,Scoring,Match list,scorekeeper PIN,"1. Open the match list when your tournament has matches in progress, ready, not ready and completed.","Each match is in the right group. The counts at the top match the groups. Matches that wait for players are under ""Not ready"".",,,,,,
+SCORE-21,P2,Scoring,Match list,scorekeeper PIN,"1. Open **Filters**.
+2. Search for a player name, then choose a court.
+3. Search for a name that does not exist.
+4. Press **Clear Filters**.","The list shows only matches that fit. For the unknown name you see ""No matches match your filters"". After clearing, all matches are back.",,,,,,
+SCORE-22,P2,Scoring,Match list,scorekeeper PIN,"1. Tap a match under ""Scheduled"".
+2. Tap a match under ""Completed"".",Neither opens for scoring. The completed score does not change.,,,,,,
+SCORE-23,P1,Scoring,Starting a match and serving,scorekeeper PIN,"1. Open a ready singles match.
+2. Look at **Start Match** before you choose anything.
+3. Under ""Who serves first?"" choose a player and press **Start Match**.","**Start Match** cannot be pressed until you choose. Then you see ""Match started!"" and 0-0. The player you chose is marked ""Serving"" in the ""Right court"".",,,,,,
+SCORE-24,P1,Scoring,Starting a match and serving,scorekeeper PIN,"1. Open a ready doubles match.
+2. Choose the side that serves first.
+3. Choose the player who serves and press **Start Match**.","**Start Match** works only after you choose both the side and the player. The ""Serving"" mark shows that player's name.",,,,,,
+SCORE-25,P1,Scoring,Starting a match and serving,scorekeeper PIN,"1. Start a singles match with side A serving.
+2. Add a point to A, then a point to B, then a second point to B.","After 1-0, A serves from the left court. After 1-1, B serves from the left court. After 1-2, B serves from the right court.",,,,,,
+SCORE-26,P1,Scoring,Adding points and undo,scorekeeper PIN,"1. Start a match.
+2. Tap one score box 3 times and the other 2 times, about one second apart.",The score is 3-2. Every tap adds exactly 1 point to the side you tapped.,,,,,,
+SCORE-27,P1,Scoring,Adding points and undo,scorekeeper PIN,"1. At 3-2, press **Undo last point** once.
+2. Press it again.","Each press removes only the last point. The ""Serving"" mark also goes back.",,,,,,
+SCORE-28,P2,Scoring,Adding points and undo,scorekeeper PIN,"1. Tap the left box and the right box in turn, 10 times each, as fast as you can.
+2. Wait until no ""pending sync"" message is shown.
+3. Refresh.",The score after the refresh is the same as before it. No point disappears or is added later.,,,,,,
+SCORE-29,P2,Scoring,Adding points and undo,scorekeeper PIN,"1. Double-tap one score box quickly.
+2. Look at the score, then refresh.",The score goes up by 1 or 2 and stays the same after the refresh. It never goes up by more than 2. The page does not zoom.,,,,,,
+SCORE-30,P2,Scoring,Adding points and undo,scorekeeper PIN,"1. Press **Swap sides**.
+2. Add a point to the player now on the left.
+3. Refresh.",The players change places on the screen. Each keeps their own score. The point goes to the player you tapped. The places are the same after the refresh.,,,,,,
+SCORE-31,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. Score a game to 20-0.
+2. Add one more point to the leader.","At 20-0 you see ""Game point"" and the player's name. At 21-0 the boxes stop taking points and you see **Confirm game 1**.",,,,,,
+SCORE-32,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. Score a game to 20-20.
+2. Add a point to make 21-20.",At 20-20 and at 21-20 the game goes on. There is no confirm button.,,,,,,
+SCORE-33,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. From 21-20, add a point to the leader.",At 22-20 the game is over and you see **Confirm game 1**.,,,,,,
+SCORE-34,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. Score a game to 29-29, keeping the two sides within 1 point after 20-20.
+2. Add one more point.",At 29-29 the game goes on. At 30-29 it is over. Nobody can get 31 points.,,,,,,
+SCORE-35,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. Reach a final game score, for example 21-15.
+2. Do not confirm. Press **Undo last point**.",The score goes back to 20-15 and you can add points again.,,,,,,
+SCORE-36,P1,Scoring,End of a game: exact limits,scorekeeper PIN,1. Reach 21-15 in game 1 and press **Confirm game 1**.,"Game 2 starts at 0-0. You see ""Change ends. Sides swapped on the pad."" and the players change places. The winner of game 1 serves first. ""Games"" shows 1-0.",,,,,,
+SCORE-37,P1,Scoring,End of a game: exact limits,scorekeeper PIN,"1. Win one game for each side.
+2. In game 3, score until one side has 11 points.
+3. Press **Swap sides** in the box.","A box named ""Change ends"" opens. After you press **Swap sides** the players change places and the scores stay with the right players.",,,,,,
+SCORE-38,P1,Scoring,Finishing a match,scorekeeper PIN,"1. Win 2 games for the same side.
+2. Press **Confirm game and end match**.
+3. Read the box, then press **End match**.","The box ""End the match?"" shows the right winner and scores. Then you see ""Match complete. Result sent."" and ""Match Complete"". There is no game 3.",,,,,,
+SCORE-39,P1,Scoring,Finishing a match,scorekeeper PIN,"1. Reach the last point of a match and press **Confirm game and end match**.
+2. In the box press **Undo last point**.",The match is not ended. The last point is removed and you can go on.,,,,,,
+SCORE-40,P1,Scoring,Finishing a match,organizer,"1. Finish a first-round match.
+2. Open the draw and Match Control.",The winner is in the next round. The court is free again. The score is the same everywhere.,,,,,,
+SCORE-41,P2,Scoring,Finishing a match,scorekeeper PIN,"1. After ""Match Complete"", press **Back to Matches**.
+2. Press the browser's Back button to open the finished match again.",The finished match shows the winner and the score. You cannot add points.,,,,,,
+SCORE-42,P1,Scoring,Typing a final score,organizer,"1. In the match list, press **Enter final score** on a match in progress.
+2. Type 21-15 and 21-18 and leave game 3 empty.
+3. Press **Save Scores**.","You see ""Scores saved"". The match is completed and the winner goes to the next round.",,,,,,
+SCORE-43,P1,Scoring,Typing a final score,organizer,"1. Open **Enter final score** for another match.
+2. In game 1 type 21-20, then 25-10, then 31-29. Leave the row after each one.","Each one shows an error under the game. For 25-10 it says ""is not a possible score"". **Save Scores** cannot be used.",,,,,,
+SCORE-44,P2,Scoring,Typing a final score,organizer,"1. In the same box, try these scores one at a time in game 1: 21-0, 21-19, 22-20, 30-28, 30-29.",All of them are accepted. No error is shown for the game.,,,,,,
+SCORE-45,P2,Scoring,Typing a final score,organizer,"1. Type 21-10 and 21-12 for the same side, and also 21-5 in game 3.
+2. Try to save.",It is refused. The message says game 3 was not needed.,,,,,,
+SCORE-46,P2,Scoring,Typing a final score,lakeside-scorer,"1. In the match list, press **Score** on a match under ""Ready to Play"".
+2. Press **Cancel**.","A box named ""Enter final score"" opens. After **Cancel** the match is still ready.",,,,,,
+SCORE-47,P1,Scoring,Ending a match early,organizer,"1. Open **Manual Entry** on the score page of a match with no points yet.
+2. Press **End match early**.
+3. Choose the winner and press **Record walkover**.","""Walkover: one side did not play"" is chosen for you. The button works only after you choose a winner. The result is W/O and the winner goes to the next round.",,,,,,
+SCORE-48,P1,Scoring,Ending a match early,organizer,"1. Score a match to 21-18 and then 11-9.
+2. Press **End match early**, choose the winner and press **Record retirement**.","""Walkover"" cannot be chosen, because play has started. The result shows 21-18, 11-9 ret. The side you chose goes to the next round, even if it was behind.",,,,,,
+SCORE-49,P1,Scoring,Correcting a finished score,organizer,"1. Finish a match 21-15, 21-18.
+2. Press **Correct** in the match list and change game 2 to 21-16.
+3. Choose a reason and press **Confirm & Log Changes**.","You see ""Result corrected"". The new score is shown. The winner and the next round do not change.",,,,,,
+SCORE-50,P1,Scoring,Correcting a finished score,organizer,"1. Finish a first-round match. Do not start the next match.
+2. Correct the scores so that the other side wins.","You see a warning that the winner will change. After saving, the new winner is in the next match instead of the old one.",,,,,,
+SCORE-51,P1,Scoring,Correcting a finished score,organizer,"1. Finish a first-round match and start the winner's next match. Score a few points.
+2. Correct the first match so that the other side wins.
+3. Read the list, then press **Reset these matches and save**.","Before saving, you see which matches have started and that their scores will be cleared. After saving, the next match has the new player and no score, and its court is free.",,,,,,
+SCORE-52,P2,Scoring,Correcting a finished score,organizer,"1. Open **Correct** on a finished match.
+2. Change a score but give no reason. Try to save.
+3. Then put the old score back, choose a reason and try to save.",You cannot save without a reason. With the old score you see that the scores are the same as the current result.,,,,,,
+SCORE-53,P2,Scoring,Correcting a finished score,organizer,"1. Two people open **Correct** on the same finished match, one as organizer and one as lakeside-owner.
+2. Both type a different score. One saves, then the other saves.","The second person sees ""Someone else changed this result"" and can press **Start again from the current result**. The first change is not lost without a message.",,,,,,
+SCORE-54,P1,Scoring,Correcting a finished score,lakeside-scorer,1. Look at a completed match in the match list and open its score page if you can.,There is no **Correct** and no **Correct Score** button.,,,,,,
+SCORE-55,P2,Scoring,Correcting a finished score,organizer,"1. Score some points in a match.
+2. In Match Control press **Release** on its court.
+3. Choose ""Clear scores and restart match"" and press **Release**.
+4. Assign the match to a court again.",The match is back in the queue. It starts again with no points.,,,,,,
+SCORE-56,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Open the same match in progress on two devices.
+2. Add a point on device 1 and wait a few seconds.
+3. Add a point on device 2.",Each device shows the other's point without a refresh. The score is the same on both.,,,,,,
+SCORE-57,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Open the same match on two devices.
+2. Tap on both at the same time, several times.
+3. Wait 30 seconds.","Both devices end with the same score. If a point was not counted, that device says so: ""Score changed on another device; showing the latest score.""",,,,,,
+SCORE-58,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. In the middle of a game, refresh the page.","The score, the games, the server and the players' places are the same as before.",,,,,,
+SCORE-59,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Turn off the internet in the middle of a game.
+2. Add 3 points.","The score goes up at once. You see a message that starts ""Offline: points are saved on this device"" and ""3 points pending sync"".",,,,,,
+SCORE-60,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. After the case above, press **Undo last point** once.
+2. Turn on the internet and wait up to 30 seconds.","The pending message goes away. The score is right, with each point counted once. Another device shows the same score.",,,,,,
+SCORE-61,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Turn off the internet and add 2 points.
+2. Close the tab.
+3. Turn on the internet, open the PIN link in the same browser, type the PIN and open the match.",The 2 points are still there and are sent. They are counted once.,,,,,,
+SCORE-62,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. At 20-10, turn off the internet and add the last point.
+2. Try to confirm the game.
+3. Turn on the internet and wait.","Offline the game cannot be confirmed. You see that a point is still syncing. When the internet is back and the point is sent, the confirm button works.",,,,,,
+SCORE-63,P2,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. On device 1, turn off the internet and add 2 points.
+2. On device 2, add 1 point to the same match.
+3. Turn on the internet on device 1.",Device 1 shows the score from device 2 and says that 2 points were not applied. Both devices show the same score.,,,,,,
+SCORE-64,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Open a match on device 1.
+2. As organizer on device 2, finish the match with a final score.
+3. On device 1 tap a score box.",The point is not added. Device 1 shows the finished result or a message that the match is already final.,,,,,,
+SCORE-65,P1,Scoring,Phone use,scorekeeper PIN,"1. On a phone, score 10 points with one hand.",The two score boxes are large and easy to hit. You can read the score at arm's length. **Undo last point** is not easy to hit by mistake.,,,,,,
+SCORE-66,P2,Scoring,Phone use,scorekeeper PIN,"1. Turn the phone sideways during a game, add a point, then turn it back.",The score is right. Both score boxes and **Undo last point** can be reached.,,,,,,
+SCORE-67,P1,Scoring,Phone use,scorekeeper PIN,"1. Lock the phone for 5 minutes during a game.
+2. Unlock it and add a point.",The score is the same as before. The new point is added once.,,,,,,
+SCORE-68,P1,Scoring,Other scoring formats,organizer,"1. Make a new QA- tournament. In Settings, Scoring, choose ""21x1 (Single game, first to 21)"" and save.
+2. Make the draw, start the tournament and score a match to 21-10.",The match ends after one game. The button is **Confirm game and end match**.,,,,,,
+SCORE-69,P2,Scoring,Other scoring formats,organizer,"1. In another new QA- tournament choose ""15x3 (Best of 3, first to 15)"" and save.
+2. Score one game to 15-10 and one game to 20-20 and then 21-20.","The first game ends at 15-10. In the second game, 15-14 does not end it. It ends at 21-20, because 21 is the limit.",,,,,,
+SCORE-70,P2,Scoring,Other scoring formats,organizer,"1. In a new QA- tournament choose ""Custom"". Set 1 game, 5 points, win by 2 and a cap of 7. Save.
+2. Read ""Match Format Preview"".
+3. Score a match to 5-4, 5-5, 6-5, 6-6 and 7-6.","The preview shows your numbers. The game goes on at 5-4, 5-5, 6-5 and 6-6. It ends at 7-6.",,,,,,
+SCORE-71,P2,Scoring,Other scoring formats,organizer,"1. Start a tournament.
+2. Open Settings, Scoring.",A message says the scoring format is locked. The scoring preset cannot be changed.,,,,,,
+PUB-01,P1,Public pages and displays,Tournament page: open and header,signed out,"1. Open the public page of Lakeside Autumn Classic 2026 in a private window.
+2. Look at the top of the page.","The page opens without sign-in. The top shows the club name, the tournament name, the dates and a **Live** badge. It also shows ""Updated"" with a time, for example ""Updated Just now"".",,,,,,
+PUB-02,P2,Public pages and displays,Tournament page: open and header,signed out,"1. Open the public page of Riverside City Championships 2026.
+2. Click the club name at the top.",The public page of the club opens.,,,,,,
+PUB-03,P1,Public pages and displays,Tournament page: open and header,signed out,1. Open the site address followed by /t/qa-no-such-tournament.,"The page shows ""Tournament not found"" and ""Check the link, or ask the organizer for the tournament page."" A **Home** button opens the home page.",,,,,,
+PUB-04,P1,Public pages and displays,Tournament page: open and header,riverside-organizer,"1. Create a tournament named QA-Draft- and your initials. Do not open registration.
+2. On its dashboard, read the **Public Page** card.
+3. Type the address shown on the card in a private window.","The card shows **Private** and says that the public page goes live when you open registration. The button says **Not public yet** and is disabled. The private window shows ""Tournament not found"".",,,,,,
+PUB-05,P1,Public pages and displays,Tournament page: open and header,riverside-organizer,"1. Use a QA- tournament in Draft with one division.
+2. Open **Match Control** and choose **Move to Registration Open**, then **Open registration**.
+3. Open its public page in a private window.",The **Public Page** card now shows **Public**. The public page opens with a **Registration open** badge.,,,,,,
+PUB-06,P2,Public pages and displays,Tournament page: open and header,riverside-organizer,"1. Open the dashboard of your public QA- tournament.
+2. In the **Public Page** card, click **Update now**.","A message says ""Public page updated."" The card shows ""Last update Just now.""",,,,,,
+PUB-07,P2,Public pages and displays,Tournament page: open and header,signed out,"1. Open the public page of a QA- tournament with registration open.
+2. Look for the **Register** button.
+3. Click it.","The **Register** button is visible. After the click, the app asks you to sign in before you can enter.",,,,,,
+PUB-08,P1,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open the public page of a live tournament with two or more divisions.
+2. Click each name in the **Division** row.",The content changes to the chosen division each time. Matches from other divisions are not mixed in.,,,,,,
+PUB-09,P1,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open the public page of a live tournament.
+2. Open the **Schedule** tab.","Matches are in groups by day, with a count such as ""4 matches"". Live matches come first in their day and show **LIVE**. Finished matches show **Final** and a check mark next to the winner.",,,,,,
+PUB-10,P1,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open a division that has pools.
+2. Open the **Pools** tab.","There is one card for each pool with the number of teams and matches. The table shows team, wins (W), losses (L) and point difference (+/−). A pool with matches left shows **In play**.",,,,,,
+PUB-11,P1,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open a division that has pools or round robin.
+2. Open the **Standings** tab.
+3. Check two rows by hand from the finished matches.","A win gives 2 points and a played loss gives 1 point. The rows are in the right order. If no match is finished, the page says ""Standings appear after the first results.""",,,,,,
+PUB-12,P2,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open a division that is knockout only.
+2. Look at the tab names.",There is no **Pools** tab and no **Standings** tab. **Schedule** and **Bracket** are there.,,,,,,
+PUB-13,P1,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open a division with a knockout draw.
+2. Open the **Bracket** tab.","Rounds have clear names, such as Quarter-finals, Semi-finals and Final. Each winner appears in the next round. A place with no player yet shows text such as ""Winner of QF2"" or ""To be decided"".",,,,,,
+PUB-14,P2,Public pages and displays,Tournament page: divisions and tabs,signed out,"1. Open the public page on a phone, or make the browser window very narrow.
+2. Open the **Bracket** tab.
+3. Tap the round names (for example QF, SF, Final).
+4. Swipe left and right.",One round is shown at a time. Tapping or swiping moves to another round. Names are readable and nothing is cut off.,,,,,,
+PUB-15,P1,Public pages and displays,Tournament page: search and sharing,signed out,"1. Open the **Schedule** tab of a live tournament.
+2. Type part of a player name in ""Search player, round, pool…"".",Only matches that fit the text stay in the list. Clearing the box brings all matches back.,,,,,,
+PUB-16,P2,Public pages and displays,Tournament page: search and sharing,signed out,"1. Open the **Schedule** tab.
+2. Search for zzzz.","The page says that no matches were found for ""zzzz"". The page does not break.",,,,,,
+PUB-17,P1,Public pages and displays,Tournament page: search and sharing,signed out,"1. Open a live tournament.
+2. Choose the second division and the **Bracket** tab.
+3. Copy the address from the address bar.
+4. Open it in another browser.",The second browser opens the same division and the same tab.,,,,,,
+PUB-18,P2,Public pages and displays,Tournament page: search and sharing,signed out,"1. Open a live tournament and choose a tab other than **Schedule**.
+2. Refresh the browser.",The same division and tab are shown after the refresh.,,,,,,
+PUB-19,P3,Public pages and displays,Tournament page: search and sharing,signed out,"1. Open a public page and choose the **Bracket** tab.
+2. In the address bar, change the word bracket to abc and press Enter.",The page opens on the **Schedule** tab. There is no error page.,,,,,,
+PUB-20,P1,Public pages and displays,Tournament page: live updates and privacy,riverside-organizer,"1. Open the public page of your live QA- tournament in a private window next to your staff window.
+2. In the staff window, start a match and add 3 points.
+3. Watch the public page. Do not refresh it.",The match shows **LIVE** and the new score within about 30 seconds. Write down the real time you measured.,,,,,,
+PUB-21,P1,Public pages and displays,Tournament page: live updates and privacy,riverside-organizer,"1. Keep the public page of your live QA- tournament open.
+2. In the staff window, finish the match.
+3. Wait up to one minute.","Without a refresh, the match changes to **Final**. The winner is marked. The pool table or the bracket also shows the result.",,,,,,
+PUB-22,P2,Public pages and displays,Tournament page: live updates and privacy,signed out,"1. Open the public page of a live tournament.
+2. Switch to another browser tab for 5 minutes.
+3. Return to the page.",The page catches up with the latest scores by itself within about 30 seconds.,,,,,,
+PUB-23,P2,Public pages and displays,Tournament page: live updates and privacy,signed out,"1. Open the public page of a live tournament.
+2. Turn off the internet connection for one minute.
+3. Turn it on again and wait one minute.",The page keeps the last information while offline. It updates again after the connection returns.,,,,,,
+PUB-24,P1,Public pages and displays,Tournament page: live updates and privacy,signed out,"1. Open every tab of a live tournament.
+2. Look for email addresses, phone numbers, birth dates and payment notes of players.",Players appear by name only. No private information is shown on any tab.,,,,,,
+PUB-25,P2,Public pages and displays,Tournament page: live updates and privacy,riverside-organizer,"1. Generate a schedule in your QA- tournament but do not publish it.
+2. Look at the **Schedule** tab of its public page.
+3. Publish the schedule and look again.","Before publishing, the public page does not show the planned times. After publishing, the times appear.",,,,,,
+PUB-26,P3,Public pages and displays,Tournament page: live updates and privacy,signed out,"1. Open a public page on an Android phone in Chrome for the first time.
+2. Wait 5 seconds.
+3. If a message about the home screen appears, close it with the X.
+4. Refresh the page and wait again.","If Chrome allows it, a message offers ""Add CourtMastr to your home screen for live scores"" with an **Add** button. After you close it, it does not come back in that browser.",,,,,,
+PUB-27,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open the site address, then /tournaments/, the tournament ID of a live shared tournament, then /player.
+2. Type one letter in ""Search your name"".
+3. Type the full name of a player in that tournament.","With one letter, the page says ""Type at least 2 characters to search"". With the full name, it shows the next match of the player and ""Your Schedule"".",,,,,,
+PUB-28,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open the site address followed by /find.
+2. Type the first letters of the last name of a player in a shared tournament.",Matching players appear by name. No email address or phone number is shown.,,,,,,
+PUB-29,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open /find.
+2. Search for Qqqzzz.
+3. Clear the box.","The page says that no player was found and suggests checking the spelling. After clearing, no old results stay on the page.",,,,,,
+PUB-30,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open the site address, then /tournaments/, the tournament ID, then /champions. Use a tournament with a finished final.
+2. Use a tournament with no finished division.","The first page is ""Hall of Champions"" and shows the champion of the finished division. The second page says ""No champions crowned yet"".",,,,,,
+PUB-31,P1,Public pages and displays,Club page and other links,signed out,"1. Open the public page of a shared tournament and click the club name.
+2. Read the tournament lists.
+3. Click a tournament.","Live tournaments are under ""Live Now"". Others are under ""Upcoming & Open"" or ""Past Tournaments"". Draft tournaments are not in any list. The click opens the right public page.",,,,,,
+PUB-32,P3,Public pages and displays,Club page and other links,signed out,1. Open the site address followed by /qa-no-such-club.,"The page says ""Organization not found"" and has a **Go Home** button that works.",,,,,,
+PUB-33,P2,Public pages and displays,Club page and other links,signed out,"1. Open the site address followed by /l/QAQAQA. This is the kind of short link that a QR code uses, but with a wrong code.","The page says ""This code has expired"" and ""Ask the tournament desk for a fresh QR code."" **Go to home** opens the home page.",,,,,,
+PUB-34,P2,Public pages and displays,Club page and other links,signed out,"1. Open the site address followed by /abc/def.
+2. Click **Go to home**.","The page says ""Page not found"" and ""The link may be old or mistyped."" The button opens the home page.",,,,,,
+PUB-35,P1,Public pages and displays,Home and information pages,signed out,"1. Open the home page.
+2. Click **Start Free Beta**.
+3. Go back and click **Sign In**.",The first button opens the sign-up page. The second opens the sign-in page.,,,,,,
+PUB-36,P2,Public pages and displays,Home and information pages,new user,"1. Sign in.
+2. Open the home page.",The page offers **Go to Dashboard** in place of the sign-in buttons. The button opens the dashboard.,,,,,,
+PUB-37,P2,Public pages and displays,Home and information pages,signed out,"1. Open /about, /pricing, /terms and /privacy.
+2. Scroll to the end of each page.
+3. Read the browser tab title of each page.","Each page opens without sign-in. Terms and Privacy show a ""Last updated"" date. Pricing says ""Free Beta Access"". Each title fits its page.",,,,,,
+PUB-38,P2,Public pages and displays,Home and information pages,signed out,"1. Open /delete-account.
+2. Read the page.
+3. Click **Sign in to delete**. Do not delete an account.",The page explains what is deleted and what is kept. The button opens the sign-in page.,,,,,,
+PUB-39,P2,Public pages and displays,Help center,signed out,"1. Open /help.
+2. Type court in ""Search help topics"".
+3. Open one result.
+4. Click the link back to the Help Center.","The list becomes shorter and shows the number of topics for ""court"". The topic shows steps and common problems. The link returns to the topic list.",,,,,,
+PUB-40,P2,Public pages and displays,Help center,signed out,"1. Open /help.
+2. Under ""Filter by role"", choose **Players**.
+3. Type zzzz in the search box.
+4. Click **Clear filters**.","Only topics for players stay after step 2. After step 3 the page says ""No help topics found"". After step 4 all topics are back.",,,,,,
+PUB-41,P2,Public pages and displays,Reviews,new user,"1. Sign in and open the home page.
+2. Click **Leave a Review**.
+3. Choose a rating, type a name, and write a review of about 50 characters that starts with QA test.
+4. Click **Submit Review**.",The window closes. The review does not appear on the home page. CourtMastr staff must approve each review first.,,,,,,
+PUB-42,P3,Public pages and displays,Reviews,new user,"1. Open **Leave a Review**.
+2. Leave the name empty and click **Submit Review**.
+3. Type a name, write ok as the review, and submit again.
+4. Click **Cancel**, then open the window again.","Step 2 shows ""Please enter your name."" Step 3 asks for a longer text. After step 4 the form is empty again and nothing was sent.",,,,,,
+DISP-01,P1,Public pages and displays,Overlays page,riverside-organizer,"1. Open Riverside City Championships 2026.
+2. Open **Overlay Links** in the menu.
+3. Click **Copy** in the ""Tournament Board"" row.
+4. Paste the address in a private window.","A message says ""Link copied!"". The board opens in the private window without sign-in.",,,,,,
+DISP-02,P2,Public pages and displays,Overlays page,riverside-scorer,"1. Sign in.
+2. Open the site address, then /tournaments/, the tournament ID of Riverside City Championships 2026, then /overlays.",The page does not open. A message says that the page is for tournament organizers. You go to a page that your role can use.,,,,,,
+DISP-03,P1,Public pages and displays,Overlays page,riverside-organizer,"1. In ""Per Court Overlays"", open the **Preview** of a court with a live match.
+2. Open the **Preview** of a court with no match.","The live court shows **LIVE**, the players, the points and the game number. The empty court shows **UP NEXT** with its next match, or **IDLE**.",,,,,,
+DISP-04,P2,Public pages and displays,Overlays page,riverside-organizer,"1. Open **Preview** in the ""All Courts Ticker"" row.
+2. Watch it for one minute.
+3. Compare it with **Match Control**.","A line of text moves across the screen. It has one part for each court with the right state: LIVE, UP NEXT or IDLE.",,,,,,
+DISP-05,P1,Public pages and displays,Overlays page,riverside-organizer,"1. Open the ""Tournament Board"" of your live QA- tournament in a second window.
+2. In **Match Control**, call a match to a court with **Call next**.
+3. Watch the board.","The board shows ""Report to"" and the court name, with both sides of the match and ""Called just now"". When the match starts, the call goes away.",,,,,,
+DISP-06,P3,Public pages and displays,Overlays page,summit-organizer,"1. Open the ""Tournament Board"" of a tournament with more than 4 courts.
+2. Watch it for 30 seconds.",The board shows 4 courts at a time and changes to the next courts about every 9 seconds.,,,,,,
+DISP-07,P3,Public pages and displays,Overlays page,riverside-organizer,"1. On the **Overlay Links** page, choose a division under ""Bracket Embed Code"". This is code that a club can paste into its own website.
+2. Click **Preview**.","A page opens with only the bracket of the chosen division and ""Powered by CourtMastr"".",,,,,,
+DISP-08,P2,Public pages and displays,Scoreboards for video streams,signed out,"1. Open the site address, then /obs/, the tournament ID of a live shared tournament, then /scoreboard.
+2. Add ?theme=light to the end of the address and press Enter.","The page shows the number of live matches and their scores. If nothing is live, it says ""No matches in progress"". Step 2 shows the same content in light colors.",,,,,,
+DISP-09,P2,Public pages and displays,Scoreboards for video streams,riverside-organizer,"1. Open the scoring page of a live match in your QA- tournament and copy the match ID from the address bar.
+2. In a private window, open the site address, then /obs/, the tournament ID, /match/ and the match ID.
+3. Add a point in the staff window.",The page shows both sides and the score of that match. The new point appears without a refresh.,,,,,,
+DISP-10,P1,Public pages and displays,Venue displays,riverside-organizer,"1. Open **Overlay Links** in your public QA- tournament.
+2. In **Venue Displays**, type QA Lobby and click **Create display**.
+3. Click **Copy link** for the TV board.
+4. Open the link in a private window.","A window lists the links and warns that they will not be shown again. The TV board opens without sign-in. It shows a clock, ""Now Playing"", ""Up Next"" and a QR code.",,,,,,
+DISP-11,P2,Public pages and displays,Venue displays,riverside-organizer,"1. In **Venue Displays**, leave the name empty and look at the button.
+2. Create displays until you have 2.
+3. Try to create a third one.","With no name, **Create display** is disabled. With 2 displays, the page shows ""2 of 2 free displays used"" and you cannot add another. If the page says ""live scores: no limit"", note it: this limit then does not apply.",,,,,,
+DISP-12,P1,Public pages and displays,Venue displays,riverside-organizer,"1. Open a link of QA Lobby in a second window.
+2. In **Venue Displays**, click **Revoke** for QA Lobby.
+3. Click **Cancel** and check the list.
+4. Click **Revoke** again and confirm.
+5. Wait two minutes and add a point in a live match.","After **Cancel** nothing changes. After confirming, a message says ""QA Lobby revoked"" and one place becomes free. The open screen still shows scores, but new points can arrive more slowly.",,,,,,
+DISP-13,P1,Public pages and displays,Venue displays,riverside-organizer,"1. Open the TV board on a computer that does not go to sleep.
+2. Leave it open for at least 2 hours while scores change in your QA- tournament.
+3. Look at it every 30 minutes.","The clock is right and the scores are current each time. The page does not freeze, go blank or ask for a sign-in.",,,,,,
+DISP-14,P1,Public pages and displays,Venue displays,riverside-organizer,"1. Open the TV board on a second computer during a live match.
+2. Turn off the internet on that computer for 2 minutes.
+3. Add 3 points in the staff window on the first computer.
+4. Turn the internet on again. Do not refresh.","The screen keeps the last information while it is offline. Within about one minute after the connection returns, it shows the right score.",,,,,,
+DISP-15,P3,Public pages and displays,Venue displays,riverside-organizer,"1. Open the TV board link and refresh the page.
+2. Click **Exit Display**.",After the refresh the board opens again in the same way. **Exit Display** leaves the TV view and opens a normal public page.,,,,,,
+RES-01,P1,Results and reports,Leaderboard,organizer,"1. Open your QA- tournament with some finished round robin matches.
+2. Open **Leaderboard** in the menu.
+3. Choose the round robin division.
+4. Calculate the points by hand.","A win gives 2 points and a played loss gives 1 point. The columns P, W, L, Pts and +/- match your numbers. The highest points are first.",,,,,,
+RES-02,P1,Results and reports,Leaderboard,organizer,"1. Make two players finish with the same points, where one beat the other.
+2. Make sure that no third player has the same points.
+3. Open **Leaderboard** and refresh.",The player who won the match between the two is higher. Opening the row shows that the direct result decided the order.,,,,,,
+RES-03,P2,Results and reports,Leaderboard,organizer,"1. Open **Leaderboard** in a tournament with several divisions.
+2. Choose one division, then **All events**.
+3. Refresh the browser.",**All events** shows a combined list with a note that ranks across events are for reference only. After the refresh the same choice is still active.,,,,,,
+RES-04,P2,Results and reports,Leaderboard,organizer,"1. Open **Leaderboard** for a division with players who are out and players who are not.
+2. Type part of a name in ""Search participant"".
+3. Clear it and choose the status **Active**.
+4. Choose **All** again.",The search shows only names with that text. **Active** hides players who are out. **All** brings every row back.,,,,,,
+RES-05,P3,Results and reports,Leaderboard,organizer,"1. Open **Leaderboard** and move the ""Min matches"" slider to 10.
+2. Move it back to 0.","If nobody has played 10 matches, the page says ""No participants match the current filters."" At 0 the list is complete again.",,,,,,
+RES-06,P2,Results and reports,Leaderboard,organizer,1. Open **Leaderboard** in a QA- tournament where no match is finished.,"The page says ""No results yet"" and ""Standings appear after the first finished match."" There is no error.",,,,,,
+RES-07,P2,Results and reports,Leaderboard,lakeside-scorer,"1. Open Lakeside Autumn Classic 2026.
+2. Open **Leaderboard**.",The leaderboard opens. A scorer can read it but finds no button to change a result there.,,,,,,
+RES-08,P1,Results and reports,Leaderboard export,organizer,"1. Open **Leaderboard** and choose one division.
+2. Click **Export**, then **Export CSV**.
+3. Open the file in a spreadsheet program.","A CSV file downloads. It has one row for each player or pair. Rank, name, played, won, lost and points match the screen.",,,,,,
+RES-09,P2,Results and reports,Leaderboard export,organizer,"1. Search for one name so that one row is left.
+2. Export CSV again.","The file holds the full list of the chosen division, not only the row on the screen.",,,,,,
+RES-10,P3,Results and reports,Leaderboard export,organizer,"1. Click **Export**, then **Export JSON**. JSON is a text file for other programs.
+2. Open the file in a text editor.",A file that ends in .json downloads. It is not empty and it holds the names from the leaderboard.,,,,,,
+RES-11,P1,Results and reports,Reports,organizer,"1. Open the reports page of your QA- tournament.
+2. Count the registrations, the checked-in players and the finished matches yourself.
+3. Compare.","The page title is ""Tournament Reports"". The numbers in Registrations, Participation Rate and Match Completion match your count.",,,,,,
+RES-12,P2,Results and reports,Reports,organizer,"1. Score one match live from start to end and note the time it took.
+2. Open the reports page and find the match durations.","The average, shortest and longest times are shown and are close to your note. If no match has a time, the page says ""Not enough data yet"".",,,,,,
+RES-13,P2,Results and reports,Reports,organizer,"1. Open the reports page.
+2. Click **Export CSV**.
+3. Open the file.","A message says ""Summary report exported"". The numbers in the file match the page. There is one line for each division at the end.",,,,,,
+RES-14,P1,Results and reports,Reports,lakeside-scorer,"1. Open Lakeside Autumn Classic 2026.
+2. Add /reports after the tournament ID in the address bar and press Enter.",The report does not open. A message says that the page is for tournament organizers.,,,,,,
+RES-15,P1,Results and reports,Results after a correction,organizer,"1. In your QA- round robin division, finish a match and note the leaderboard.
+2. Open the finished match and click **Correct Score**.
+3. Change the game scores so that the other side wins.
+4. Choose a reason and save.
+5. Open **Leaderboard** and the public page.","The leaderboard shows the new winner with 2 points and the new loser with 1 point. The public page shows the new score within about one minute. The match is counted once, not twice.",,,,,,
+RES-16,P2,Results and reports,Results after a correction,organizer,"1. Open a finished match and click **Correct Score**.
+2. Change a game score but give no reason.
+3. Click **Discard**.",You cannot save without a reason. After **Discard** the old score is still there.,,,,,,
+RES-17,P1,Results and reports,Audit log and activity,organizer,"1. Do RES-15 first.
+2. On the tournament dashboard, open the menu with more actions and choose **Audit Log**.
+3. Find the score correction.","The newest entries are first. The entry shows the time, your name, the old and the new score, and the reason.",,,,,,
+RES-18,P2,Results and reports,Audit log and activity,organizer,"1. Open **Audit Log**.
+2. Search for a player name or a word from an entry.
+3. Clear the search, then choose **Score Corrected** as the action.
+4. Change the order to **Oldest First**.",The list changes after each step and shows only matching entries. The oldest entry is first after step 4.,,,,,,
+RES-19,P1,Results and reports,Audit log and activity,lakeside-checkin,"1. Open Lakeside Autumn Classic 2026.
+2. Add /audit after the tournament ID in the address bar and press Enter.",The audit log does not open. A message says that the page is for tournament organizers.,,,,,,
+RES-20,P3,Results and reports,Audit log and activity,organizer,"1. Do two or three actions in your QA- tournament, for example add a registration and finish a match.
+2. Open the club dashboard.
+3. Look at ""Recent activity"".",New activity is under **Today** with the time. Older activity is under **Yesterday** or its date.,,,,,,
+RES-21,P1,Results and reports,"Finish, reopen and remove",organizer,"1. Finish every match in a live QA- tournament.
+2. Open **Match Control** and click **Complete tournament**.
+3. Read the window, then confirm.","The window says that all matches are finished and that results become final. After confirming, the state is **Completed**. The public page shows **Completed** and all results are still there.",,,,,,
+RES-22,P1,Results and reports,"Finish, reopen and remove",organizer,"1. Use a live QA- tournament with matches not played and no match on a court.
+2. In **Match Control**, open the menu next to the state and choose **Complete tournament**.
+3. Try to confirm without ticking the box.
+4. Click **Cancel**.","The window says ""Complete with matches unfinished?"" and gives the number of matches not played. **Complete anyway** is disabled until you tick the box. After **Cancel** the tournament is still Live.",,,,,,
+RES-23,P1,Results and reports,"Finish, reopen and remove",organizer,"1. Start a match in a live QA- tournament and leave it on the court.
+2. Try to complete the tournament.","The tournament is not completed. A message asks you to finish, undo or reset the match first. The state stays **Live** and the score is not lost.",,,,,,
+RES-24,P2,Results and reports,"Finish, reopen and remove",organizer,"1. Open **Match Control** of a completed QA- tournament.
+2. Open the menu next to the state and choose **Reopen tournament**, then confirm.
+3. Correct one score.
+4. Complete the tournament again.","A message says ""Tournament reopened. It is Live again."" The correction can be saved. After the second completion the corrected result is shown everywhere.",,,,,,
+RES-25,P1,Results and reports,"Finish, reopen and remove",organizer,"1. On the dashboard of a live QA- tournament, choose **Delete Tournament** and confirm.
+2. Complete the tournament.
+3. Delete it again and confirm.
+4. Open its public page.","A live tournament is not deleted and an error message appears. A completed one is deleted, and the message is ""Tournament deleted successfully"". It is gone from the list, and the public page says ""Tournament not found"".",,,,,,
+LEAGUE-01,P1,Leagues,Create a league,riverside-organizer,"1. Open **Tournaments** and click **New league**.
+2. Type the league name and a venue.
+3. Keep the dates and click **Create league**.","The season starts today and ends 3 months later by default. A message says ""League created"" and the league page opens. The league is in the **Tournaments** list with the label ""League"".",,,,,,
+LEAGUE-02,P2,Leagues,Create a league,riverside-organizer,"1. Open **New league**.
+2. Leave the name empty and look at **Create league**.
+3. Type a name and set ""Season ends"" to a day before ""Season starts"".
+4. Click **Cancel**.","**Create league** is disabled in steps 2 and 3. The page says ""Ends after it starts"" for the wrong date. After **Cancel** no league was made.",,,,,,
+LEAGUE-03,P1,Leagues,Create a league,riverside-scorer,"1. Sign in.
+2. Open the site address followed by /leagues/create.",The page does not open. A message says that it is for tournament organizers.,,,,,,
+LEAGUE-04,P1,Leagues,Players,riverside-organizer,"1. Open the league and click **Add player**.
+2. Choose **From the club** and pick a person.
+3. Add the player.
+4. Click **Add player** again and look for the same person.","A message says ""Player added to the league"" and the number next to ""Players"" goes up by 1. The same person cannot be picked a second time.",,,,,,
+LEAGUE-05,P1,Leagues,Players,riverside-organizer,"1. Click **Add player** and choose **New player**.
+2. Try to add the player with an empty last name.
+3. Fill in both names, leave the email empty, and add the player.",You cannot add a player without both names. With both names the player is added. The email is optional.,,,,,,
+LEAGUE-06,P2,Leagues,Players,riverside-organizer,"1. Add a player who has not played.
+2. Click the remove button in that row, then cancel.
+3. Click it again and confirm.","The window asks ""Remove"" and the name of the player. After cancel the player is still there. After confirming, a message says ""Player removed from the league"".",,,,,,
+LEAGUE-07,P2,Leagues,Players,riverside-organizer,"1. Use a league where fixtures were already published.
+2. Try to remove a player who is in one of these fixtures.",The player is not removed and a message explains why. The fixtures and results do not change.,,,,,,
+LEAGUE-08,P1,Leagues,Sessions and attendance,riverside-organizer,"1. Open the league and click **New session**.
+2. Leave the name empty, choose today, and keep the times.
+3. Create the session.","The times are 18:00 to 21:00 by default. A message says ""Session created"". The first session gets the name ""Session 1"" and the state **Open**.",,,,,,
+LEAGUE-09,P2,Leagues,Sessions and attendance,riverside-organizer,"1. Click **New session**.
+2. Set ""Ends"" to a time before ""Starts"".",An error is shown and the session cannot be created.,,,,,,
+LEAGUE-10,P1,Leagues,Sessions and attendance,riverside-organizer,"1. Open the session.
+2. In **Attendance**, click 8 names under ""Not here yet"".
+3. Refresh the browser.","Each name moves to the lineup. The text shows ""8 here"" and the number of people not here yet. The same people are here after the refresh.",,,,,,
+LEAGUE-11,P2,Leagues,Sessions and attendance,riverside-organizer,"1. Mark a ninth person as here while the session is **Open**.
+2. Look at the lineup.
+3. Click the X on the name of that person in ""Here, not in the lineup"".","The ninth person is under ""No fixtures (needs four)"". After the X, the person is back under ""Not here yet"".",,,,,,
+LEAGUE-12,P1,Leagues,Lineup,riverside-organizer,"1. With 8 people here, use the up and down arrows to change the order.
+2. Move the fifth person to place four.
+3. Click the X of one person in the lineup, then click that name under ""Left out"".","The groups change with the order. The first four are always group 1. The person you took out is under ""Left out:"" and returns to the end of the list after the click.",,,,,,
+LEAGUE-13,P1,Leagues,Lineup,riverside-organizer,"1. Use a session with only 3 people here.
+2. Look at **Lock lineup**.
+3. Mark one more person as here.",**Lock lineup** is disabled with 3 people. It becomes active with 4 people.,,,,,,
+LEAGUE-14,P1,Leagues,Lineup,riverside-organizer,"1. With 8 people in the lineup, click **Lock lineup**.
+2. Read the window and cancel.
+3. Click **Lock lineup** again and confirm.","The window says that 2 groups of four will play and that later arrivals wait on standby. After cancel the session is still **Open**. After confirming, a message says ""Lineup locked"" and the state is **Lineup locked**.",,,,,,
+LEAGUE-15,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup.
+2. Mark another person as here.","The person is under ""Here, not in the lineup"" with the label ""late"". The locked groups do not change.",,,,,,
+LEAGUE-16,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup and publish the fixtures. Do not start any.
+2. Click **Change lineup**.
+3. Replace one person with the late person.
+4. Lock the lineup again and publish if the button is there.","A message says ""Lineup open for changes. Results wait until it is locked again."" After the new lock the groups and the fixtures show the new person and not the old one.",,,,,,
+LEAGUE-17,P1,Leagues,Lineup,riverside-organizer,"1. Finish the first fixture of group 1.
+2. Click **Change lineup**.
+3. Move one person from group 1 to group 2 and try to lock.",The lock is refused. A message says that the lineup changes the pairs of a fixture that has already started. The finished result is not lost.,,,,,,
+LEAGUE-18,P2,Leagues,Lineup,riverside-organizer,"1. Start a fixture on a court.
+2. Open the session and click **Change lineup**.","The change is refused, because a fixture is on a court. The lineup stays locked and the score does not change.",,,,,,
+LEAGUE-19,P1,Leagues,Fixtures and scores,riverside-organizer,"1. Open a session with the lineup not locked and look at **Fixtures**.
+2. Lock 8 people.
+3. Click **Publish onto courts**.","Before the lock there is no publish button. After publishing, the message is ""6 fixtures are on the courts."" The table shows 2 groups with 3 rounds each.",,,,,,
+LEAGUE-20,P2,Leagues,Fixtures and scores,riverside-organizer,"1. Make a session that is only 30 minutes long.
+2. Lock 8 people and click **Publish onto courts** with 1 court in the league.",A message says how many fixtures are on the courts and how many did not fit in the court time of the league. **Publish onto courts** is still there for the rest.,,,,,,
+LEAGUE-21,P1,Leagues,Fixtures and scores,riverside-organizer,"1. After publishing, open **Match Control**. If it asks you to publish the schedule, do so.
+2. Put a fixture on a court and start it.
+3. Click **Enter final score**, enter 21-10 and save.
+4. Open the session.","The fixture shows **Playing** while it is on, and then **Done**. The session table shows 1 win for both people of the winning pair, with +11.",,,,,,
+LEAGUE-22,P1,Leagues,Fixtures and scores,riverside-organizer,"1. Use one group with players A, B, C and D in this order.
+2. Enter: A and B win 21-10, A and C win 21-15, A and D win 21-12.
+3. Read the session table.",A is first with 3 wins and +26. B is second with 1 win and -4. D is third with 1 win and -8. C is fourth with 1 win and -14.,,,,,,
+LEAGUE-23,P2,Leagues,Fixtures and scores,riverside-organizer,"1. Use a new session with one group.
+2. Finish only the first fixture, 21-15.
+3. Read the session table.",The two winners share rank 1. The two losers share rank 3. There is no rank 2.,,,,,,
+LEAGUE-24,P2,Leagues,Fixtures and scores,riverside-organizer,"1. Record a walkover for one fixture on its scoring page.
+2. Read the session table.",The side that was here gets 1 played and 1 won for each person. No points are added for or against. The absent side gets nothing for this fixture.,,,,,,
+LEAGUE-25,P1,Leagues,Close and reopen a session,riverside-organizer,"1. Finish all fixtures of the session.
+2. Click **Close session** and confirm.
+3. Open the league page.","A message says ""Session closed; the table is saved"". The session shows **Closed**. The ""Season table"" now includes these results.",,,,,,
+LEAGUE-26,P1,Leagues,Close and reopen a session,riverside-organizer,"1. Use a session with 2 fixtures not played and none on a court.
+2. Click **Close session** and read the window.
+3. Confirm.","The window says ""2 fixtures were not played and count for nobody."" The session closes and these fixtures add nothing to the table.",,,,,,
+LEAGUE-27,P1,Leagues,Close and reopen a session,riverside-organizer,"1. Start a fixture and leave it on the court.
+2. Look at **Close session**.","**Close session** is disabled. The page says ""Still playing on"" and the court, and asks you to close after the games finish.",,,,,,
+LEAGUE-28,P1,Leagues,Close and reopen a session,riverside-organizer,"1. Close a session.
+2. Find one of its finished fixtures and try to correct the score.
+3. Look for buttons to change attendance or the lineup in the session.",The correction is refused with a message that the session is closed. The table does not change. You cannot change the lineup.,,,,,,
+LEAGUE-29,P1,Leagues,Close and reopen a session,riverside-organizer,"1. Open a closed session and click **Reopen**.
+2. Leave ""Reason"" empty and try to confirm.
+3. Type a reason and confirm.
+4. Open the league page.","Without a reason the session stays closed and the page asks for one. With a reason, the message is ""Session reopened"" and the state is **Lineup locked**. The results leave the season table until the session is closed again.",,,,,,
+LEAGUE-30,P1,Leagues,Close and reopen a session,riverside-organizer,"1. In the reopened session, use the group from LEAGUE-22.
+2. Correct the first fixture from 21-10 to 10-21.
+3. Close the session and open the league page.","The order is now D, C, A, B. D, C and A have 2 wins each and B has none. The history in the session shows your reason and that the table was saved 2 times.",,,,,,
+LEAGUE-31,P1,Leagues,Season table and access,riverside-organizer,"1. Close two sessions with some of the same people.
+2. Add the two session tables by hand.
+3. Compare with the ""Season table"".","Played, won and point difference of each person are the sum of the two sessions. A session that is still open is not included.",,,,,,
+LEAGUE-32,P1,Leagues,Season table and access,riverside-organizer,"1. Open the live QA- league and click **Public Schedule** in the menu.
+2. Copy the address and open it in a private window.
+3. After another session is closed, refresh the page.","The page shows the season table with names only, and the number of sessions. There are no division names and no **Bracket** tab. Before the first session is closed, it says ""The table appears once the first session is closed."" The refresh shows the new totals.",,,,,,
+LEAGUE-33,P1,Leagues,Season table and access,outsider,"1. Sign in.
+2. Open the staff address of the QA- league: the site address, then /tournaments/, the league ID, then /league.",The staff page of the league does not open. A message says that the page is for tournament staff. No player list is shown.,,,,,,
+DEV-01,P1,"Devices, connection and edge cases","Phones, tablets and browsers",organizer,"1. On each browser, sign in, open a tournament, open match control and score one point.",Everything works the same way.,,,,,,
+DEV-02,P1,"Devices, connection and edge cases","Phones, tablets and browsers",signed out,"1. On a phone, open a live tournament's public page and every tab in it.",Text is readable. Nothing is cut off. You never scroll sideways to read the page.,,,,,,
+DEV-03,P1,"Devices, connection and edge cases","Phones, tablets and browsers",summit-scorer,"1. On a phone, open a live match for scoring.
+2. Turn the phone sideways and back.",The score stays the same and the buttons stay easy to press.,,,,,,
+DEV-04,P2,"Devices, connection and edge cases","Phones, tablets and browsers",organizer,"1. On a phone, open the menu, a table and a dialog.",You can reach and close all of them. No button is hidden behind another.,,,,,,
+DEV-05,P2,"Devices, connection and edge cases","Phones, tablets and browsers",organizer,"1. On a tablet, run match control standing up and sideways.",The courts and the queue are both usable.,,,,,,
+DEV-06,P2,"Devices, connection and edge cases","Phones, tablets and browsers",signed out,"1. Set your browser zoom to 200%.
+2. Open the public page and the sign-in page.",Everything can still be read and used.,,,,,,
+DEV-07,P3,"Devices, connection and edge cases","Phones, tablets and browsers",signed out,"1. Turn on dark mode on your device.
+2. Open the public page.",All text can be read.,,,,,,
+NET-01,P1,"Devices, connection and edge cases",Slow or lost connection,organizer,"1. Open a form and fill it in.
+2. Turn off the internet.
+3. Save.",You see a clear error. What you typed is still there.,,,,,,
+NET-02,P1,"Devices, connection and edge cases",Slow or lost connection,organizer,"1. After NET-01, turn the internet on.
+2. Save again.","It saves once, not twice.",,,,,,
+NET-03,P2,"Devices, connection and edge cases",Slow or lost connection,signed out,"1. Open a live public page.
+2. Turn off the internet for 2 minutes, then turn it on.",The page recovers and shows the latest score without a manual refresh.,,,,,,
+NET-04,P2,"Devices, connection and edge cases",Slow or lost connection,organizer,"1. Slow the connection down (in Chrome: Developer tools, Network, Slow 4G).
+2. Open the tournament list, match control and a draw.",You see that the page is loading. Nothing looks broken or empty by mistake.,,,,,,
+DATA-01,P2,"Devices, connection and edge cases",Typing and data,organizer,"1. Add players with names such as José Müller-O'Brien, 李小龙, Nguyễn Thị Ánh and a name with an emoji.","Names look the same in lists, draws, scoring, the public page and exports.",,,,,,
+DATA-02,P2,"Devices, connection and edge cases",Typing and data,organizer,"1. Add a player whose name is 60 letters long.
+2. Look at the draw, the court cards and the phone public page.",The page layout does not break.,,,,,,
+DATA-03,P2,"Devices, connection and edge cases",Typing and data,organizer,1. Add two players with exactly the same name.,"You can tell them apart when you check in, score and read the draw.",,,,,,
+DATA-04,P1,"Devices, connection and edge cases",Typing and data,organizer,1. Type <b>Test</b> as a player name and as a tournament name.,"It is shown as plain text everywhere, or refused. It never changes the page.",,,,,,
+DATA-05,P2,"Devices, connection and edge cases",Typing and data,organizer,1. Type only spaces in a required field and save.,It is refused with a clear message.,,,,,,
+DATA-06,P3,"Devices, connection and edge cases",Typing and data,organizer,1. Paste text with spaces before and after into a name and an email field.,The extra spaces are removed or do not cause a problem.,,,,,,
+DATA-07,P2,"Devices, connection and edge cases",Typing and data,organizer,1. Compare match times on a laptop in your time zone and on one set to US Central time.,"It is clear which time is meant, and both people would arrive at the same moment.",,,,,,
+DUP-01,P1,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,1. Double-click Save quickly when you create a player.,Only one player is created.,,,,,,
+DUP-02,P1,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,1. Double-click the button that makes a draw.,There is only one draw.,,,,,,
+DUP-03,P1,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,"1. Open the same tournament's settings in two browsers.
+2. Change the same field to different values and save both.",You do not lose a change without being told.,,,,,,
+DUP-04,P2,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,"1. Save a form, then press the browser's Back button, then Forward.",Nothing is saved a second time.,,,,,,
+DUP-05,P2,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,"1. In one browser delete a QA- tournament.
+2. In another browser, which still shows it, try to change it.","You see a clear message, not a blank page.",,,,,,
+DUP-06,P2,"Devices, connection and edge cases","Doing things twice, or at the same time",organizer,1. Refresh the page halfway through creating a tournament.,You can start again. There is no half-made tournament.,,,,,,
+BIG-01,P1,"Devices, connection and edge cases",Larger tournaments,organizer,"1. Import 64 players into one event.
+2. Make a knockout draw.",The draw has 63 matches. Pages stay quick to use.,,,,,,
+BIG-02,P2,"Devices, connection and edge cases",Larger tournaments,organizer,"1. Make a tournament with 6 events, 150 or more entries and 8 courts.
+2. Open registrations, the schedule and match control.","Lists load, and search and filters still work.",,,,,,
+BIG-03,P2,"Devices, connection and edge cases",Larger tournaments,signed out,"1. On a phone, open the public page of that tournament.","It opens within a few seconds, and you can find one player.",,,,,,
+EASY-01,P2,"Devices, connection and edge cases",Easy to use for everyone,organizer,"1. Without a mouse, use Tab, Enter and the arrow keys to sign in and open a tournament.",You can always see where you are and reach every button.,,,,,,
+EASY-02,P2,"Devices, connection and edge cases",Easy to use for everyone,organizer,1. Read every error message you meet.,"Each one says what went wrong and what to do, in plain words.",,,,,,
+EASY-03,P3,"Devices, connection and edge cases",Easy to use for everyone,organizer,"1. Look for spelling mistakes, different names for the same thing, and buttons whose effect is not clear.",None found. Report each one as S4 Cosmetic.,,,,,,
+EASY-04,P3,"Devices, connection and edge cases",Easy to use for everyone,signed out,"1. Turn on VoiceOver (iPhone) or TalkBack (Android).
+2. Open the public page and read a score.",The player names and the score are read out in a sensible order.,,,,,,
+FORM-01,P2,"Devices, connection and edge cases",The bug form inside the app,organizer,"1. On a laptop, press the ""Report a bug"" icon at the top of the page.
+2. Type a short text and press Submit Report.","You see ""Bug report submitted! Thank you for your feedback."" The form closes.",,,,,,
+FORM-02,P3,"Devices, connection and edge cases",The bug form inside the app,organizer,"1. Open the form and leave the text empty.
+2. Type only spaces.",Submit Report cannot be pressed.,,,,,,
+FORM-03,P2,"Devices, connection and edge cases",The bug form inside the app,organizer,"1. On a phone, open your account menu and choose ""Report a bug"".
+2. Add a screenshot smaller than 5 MB and send the form.",You see the picture before you send it. The report is sent.,,,,,,
+FORM-04,P3,"Devices, connection and edge cases",The bug form inside the app,organizer,"1. Choose a picture larger than 5 MB.
+2. Choose a PDF file.","Neither is accepted, and you are told why.",,,,,,

@@ -22,8 +22,8 @@ body:
   - type: input
     id: test
     attributes:
-      label: Flow or test ID
-      placeholder: "Flow 9, N7, P3 or G1. Leave empty if none."
+      label: Test ID
+      placeholder: "JB-07 or SCORE-12. Leave empty if none."
   - type: input
     id: login
     attributes:
