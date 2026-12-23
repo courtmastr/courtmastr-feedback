@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy problem (private)
+    url: https://github.com/courtmastr/courtmastr-feedback/security/advisories/new
+    about: One club seeing another's data, a role doing too much, or a way around a login. Only our team sees it.
+  - name: How to test
+    url: https://github.com/courtmastr/courtmastr-feedback/blob/main/TESTING.md
+    about: The test site, logins, test flows and rules.

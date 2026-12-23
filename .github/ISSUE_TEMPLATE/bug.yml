@@ -1,0 +1,92 @@
+name: Bug report
+description: Something in CourtMastr is broken, wrong or confusing.
+title: "[Area] Short summary"
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Do not include passwords, PINs or real people's details, in text or screenshots.
+        For a security or privacy problem, use the [private form](https://github.com/courtmastr/courtmastr-feedback/security/advisories/new) instead.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - S1 Blocker (data lost or wrong, or a main flow cannot finish)
+        - S2 Major (needs a workaround, or a noticeably wrong result)
+        - S3 Minor (smaller feature fails, or a confusing message)
+        - S4 Cosmetic (layout, spelling, alignment)
+    validations:
+      required: true
+  - type: input
+    id: test
+    attributes:
+      label: Flow or test ID
+      placeholder: "Flow 9, P3 or G1. Leave empty if none."
+  - type: input
+    id: login
+    attributes:
+      label: Login name used
+      description: The name only, never the password. Write "signed out" if you were not signed in.
+      placeholder: summit-scorer
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "iPhone 15, Safari 18 / Windows 11, Chrome 131"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page address
+      placeholder: https://d29e0184zifyr7.cloudfront.net/...
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: When it happened (UTC)
+      placeholder: "2026-12-23 14:30"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Drag screenshots or a recording in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options: [Every time, Sometimes, Once]
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you submit
+      options:
+        - label: There are no passwords, PINs or real people's details in this report or its screenshots.
+          required: true
+        - label: This is not a security or privacy problem.
+          required: true
