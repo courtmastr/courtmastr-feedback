@@ -21,6 +21,22 @@ The test site holds three made-up badminton clubs. Several people can test at on
 - Passwords must have at least 8 characters.
 - The phone app is not part of this test. Use a phone browser.
 - Lakeside has older tournaments with names starting `QA` or `ZZ QA`. Ignore them.
+- Older tournaments can show dates one day early on the dashboard, the tournament list and the public page if your computer uses a United States time zone.
+- "Generate Levels" fails in the mode "By Pool Position". Use "Global Bands".
+
+### What changed on December 23, 2026
+
+The test site has a new version. Refresh the page before you continue.
+
+**New or fixed:** forgot password, a new sign-up code, confirming an account later, adding scorekeepers and check-in staff by account, clearing scores when a match restarts, emergency unlock of a draw, reinstating a rejected entry, import messages, reviews, and dates in the tournament settings.
+
+**Test these first:** AUTH-48, AUTH-50, SCORE-02, SETUP-42, SETUP-75, REG-53, CTRL-11, LEAGUE-34 and signing in with Google.
+
+**The steps or the expected result changed:** AUTH-03, CLUB-07, ROLE-17, ROLE-20, ROLE-22, ROLE-23, ROLE-24, SETUP-07, SETUP-42 to SETUP-45, SETUP-72, SETUP-73, REG-20, REG-21, REG-23, CHK-14, DRAW-22, DRAW-37, SCORE-02, PUB-41 and PUB-42. If you already tested one of these, test it again.
+
+**New cases:** AUTH-48 to AUTH-51, SETUP-74, SETUP-75, REG-53, CHK-40 and LEAGUE-34. **Removed:** REG-42.
+
+If you already have a results sheet, keep it. Add the new cases as new rows and copy the new text for the changed ones.
 
 ## 2. Clubs and tournaments
 
