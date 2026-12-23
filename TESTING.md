@@ -30,7 +30,7 @@ The test site has a new version. Refresh the page before you continue.
 
 **New or fixed:** forgot password, a new sign-up code, confirming an account later, adding scorekeepers and check-in staff by account, clearing scores when a match restarts, emergency unlock of a draw, reinstating a rejected entry, import messages, reviews, and dates in the tournament settings.
 
-**Test these first:** AUTH-48, AUTH-50, SCORE-02, SETUP-42, SETUP-75, REG-53, CTRL-11, LEAGUE-34 and signing in with Google.
+**Test these first:** AUTH-48, AUTH-50, SCORE-02, SETUP-42, SETUP-75, REG-53, CTRL-11 and LEAGUE-34.
 
 **The steps or the expected result changed:** AUTH-03, CLUB-07, ROLE-17, ROLE-20, ROLE-22, ROLE-23, ROLE-24, SETUP-07, SETUP-42 to SETUP-45, SETUP-72, SETUP-73, REG-20, REG-21, REG-23, CHK-14, DRAW-22, DRAW-37, SCORE-02, PUB-41 and PUB-42. If you already tested one of these, test it again.
 
