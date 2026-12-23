@@ -23,12 +23,12 @@ body:
     id: test
     attributes:
       label: Flow or test ID
-      placeholder: "Flow 9, P3 or G1. Leave empty if none."
+      placeholder: "Flow 9, N7, P3 or G1. Leave empty if none."
   - type: input
     id: login
     attributes:
       label: Login name used
-      description: The name only, never the password. Write "signed out" if you were not signed in.
+      description: The name only, never the password. Write "signed out" if you were not signed in, or "new user" for an account you created (never your email address).
       placeholder: summit-scorer
     validations:
       required: true

@@ -11,7 +11,7 @@ The test site holds three made-up badminton clubs. Several people can test at on
 - Use a laptop (about 1440 wide) and a phone browser (about 390 wide).
 - Start the name of everything you create with `QA-`, and delete it when you finish.
 - Leave tournaments you did not create in place, unless a step says otherwise.
-- Use made-up names and `example.com` emails only.
+- Use made-up names and `example.com` emails only. The one exception is signing up as a new user (section 5), which needs an inbox you can open.
 
 **These are not bugs:**
 
@@ -84,10 +84,61 @@ In page addresses, `<id>` is the tournament ID shown in the address bar when you
 | 13. Public pages | signed out | Open a live tournament's public page. Look at schedule, bracket and standings. | Easy to read, no sideways scrolling, and no emails or phone numbers. |
 | 14. Displays | organizer | Open Overlays. Show a court, the board and the ticker on a second screen. | They show the live match and update without a reload. |
 | 15. Finish | organizer | Finish every match. Open results and reports, then archive the tournament. | Champions are right. The tournament leaves the active list. |
-| 16. Permissions | each role | Try what your role should not do. See section 5. | Refused, with no private data flashing on screen. |
+| 16. Permissions | each role | Try what your role should not do. See section 6. | Refused, with no private data flashing on screen. |
 | 17. Password | your QA lead only | Try changing a password to one with 7 characters. | Refused. **Do not save a new password on a shared test login.** |
 
-## 5. Permission and privacy checks
+## 5. New user: from sign-up to a finished tournament
+
+**This is the most important journey to test.** Do it as if you had never seen CourtMastr, and report anything confusing, even if it works.
+
+It needs two people: a **new user**, and a **club owner** (`lakeside-owner`, `riverside-owner` or `summit-owner`).
+
+The new user signs up with an email inbox they own, because a code is sent to it. Use a work or spare address, not one of the shared logins.
+Never post that address in a bug report. Write "new user" as the login name instead.
+
+Only a limited number of sign-up emails can be sent each day, so create one account per tester, not many.
+
+### Part A: sign up
+
+| ID | Who | Steps | What should happen |
+|---|---|---|---|
+| N1 | new user | Open the [sign-up page](https://d29e0184zifyr7.cloudfront.net/register). Try a 7-character password, two passwords that do not match, and leaving the terms unticked. | You cannot continue, and it is clear why. |
+| N2 | new user | Fill it in correctly. Enter one wrong code, then the code from your email. | The wrong code is refused. The right one signs you in. |
+| N3 | new user | Look around before anyone adds you to a club. Try to create a tournament. | You see no club data and cannot create one yet. **This is expected.** Is it clear what to do next? If not, report it. |
+
+### Part B: join a club
+
+A new user can create tournaments only after a club adds them.
+
+| ID | Who | Steps | What should happen |
+|---|---|---|---|
+| N4 | club owner | Open **Organization**, then the **Staff** tab. Choose **Add staff**, enter the new user's email, pick **Organizer** and save. | The new user is in the staff list. |
+| N5 | new user | Sign out and sign in again. | You see that club, and only that club. You can now create a tournament. |
+| N6 | club owner, and a second new user | This time, add the email **before** that person signs up. Then they sign up with the same email. | The owner sees a pending invite. The person joins the club when they first sign in. |
+
+### Part C: run your own tournament
+
+Everything here is done by the **new user**, without help from the owner.
+
+| ID | Steps | What should happen |
+|---|---|---|
+| N7 | Create `QA-<date>-<initials>-new` with one singles and one doubles event. Set the courts and dates. | It saves and appears under your club. |
+| N8 | Add 8 players to the singles and 4 teams to the doubles. Approve them and check them in. | The counts are right. |
+| N9 | Make the draws and the schedule. | Draws are correct, and nobody is on two courts at once. |
+| N10 | Start the tournament, call matches to courts, and score every match to the end. | Winners move on, and you always know what to do next. |
+| N11 | Open the public page signed out, on a phone, while a match is being played. | Scores, bracket and schedule are right. |
+| N12 | Finish the tournament. Check the champions and the results. | The results match what you scored. |
+
+When you finish, delete your tournament. Then the club owner removes the new user in the **Staff** tab, and the new user checks that they can no longer open that club.
+
+For the whole journey, note how long it took, where you got stuck, and anything you had to ask someone about.
+
+### Part D: a brand-new club (optional)
+
+New clubs are set up by the CourtMastr team. If you want to test this, ask your QA lead to send us the new user's email and a club name starting with `QA`.
+Once it is ready, the new user should see an empty club that they manage, and can repeat part C there.
+
+## 6. Permission and privacy checks
 
 "Refused" means a message or an empty page, with no data from the other club.
 **If one of these fails, use the [private report form](https://github.com/courtmastr/courtmastr-feedback/security/advisories/new), not a public bug.**
@@ -106,7 +157,7 @@ In page addresses, `<id>` is the tournament ID shown in the address bar when you
 | P10 | signed out | Open [the draft tournament](https://d29e0184zifyr7.cloudfront.net/t/summit-winter-league-2027). | Not found. |
 | P11 | signed out | Open each club's page (links in section 2). | Only that club's tournaments. |
 
-## 6. Test together
+## 7. Test together
 
 | ID | Who | Try this | What should happen |
 |---|---|---|---|
@@ -114,7 +165,7 @@ In page addresses, `<id>` is the tournament ID shown in the address bar when you
 | G2 | a fourth person | Watch the three public pages during G1. | Scores update within about a minute. |
 | G3 | one scorer | Finish a live match. | The winner moves on and the next match is ready. |
 
-## 7. Report a bug
+## 8. Report a bug
 
 [Open a bug report](https://github.com/courtmastr/courtmastr-feedback/issues/new/choose). Use one report per problem, and add a screenshot or recording.
 
