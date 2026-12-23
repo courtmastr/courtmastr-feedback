@@ -82,8 +82,8 @@ Words used here:
 ## Reviews
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| PUB-41 | P2 | new user | 1. Sign in and open the home page.<br>2. Click **Leave a Review**.<br>3. Choose a rating, type a name, and write a review of about 50 characters that starts with `QA test`.<br>4. Click **Submit Review**. | The window closes. The review does not appear on the home page. CourtMastr staff must approve each review first. |
-| PUB-42 | P3 | new user | 1. Open **Leave a Review**.<br>2. Leave the name empty and click **Submit Review**.<br>3. Type a name, write `ok` as the review, and submit again.<br>4. Click **Cancel**, then open the window again. | Step 2 shows "Please enter your name." Step 3 asks for a longer text. After step 4 the form is empty again and nothing was sent. |
+| PUB-41 | P2 | new user | 1. Signed out, open the home page and click **Leave a Review**.<br>2. Sign in from that window.<br>3. Choose a rating, type a name, and write a review of about 50 characters that starts with `QA test`.<br>4. Click **Submit Review**. | The window asks you to sign in first and brings you back afterwards. Then you see "Thank you for your review. We read each one before it is published." The review does not appear on the home page yet. |
+| PUB-42 | P3 | new user | 1. Open **Leave a Review**.<br>2. Leave the name empty and click **Submit Review**.<br>3. Type a name, write `ok` as the review, and submit again.<br>4. Click **Cancel**, then open the window again. | Step 2 shows "Please enter your name." Step 3 shows "Please write at least 10 characters." After step 4 the form is empty again and nothing was sent. |
 
 ## Overlays page
 An overlay is a small web page that a video tool can place on top of a stream. You can test it in a normal browser tab.

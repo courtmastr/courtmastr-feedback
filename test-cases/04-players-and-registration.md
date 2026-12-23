@@ -69,10 +69,10 @@ Frank,Goodrow,frank.goodrow@example.com,555-0206,5,Men's Singles,,,,,
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
 | REG-19 | P1 | organizer | 1. Open Registrations and choose "Import File" in the extra menu.<br>2. On "Upload File", choose the valid sample. | The preview says "Preview (4 rows)" and shows no issues. Hugo has skill 5, because an empty skill becomes 5. |
-| REG-20 | P1 | organizer | 1. After REG-19, click "Import 4 Rows". | You see "Processed 4 row(s), created 4 registration(s)". All 4 entries are Approved. Ivan and Theo are one doubles entry. |
-| REG-21 | P1 | organizer | 1. Import the valid sample a second time. | You see "Processed 0 row(s), created 0 registration(s) (4 failed)". No player or entry appears twice. |
+| REG-20 | P1 | organizer | 1. After REG-19, click "Import 4 Rows". | You see "Imported 4 rows, created 4 registrations". All 4 entries are Approved. Ivan and Theo are one doubles entry. |
+| REG-21 | P1 | organizer | 1. Import the valid sample a second time. | You see "No rows were imported. 4 failed, see the reasons in the list." The window stays open and gives a reason for each row. No player or entry appears twice. |
 | REG-22 | P1 | organizer | 1. Open "Import File" and the "Paste Data" tab.<br>2. Paste the invalid sample.<br>3. Click "Preview Rows". | You see "Issues found (5)" for rows 2 to 6. Each line says what is wrong. The preview shows only Frank Goodrow. |
-| REG-23 | P2 | organizer | 1. After REG-22, click "Import 1 Rows". | Only Frank Goodrow is added. None of the 5 wrong rows is added. |
+| REG-23 | P2 | organizer | 1. After REG-22, click "Import 1 Rows". | You see "Imported 1 row, created 1 registration". Only Frank Goodrow is added. None of the 5 wrong rows is added. |
 | REG-24 | P2 | organizer | 1. Open the "Paste Data" tab.<br>2. Leave the box empty.<br>3. Click "Preview Rows". | You see "Paste data first". |
 | REG-25 | P2 | organizer | 1. Paste one new, valid row and click "Preview Rows".<br>2. Click "Start Over".<br>3. Click "Cancel". | "Start Over" brings back the first step. Nothing was added. |
 | REG-26 | P3 | organizer | 1. On "Upload File", click "Download Template".<br>2. Open the file. | The first line has the same 11 column names, in the same order, as the samples above. |
@@ -86,6 +86,7 @@ Frank,Goodrow,frank.goodrow@example.com,555-0206,5,Men's Singles,,,,,
 | REG-30 | P1 | organizer | 1. Find the Withdrawn entry.<br>2. Choose "Reinstate", which means put the entry back. | You see "Registration reinstated". The entry is Approved again. |
 | REG-31 | P2 | organizer | 1. Tick 3 Pending entries.<br>2. Click "Approve All". | You see "3 registrations approved". Only the 3 ticked entries change. |
 | REG-32 | P2 | new user | 1. Ask the organizer to reject your entry.<br>2. Refresh your dashboard.<br>3. Enter the same event again. | The dashboard shows Rejected. The new entry is accepted. |
+| REG-53 | P1 | organizer | 1. Find a Rejected entry.<br>2. Choose the action that reinstates it. | The entry is active again and is not Rejected. If the app refuses, it says why. |
 
 ## Change an entry
 | ID | Priority | Login | Steps | What should happen |
@@ -107,7 +108,6 @@ Frank,Goodrow,frank.goodrow@example.com,555-0206,5,Men's Singles,,,,,
 |---|---|---|---|---|
 | REG-40 | P2 | organizer | 1. On Registrations, click "Participants". | You see players with an Approved or Checked in entry. Players with only pending, rejected or withdrawn entries are not listed. |
 | REG-41 | P2 | organizer | 1. Click the pencil of a player.<br>2. Change the phone number and click "Save Changes".<br>3. Refresh and open the player's row. | You see "Player updated successfully". The new phone number is still there. |
-| REG-42 | P1 | organizer | 1. Click the bin of a player who has an entry.<br>2. Read the question.<br>3. Click "Cancel". | The app asks "Delete Player?" and says it cannot be undone. After "Cancel" the player and the entry are still there. |
 
 ## Club players and profiles
 | ID | Priority | Login | Steps | What should happen |

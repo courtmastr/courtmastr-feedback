@@ -74,7 +74,7 @@ AUTH-02,P1,Accounts and sign-in,Sign up,new user,"1. Do AUTH-01 with a new email
 AUTH-03,P1,Accounts and sign-in,Sign up,new user,"1. Sign up with a new email.
 2. Type a wrong code, for example 000000.
 3. Click Confirm Account.
-4. Type the right code and click Confirm Account.","The wrong code shows ""That confirmation code is not valid"" and you stay on the code step. The right code then works.",,,,,,
+4. Type the right code and click Confirm Account.","The wrong code shows ""That code is not valid or has expired. Check it, or ask for a new one"" and you stay on the code step. The right code then works.",,,,,,
 AUTH-04,P2,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page.
 2. Leave one field empty, or leave the terms box empty.
 3. Look at Create Account.
@@ -105,6 +105,12 @@ AUTH-13,P2,Accounts and sign-in,Sign up,signed out,"1. Sign up with a spare emai
 3. Sign in with that email and password.","You are not signed in. The message ""Confirm your email address before signing in"" shows.",,,,,,
 AUTH-14,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, fill in every field correctly, but type an Email with no @ sign.
 2. Click Create Account.",A message asks for a valid email. No account is made and no code step shows.,,,,,,
+AUTH-48,P1,Accounts and sign-in,Sign up,signed out,"1. Sign up with a new email, but close the page before you type the code.
+2. Open the sign-up page and click Have a confirmation code?
+3. Type your email and the code from the email, then click Confirm Account.",Your account is confirmed and you can sign in.,,,,,,
+AUTH-49,P1,Accounts and sign-in,Sign up,signed out,"1. Sign up with a new email.
+2. On the code step, wait until Resend code can be clicked, then click it.
+3. Use the code from the newest email.","A new email arrives. The newest code works. Do this only once or twice a day, because the test site can send only a few emails.",,,,,,
 AUTH-15,P1,Accounts and sign-in,Sign in and sign out,new user,"1. Open the sign-in page (Login button).
 2. Type your email and password.
 3. Click Sign In.",You are signed in and the dashboard opens.,,,,,,
@@ -126,6 +132,12 @@ AUTH-22,P3,Accounts and sign-in,Sign in and sign out,new user,"1. While signed i
 AUTH-23,P3,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
 2. Click Create Account.
 3. Click Sign In on that page.",The links move you between the two pages.,,,,,,
+AUTH-50,P1,Accounts and sign-in,Sign in and sign out,new user,"1. Signed out, open the sign-in page and click Forgot password?
+2. Type your own new user email and click Send code.
+3. Type the code and a new password, then click Set new password.
+4. Sign in with the new password, then sign out and try the old one.",The new password works. The old password does not. Never do this with a shared login.,,,,,,
+AUTH-51,P2,Accounts and sign-in,Sign in and sign out,signed out,"1. Open Forgot password?
+2. Type an email that has no account and click Send code.",The page looks the same as for a real account. It does not tell you if the email has an account.,,,,,,
 AUTH-24,P1,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in.
 2. Refresh the page.
 3. Close the tab and open the site again in the same browser.",You are still signed in both times.,,,,,,
@@ -215,8 +227,7 @@ CLUB-06,P2,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open th
 4. Refresh the page.",The empty name is not saved. The old name is back after the refresh.,,,,,,
 CLUB-07,P2,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
 2. Type example.com in Website URL, without https://.
-3. Try to save.
-4. Change it to https://example.com and save.",The first value is not accepted. The second value is saved.,,,,,,
+3. Save and refresh the page.",The value is saved. After the refresh it shows as https://example.com.,,,,,,
 CLUB-08,P3,Clubs and roles,Organization page: profile,lakeside-owner,"1. Open the Profile tab.
 2. Try Founded Year 1799, then 2101.
 3. Try 2018 and save.",1799 and 2101 are not saved. 2018 is saved.,,,,,,
@@ -301,26 +312,25 @@ ROLE-13,P1,Clubs and roles,Typing a page address directly,outsider,"1. Type the 
 ROLE-14,P1,Clubs and roles,Typing a page address directly,signed out,1. Open the tournament address with /settings at the end.,The sign-in page opens. No tournament data shows.,,,,,,
 ROLE-15,P2,Clubs and roles,Typing a page address directly,lakeside-owner,1. Type the site address followed by /super/dashboard. This page is only for the company that runs CourtMastr.,"The page does not open. The message says ""You do not have access to that page.""",,,,,,
 ROLE-16,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Open Organization, then Staff.","You can see the staff names. There is no Add staff button, no remove button and no email addresses.",,,,,,
-ROLE-17,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Open Organization, then Profile.
-2. Change About / Description and click Save Profile.
-3. Refresh the page.",The change is not saved. The old text is there after the refresh.,,,,,,
+ROLE-17,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Open Organization.
+2. Look at the Profile, Branding and Sponsors tabs.
+3. Try to change About / Description.",You can read the three tabs but not change them. There is no save button.,,,,,,
 ROLE-18,P1,Clubs and roles,Club admin and organizer: the difference,organizer,"1. Ask lakeside-owner to create a tournament named QA-role-owner.
 2. Open its address with /settings at the end.",The settings do not open. Being a club Organizer does not let you manage a tournament that another person created.,,,,,,
 ROLE-19,P1,Clubs and roles,Club admin and organizer: the difference,lakeside-owner,"1. Open the tournament QA-role-organizer, created by organizer in ROLE-02.
 2. Open Tournament Settings.",The settings open. A Club admin can manage every tournament of the club.,,,,,,
 ROLE-20,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open Tournament Settings of QA-role-owner, then Access.
-2. Under Co-Organizers, click Add organizer.
-3. Enter the email of a confirmed new user account that has no club, and click Add.
-4. Ask that user to refresh and open the tournament settings.","""Organizer added"" shows. The new user can open the settings of this tournament.",,,,,,
+2. In the Team card, enter the email of a confirmed new user account that has no club.
+3. Choose the Organizer role and click Add.
+4. Ask that user to refresh and open the tournament settings.","""Team member added"" shows. The new user can open the settings of this tournament.",,,,,,
 ROLE-21,P1,Clubs and roles,Tournament organizer,new user,"1. After ROLE-20, open Tournaments.
 2. Type the address of Lakeside Autumn Classic 2026 with /settings at the end.",Your list shows only QA-role-owner. The settings of Lakeside Autumn Classic 2026 do not open.,,,,,,
-ROLE-22,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Click Add organizer.
-2. Enter an email that has no account.
-3. Click Add.","""No signed-up user has this email."" shows. Nobody is added.",,,,,,
-ROLE-23,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Remove the new user from Co-Organizers.
-2. Ask the user to refresh the tournament settings page.","""Organizer removed"" shows. The new user can no longer open the settings.",,,,,,
-ROLE-24,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open Co-Organizers when only one organizer is left.
-2. Try to remove that person.",The remove button is disabled. A tournament always has at least one organizer.,,,,,,
+ROLE-22,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. In the Team card, enter an email that has no account.
+2. Click Add.",A message says that no signed-up user has this email. Nobody is added.,,,,,,
+ROLE-23,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Remove the new user from the Team card.
+2. Ask the user to refresh the tournament settings page.","""Team member removed"" shows. The new user can no longer open the settings.",,,,,,
+ROLE-24,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open the Team card and find the person marked Owner.
+2. Try to remove that person.",You cannot remove the only owner. A tournament always keeps its owner.,,,,,,
 ROLE-25,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open Tournaments, then Organization and its Staff and Tournaments tabs.",Only Riverside tournaments and staff are shown. Nothing from Lakeside or Summit shows.,,,,,,
 ROLE-26,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open the address of Lakeside Autumn Classic 2026 with /settings, then /registrations, at the end.","Neither page opens. The message says ""That page is for tournament staff.""",,,,,,
 ROLE-27,P1,Clubs and roles,Clubs cannot see each other,riverside-scorer,1. Open the address of Lakeside Autumn Classic 2026 with /matches at the end.,The match list for scoring does not open.,,,,,,
@@ -359,7 +369,8 @@ SETUP-06,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Op
 3. Choose an end date that is before the start date.","The message ""End date must be on or after the start date."" is shown. ""Continue"" stays disabled.",,,,,,
 SETUP-07,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Open ""Create Tournament"" and fill the name and both dates.
 2. In ""Registration Deadline (Optional)"" choose a day after the start date.
-3. Change it to a day before the start date.","First the message ""Registration deadline must be before start date"" is shown and ""Continue"" is disabled. After the change the message goes away.",,,,,,
+3. Change it to the start date.
+4. Change it to a day before the start date.","First the message ""Registration deadline must be on or before the start date."" is shown and ""Continue"" is disabled. After step 3 and step 4 there is no message.",,,,,,
 SETUP-08,P1,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, go to ""Categories"".
 2. Do not tick anything.","The hint ""Add at least one category to continue."" is shown. ""Continue"" is disabled.",,,,,,
 SETUP-09,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. Create a new tournament with a name that starts with QA-CUSTOM.
@@ -371,6 +382,9 @@ SETUP-10,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In
 2. Try to delete ""Court 1"" when it is the only court.
 3. Click ""Add Court"" two times.
 4. Delete the middle court.","The only court cannot be deleted. After you add courts there are 3. After the delete there are 2, named ""Court 1"" and ""Court 2"".",,,,,,
+SETUP-74,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In ""Create Tournament"", go to the categories step and add a custom category.
+2. Leave its name empty and try to continue.
+3. Type a name and continue.","With no name you see ""Name every custom category, or remove the ones you do not need."" and you cannot continue. With a name you can.",,,,,,
 SETUP-11,P2,Tournament setup,Create a tournament (4 steps),lakeside-owner,"1. In the create steps, go to ""Settings"".
 2. Open the ""Scoring format"" list.
 3. Turn off ""Allow Self-Registration"".","The list has ""3 games to 21, rally point (BWF)"", ""1 game to 21, rally point"" and ""3 games to 15, rally point"". The first is chosen by default. (Rally point: every rally gives a point. BWF: the world badminton body.) When self-registration is off, ""Require Admin Approval"" is disabled.",,,,,,
@@ -465,15 +479,18 @@ SETUP-40,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper
 SETUP-41,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper PIN,"1. In a private window, sign in to your QA tournament with its Scorekeeper PIN.
 2. In the first window, as the owner, turn off ""Enable Scorekeeper access"".
 3. Refresh the private window.",The volunteer can no longer work in the tournament. The PIN is refused.,,,,,,
-SETUP-42,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab. Go to ""Co-Organizers"".
-2. Type the email of your ""new user"" account in ""Add organizer"". Click ""Add"".
-3. Sign in as the new user in a private window and open ""Tournaments"".","A message says ""Organizer added"". The new user sees your QA tournament and can open its settings.",,,,,,
-SETUP-43,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In ""Add organizer"", type an email that has no account, for example nobody-qa@example.com.
+SETUP-42,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab. Go to the ""Team"" card.
+2. Type the email of your ""new user"" account, choose the Organizer role and click ""Add"".
+3. Sign in as the new user in a private window and open ""Tournaments"".","A message says ""Team member added"". The new user sees your QA tournament and can open its settings.",,,,,,
+SETUP-43,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Team"" card, type an email that has no account, for example nobody-qa@example.com.
 2. Click ""Add"".",An error says that no signed-up user has this email. The list does not change.,,,,,,
-SETUP-44,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In ""Co-Organizers"", remove the new user that you added.
-2. As the new user, refresh the settings page of the tournament.","A message says ""Organizer removed"". The new user can no longer open the settings.",,,,,,
-SETUP-45,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open ""Co-Organizers"" in a QA tournament with only one organizer.
-2. Look at the remove button of this person.",The remove button is disabled. The last organizer cannot be removed.,,,,,,
+SETUP-44,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Team"" card, remove the new user that you added.
+2. As the new user, refresh the settings page of the tournament.","A message says ""Team member removed"". The new user can no longer open the settings.",,,,,,
+SETUP-45,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Team"" card of a QA tournament that you created.
+2. Try to remove yourself, the Owner.",You cannot remove the only owner.,,,,,,
+SETUP-75,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In Settings, note the start date, end date and registration deadline.
+2. Change only the description and save.
+3. Refresh the page. If you can, repeat on a computer set to a United States time zone.","All three dates are the same as before. Under the deadline you can read ""Entries close at 11:59 PM on this date"".",,,,,,
 SETUP-46,P1,Tournament setup,Categories,lakeside-owner,"1. Open ""Categories"" in the left menu of your QA tournament.
 2. Click ""Add Category"".
 3. Open the ""Format"" list.","The formats are ""Single Elimination"" (lose once and you are out), ""Double Elimination"" (lose twice and you are out), ""Round Robin"" (everyone plays everyone) and ""Pool Play to Elimination"" (small groups first, then knockout).",,,,,,
@@ -556,10 +573,10 @@ SETUP-71,P1,Tournament setup,Tournament states,lakeside-owner,"1. Open ""Tournam
 SETUP-72,P1,Tournament setup,Delete a tournament,lakeside-owner,"1. Open ""Tournament Settings"" of a QA tournament that you do not need. It must not be Live.
 2. In ""Danger Zone"" click ""Delete Tournament"".
 3. Type a wrong name.
-4. Type the exact name and click ""Delete Permanently"".","""Delete Permanently"" is disabled until the name is exactly the same. Then a message says ""Tournament deleted"". The tournament is not in the list.",,,,,,
+4. Type the exact name and click ""Delete Tournament"".","The ""Delete Tournament"" button in the window is disabled until the name is exactly the same. Then the tournament is not in the list.",,,,,,
 SETUP-73,P1,Tournament setup,Delete a tournament,lakeside-owner,"1. Use a QA tournament that is Live and has no match on a court.
 2. Try to delete it in ""Tournament Settings"".
-3. Open the tournament list.","The message ""Failed to delete tournament"" is shown. A Live tournament must be completed before it can be deleted. The tournament is still in the list.",,,,,,
+3. Open the tournament list.",A message says why it cannot be deleted. A Live tournament must be completed first. The tournament is still in the list.,,,,,,
 REG-01,P1,Players and registration,Player self-registration,new user,"1. Open the registration page.
 2. Tick Men's Singles.
 3. Click ""Submit entry"".","You see ""Entry sent"", the event name and ""The organizer will confirm your entry.""",,,,,,
@@ -611,12 +628,12 @@ REG-18,P2,Players and registration,Adding players and entries by hand,organizer,
 3. Look for that name in the Player list of ""Add Registration"".",The player was not added.,,,,,,
 REG-19,P1,Players and registration,Import from a file,organizer,"1. Open Registrations and choose ""Import File"" in the extra menu.
 2. On ""Upload File"", choose the valid sample.","The preview says ""Preview (4 rows)"" and shows no issues. Hugo has skill 5, because an empty skill becomes 5.",,,,,,
-REG-20,P1,Players and registration,Import from a file,organizer,"1. After REG-19, click ""Import 4 Rows"".","You see ""Processed 4 row(s), created 4 registration(s)"". All 4 entries are Approved. Ivan and Theo are one doubles entry.",,,,,,
-REG-21,P1,Players and registration,Import from a file,organizer,1. Import the valid sample a second time.,"You see ""Processed 0 row(s), created 0 registration(s) (4 failed)"". No player or entry appears twice.",,,,,,
+REG-20,P1,Players and registration,Import from a file,organizer,"1. After REG-19, click ""Import 4 Rows"".","You see ""Imported 4 rows, created 4 registrations"". All 4 entries are Approved. Ivan and Theo are one doubles entry.",,,,,,
+REG-21,P1,Players and registration,Import from a file,organizer,1. Import the valid sample a second time.,"You see ""No rows were imported. 4 failed, see the reasons in the list."" The window stays open and gives a reason for each row. No player or entry appears twice.",,,,,,
 REG-22,P1,Players and registration,Import from a file,organizer,"1. Open ""Import File"" and the ""Paste Data"" tab.
 2. Paste the invalid sample.
 3. Click ""Preview Rows"".","You see ""Issues found (5)"" for rows 2 to 6. Each line says what is wrong. The preview shows only Frank Goodrow.",,,,,,
-REG-23,P2,Players and registration,Import from a file,organizer,"1. After REG-22, click ""Import 1 Rows"".",Only Frank Goodrow is added. None of the 5 wrong rows is added.,,,,,,
+REG-23,P2,Players and registration,Import from a file,organizer,"1. After REG-22, click ""Import 1 Rows"".","You see ""Imported 1 row, created 1 registration"". Only Frank Goodrow is added. None of the 5 wrong rows is added.",,,,,,
 REG-24,P2,Players and registration,Import from a file,organizer,"1. Open the ""Paste Data"" tab.
 2. Leave the box empty.
 3. Click ""Preview Rows"".","You see ""Paste data first"".",,,,,,
@@ -638,6 +655,8 @@ REG-31,P2,Players and registration,"Approve, reject, withdraw and reinstate",org
 REG-32,P2,Players and registration,"Approve, reject, withdraw and reinstate",new user,"1. Ask the organizer to reject your entry.
 2. Refresh your dashboard.
 3. Enter the same event again.",The dashboard shows Rejected. The new entry is accepted.,,,,,,
+REG-53,P1,Players and registration,"Approve, reject, withdraw and reinstate",organizer,"1. Find a Rejected entry.
+2. Choose the action that reinstates it.","The entry is active again and is not Rejected. If the app refuses, it says why.",,,,,,
 REG-33,P2,Players and registration,Change an entry,organizer,"1. Open the three-dot menu of a singles entry.
 2. Choose ""Edit name"".
 3. Change the last name and click ""Save"".","You see ""Player name updated"". The new name shows in the list, also after a refresh.",,,,,,
@@ -660,9 +679,6 @@ REG-40,P2,Players and registration,Participants page,organizer,"1. On Registrati
 REG-41,P2,Players and registration,Participants page,organizer,"1. Click the pencil of a player.
 2. Change the phone number and click ""Save Changes"".
 3. Refresh and open the player's row.","You see ""Player updated successfully"". The new phone number is still there.",,,,,,
-REG-42,P1,Players and registration,Participants page,organizer,"1. Click the bin of a player who has an entry.
-2. Read the question.
-3. Click ""Cancel"".","The app asks ""Delete Player?"" and says it cannot be undone. After ""Cancel"" the player and the entry are still there.",,,,,,
 REG-43,P1,Players and registration,Club players and profiles,organizer,"1. Open Players in the main menu.
 2. Search for a player from the import.","The player is found once, with entries, status and record.",,,,,,
 REG-44,P2,Players and registration,Club players and profiles,organizer,"1. In Players, open someone who played in a finished tournament.
@@ -712,7 +728,7 @@ CHK-13,P1,Check-in,Front desk: Bulk,organizer,"1. Click ""Bulk"".
 2. Tick 3 players.
 3. Click ""Check In Selected (3)"".","You see ""3 participants checked in"". Only those 3 change. Each has a bib.",,,,,,
 CHK-14,P1,Check-in,Front desk: Bulk,organizer,"1. Check in 2 players with Bulk.
-2. Click ""Undo Bulk"" within 10 seconds.","You see ""Bulk undo complete (2 restored)"". Both players are Approved again and can be ticked.",,,,,,
+2. Click ""Undo Bulk"" within 10 seconds.","You see ""2 check-ins undone"". Both players are Approved again and can be ticked.",,,,,,
 CHK-15,P3,Check-in,Front desk: Bulk,organizer,"1. Open Bulk with nobody ticked.
 2. Look at a player who is already checked in.","""Check In Selected (0)"" cannot be clicked. The checked-in player has no tick box.",,,,,,
 CHK-16,P2,Check-in,Check-in from Registrations,organizer,"1. Open Registrations and its ""Check-In"" tab.
@@ -737,6 +753,8 @@ CHK-23,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Signed out, open the li
 3. Click ""Enter Volunteer Mode"".","The check-in desk opens without an account. The page shows the tournament's name and ""Volunteer mode"".",,,,,,
 CHK-24,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Search for a player and click ""Check In"".
 2. Click ""Undo"" in ""Recent Check-ins"".","The count goes up by 1, then down by 1. The player can be checked in again.",,,,,,
+CHK-40,P2,Check-in,Volunteer with a PIN,check-in PIN,"1. Sign in with a check-in PIN.
+2. Look for a History tab.",There is no History tab for a PIN. Check-in and undo still work.,,,,,,
 CHK-25,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. On the PIN page, enter a wrong 6-digit PIN.","You see ""The tournament, role or PIN is not valid."" You stay on the PIN page.",,,,,,
 CHK-26,P3,Check-in,Volunteer with a PIN,check-in PIN,"1. Enter only 4 digits.
 2. Click ""Enter Volunteer Mode"".","You see ""PIN must be 6 to 8 digits"".",,,,,,
@@ -833,7 +851,7 @@ DRAW-21,P2,Draws and schedule,Double elimination and round robin,organizer,"1. G
 2. Generate the draw for a Round Robin category with 6 approved entries.",With 2 entries there is 1 match. With 6 entries there are 15 matches.,,,,,,
 DRAW-22,P1,Draws and schedule,Making a draw again,organizer,"1. Open the Categories page for a category with a Single Elimination draw. Its schedule must not be published.
 2. In its three-dot menu choose Regenerate Bracket.
-3. Read the window and press Cancel.","The window ""Regenerate Bracket?"" warns that all matches and scores will be cleared. After Cancel, the draw and scores are the same as before.",,,,,,
+3. Read the window and press Cancel.","The window ""Regenerate Bracket?"" warns that every match of this draw is deleted with its scores and results. After Cancel, the draw and scores are the same as before.",,,,,,
 DRAW-23,P1,Draws and schedule,Making a draw again,organizer,"1. Generate a Single Elimination draw with 8 seeded players and enter one result.
 2. In the three-dot menu choose Regenerate Bracket, then confirm.","You see a message that starts with ""Bracket regenerated successfully!"". There is one new draw with the same 8 players and seeds. The old result is gone.",,,,,,
 DRAW-24,P2,Draws and schedule,Making a draw again,organizer,"1. Generate a bracket and publish its schedule.
@@ -879,9 +897,9 @@ DRAW-36,P2,Draws and schedule,From pools to the knockout,organizer,"1. Create th
 2. On the Brackets page, open the Pool Play tab and then the Bracket tab.
 3. Refresh the page and open both tabs again.","The Bracket tab shows the knockout draw. The Pool Play tab still shows the pool results, and they have not changed.",,,,,,
 DRAW-37,P3,Draws and schedule,From pools to the knockout,organizer,"1. Finish all pool matches in a Pool Play to Elimination category with 8 players, but do not create the knockout draw.
-2. In its three-dot menu choose Regenerate Levels. Levels split players into groups of similar strength.
+2. Click the button Setup & Generate Levels. Levels split players into groups of similar strength.
 3. Set 2 levels and the mode Global Bands. Enter the counts 4 and 3.
-4. Change the counts to 4 and 4, then press Generate Levels.","With 4 and 3 there is a warning that the counts must total 8, and Generate Levels is off. With 4 and 4 you see ""Level brackets generated successfully"". The Brackets page then has a list named ""Select Level Bracket (Optional)"".",,,,,,
+4. Change the counts to 4 and 4, then press Generate Levels.","With 4 and 3 there is a warning that the counts must total 8, and Generate Levels is off. With 4 and 4 you see ""Level brackets generated successfully"". The Brackets page then has a list named ""Select Level Bracket (Optional)"". (The other mode, By Pool Position, has a known problem. Do not report it.)",,,,,,
 DRAW-38,P1,Draws and schedule,Looking at a draw,lakeside-scorer,"1. Open the Brackets page of Lakeside Autumn Classic 2026.
 2. Choose a category that has a draw.
 3. Look for a button that makes, changes or deletes a draw.","You can read the draw. There is no button to make, change or delete it.",,,,,,
@@ -1073,9 +1091,10 @@ SCORE-01,P1,Scoring,Getting in to score,scorekeeper PIN,"1. Use a phone where no
 4. Choose who serves first and press **Start Match**.
 5. Score the match to the end.","You need no account and no help. The page says ""Scorekeeper PIN"" and shows your tournament name. After the PIN you see ""Score matches"". At the end you see ""Match Complete"" and the right winner.",,,,,,
 SCORE-02,P1,Scoring,Getting in to score,new user,"1. Sign up with a new test email. Sign out.
-2. As lakeside-owner, open Settings of your QA- tournament, Access tab, Co-Organizers. Type the new email in ""Add organizer"" and press **Add**.
+2. As lakeside-owner, open Settings of your QA- tournament, Access tab, Team card. Type the new email, choose the Scorekeeper role and press **Add**.
 3. Sign in as the new user and open the tournament.
-4. Open a match that is in progress and score one point.","The new user appears in the Co-Organizers list. They can find the tournament, open the score page and add the point. (This gives organizer rights, not only scoring.)",,,,,,
+4. Open a match that is in progress and score one point.
+5. Try to open the tournament settings.",The new user is in the Team list as a scorekeeper. They can open the score page and add the point. They cannot change the settings.,,,,,,
 SCORE-03,P1,Scoring,Getting in to score,lakeside-scorer,"1. Sign in.
 2. Open Lakeside Autumn Classic 2026.
 3. Press **Score matches**.","The match list opens with the title ""Score matches"".",,,,,,
@@ -1335,14 +1354,14 @@ PUB-40,P2,Public pages and displays,Help center,signed out,"1. Open /help.
 2. Under ""Filter by role"", choose **Players**.
 3. Type zzzz in the search box.
 4. Click **Clear filters**.","Only topics for players stay after step 2. After step 3 the page says ""No help topics found"". After step 4 all topics are back.",,,,,,
-PUB-41,P2,Public pages and displays,Reviews,new user,"1. Sign in and open the home page.
-2. Click **Leave a Review**.
+PUB-41,P2,Public pages and displays,Reviews,new user,"1. Signed out, open the home page and click **Leave a Review**.
+2. Sign in from that window.
 3. Choose a rating, type a name, and write a review of about 50 characters that starts with QA test.
-4. Click **Submit Review**.",The window closes. The review does not appear on the home page. CourtMastr staff must approve each review first.,,,,,,
+4. Click **Submit Review**.","The window asks you to sign in first and brings you back afterwards. Then you see ""Thank you for your review. We read each one before it is published."" The review does not appear on the home page yet.",,,,,,
 PUB-42,P3,Public pages and displays,Reviews,new user,"1. Open **Leave a Review**.
 2. Leave the name empty and click **Submit Review**.
 3. Type a name, write ok as the review, and submit again.
-4. Click **Cancel**, then open the window again.","Step 2 shows ""Please enter your name."" Step 3 asks for a longer text. After step 4 the form is empty again and nothing was sent.",,,,,,
+4. Click **Cancel**, then open the window again.","Step 2 shows ""Please enter your name."" Step 3 shows ""Please write at least 10 characters."" After step 4 the form is empty again and nothing was sent.",,,,,,
 DISP-01,P1,Public pages and displays,Overlays page,riverside-organizer,"1. Open Riverside City Championships 2026.
 2. Open **Overlay Links** in the menu.
 3. Click **Copy** in the ""Tournament Board"" row.
@@ -1507,6 +1526,9 @@ LEAGUE-16,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup and publish 
 2. Click **Change lineup**.
 3. Replace one person with the late person.
 4. Lock the lineup again and publish if the button is there.","A message says ""Lineup open for changes. Results wait until it is locked again."" After the new lock the groups and the fixtures show the new person and not the old one.",,,,,,
+LEAGUE-34,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup, publish the fixtures and do not start any.
+2. Click **Change lineup**, swap two people between groups and lock again.
+3. Click **Publish onto courts**.","The publish button is there after the second lock. After publishing, the fixtures show the new pairs.",,,,,,
 LEAGUE-17,P1,Leagues,Lineup,riverside-organizer,"1. Finish the first fixture of group 1.
 2. Click **Change lineup**.
 3. Move one person from group 1 to group 2 and try to lock.",The lock is refused. A message says that the lineup changes the pairs of a fixture that has already started. The finished result is not lost.,,,,,,

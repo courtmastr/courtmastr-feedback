@@ -8,7 +8,7 @@ Players and organizers use the same sign-up page. An organizer is a person who r
 |---|---|---|---|---|
 | AUTH-01 | P1 | signed out | 1. Open the sign-up page (Register button).<br>2. Fill in Display Name, Email, Password and Confirm Password.<br>3. Tick the terms box.<br>4. Click Create Account. | The page says "We sent a confirmation code to" and your email. A Confirmation code field shows. An email with a code arrives. |
 | AUTH-02 | P1 | new user | 1. Do AUTH-01 with a new email.<br>2. Type the code from the email.<br>3. Click Confirm Account. | You are signed in without typing the password again. The dashboard opens with a greeting and your name. |
-| AUTH-03 | P1 | new user | 1. Sign up with a new email.<br>2. Type a wrong code, for example 000000.<br>3. Click Confirm Account.<br>4. Type the right code and click Confirm Account. | The wrong code shows "That confirmation code is not valid" and you stay on the code step. The right code then works. |
+| AUTH-03 | P1 | new user | 1. Sign up with a new email.<br>2. Type a wrong code, for example 000000.<br>3. Click Confirm Account.<br>4. Type the right code and click Confirm Account. | The wrong code shows "That code is not valid or has expired. Check it, or ask for a new one" and you stay on the code step. The right code then works. |
 | AUTH-04 | P2 | signed out | 1. Open the sign-up page.<br>2. Leave one field empty, or leave the terms box empty.<br>3. Look at Create Account.<br>4. Repeat for each field. | Create Account stays disabled until every field is valid and the box is ticked. |
 | AUTH-05 | P2 | signed out | 1. On the sign-up page, type a Password with 7 characters.<br>2. Add one more character. | With 7 characters the strength text says "Too short" and you cannot create the account. With 8 characters the password is accepted. |
 | AUTH-06 | P2 | signed out | 1. On the sign-up page, type a Password.<br>2. Type a different text in Confirm Password.<br>3. Leave the field. | "Passwords do not match" shows. Create Account is disabled. |
@@ -20,6 +20,8 @@ Players and organizers use the same sign-up page. An organizer is a person who r
 | AUTH-12 | P2 | signed out | 1. Open the sign-up page as a person who wants to run a tournament.<br>2. Read the blue information box. | The box says to create your account first, then email the address shown with your club name. The email link opens a new message. Do not send it. |
 | AUTH-13 | P2 | signed out | 1. Sign up with a spare email, but do not type the code.<br>2. Open the sign-in page.<br>3. Sign in with that email and password. | You are not signed in. The message "Confirm your email address before signing in" shows. |
 | AUTH-14 | P2 | signed out | 1. On the sign-up page, fill in every field correctly, but type an Email with no @ sign.<br>2. Click Create Account. | A message asks for a valid email. No account is made and no code step shows. |
+| AUTH-48 | P1 | signed out | 1. Sign up with a new email, but close the page before you type the code.<br>2. Open the sign-up page and click Have a confirmation code?<br>3. Type your email and the code from the email, then click Confirm Account. | Your account is confirmed and you can sign in. |
+| AUTH-49 | P1 | signed out | 1. Sign up with a new email.<br>2. On the code step, wait until Resend code can be clicked, then click it.<br>3. Use the code from the newest email. | A new email arrives. The newest code works. Do this only once or twice a day, because the test site can send only a few emails. |
 
 ## Sign in and sign out
 | ID | Priority | Login | Steps | What should happen |
@@ -33,6 +35,8 @@ Players and organizers use the same sign-up page. An organizer is a person who r
 | AUTH-21 | P1 | new user | 1. Open the user menu and click Logout.<br>2. Press the browser Back button. | The home page opens after Logout. Back does not show your private pages. |
 | AUTH-22 | P3 | new user | 1. While signed in, type the address of the sign-in page.<br>2. Do the same for the sign-up page. | Both times the dashboard opens. |
 | AUTH-23 | P3 | signed out | 1. Open the sign-in page.<br>2. Click Create Account.<br>3. Click Sign In on that page. | The links move you between the two pages. |
+| AUTH-50 | P1 | new user | 1. Signed out, open the sign-in page and click Forgot password?<br>2. Type your own new user email and click Send code.<br>3. Type the code and a new password, then click Set new password.<br>4. Sign in with the new password, then sign out and try the old one. | The new password works. The old password does not. Never do this with a shared login. |
+| AUTH-51 | P2 | signed out | 1. Open Forgot password?<br>2. Type an email that has no account and click Send code. | The page looks the same as for a real account. It does not tell you if the email has an account. |
 
 ## Staying signed in and protected pages
 A protected page is a page that needs sign-in.

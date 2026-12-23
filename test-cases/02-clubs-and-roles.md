@@ -16,7 +16,7 @@ Only a Club admin can change the club. Owner logins are Club admins.
 | CLUB-04 | P1 | lakeside-owner | 1. Open Organization in the left menu.<br>2. Click each tab: Profile, Branding, Tournaments, Staff, Sponsors. | The club name is at the top. Each tab opens and shows only Lakeside data. |
 | CLUB-05 | P1 | lakeside-owner | 1. Open the Profile tab.<br>2. Change About / Description.<br>3. Click Save Profile.<br>4. Refresh the page. | "Organization profile saved" shows. The new text is still there after the refresh. |
 | CLUB-06 | P2 | lakeside-owner | 1. Open the Profile tab.<br>2. Clear Organization Name.<br>3. Try to save.<br>4. Refresh the page. | The empty name is not saved. The old name is back after the refresh. |
-| CLUB-07 | P2 | lakeside-owner | 1. Open the Profile tab.<br>2. Type example.com in Website URL, without https://.<br>3. Try to save.<br>4. Change it to https://example.com and save. | The first value is not accepted. The second value is saved. |
+| CLUB-07 | P2 | lakeside-owner | 1. Open the Profile tab.<br>2. Type example.com in Website URL, without https://.<br>3. Save and refresh the page. | The value is saved. After the refresh it shows as https://example.com. |
 | CLUB-08 | P3 | lakeside-owner | 1. Open the Profile tab.<br>2. Try Founded Year 1799, then 2101.<br>3. Try 2018 and save. | 1799 and 2101 are not saved. 2018 is saved. |
 | CLUB-09 | P2 | lakeside-owner | 1. Open the Profile tab.<br>2. Try to change URL Slug (the short club name in the web address). | The field cannot be changed. The text says "Slug cannot be changed after creation". |
 | CLUB-10 | P3 | lakeside-owner | 1. Change City / Location, but do not save.<br>2. Refresh the page. | The old city is back. |
@@ -97,7 +97,7 @@ First sign in as `lakeside-owner`, open Lakeside Autumn Classic 2026 and copy it
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
 | ROLE-16 | P1 | organizer | 1. Open Organization, then Staff. | You can see the staff names. There is no Add staff button, no remove button and no email addresses. |
-| ROLE-17 | P1 | organizer | 1. Open Organization, then Profile.<br>2. Change About / Description and click Save Profile.<br>3. Refresh the page. | The change is not saved. The old text is there after the refresh. |
+| ROLE-17 | P1 | organizer | 1. Open Organization.<br>2. Look at the Profile, Branding and Sponsors tabs.<br>3. Try to change About / Description. | You can read the three tabs but not change them. There is no save button. |
 | ROLE-18 | P1 | organizer | 1. Ask `lakeside-owner` to create a tournament named QA-role-owner.<br>2. Open its address with /settings at the end. | The settings do not open. Being a club Organizer does not let you manage a tournament that another person created. |
 | ROLE-19 | P1 | lakeside-owner | 1. Open the tournament QA-role-organizer, created by `organizer` in ROLE-02.<br>2. Open Tournament Settings. | The settings open. A Club admin can manage every tournament of the club. |
 
@@ -106,11 +106,11 @@ A tournament organizer runs one tournament. This is set in Tournament Settings, 
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| ROLE-20 | P1 | lakeside-owner | 1. Open Tournament Settings of QA-role-owner, then Access.<br>2. Under Co-Organizers, click Add organizer.<br>3. Enter the email of a confirmed new user account that has no club, and click Add.<br>4. Ask that user to refresh and open the tournament settings. | "Organizer added" shows. The new user can open the settings of this tournament. |
+| ROLE-20 | P1 | lakeside-owner | 1. Open Tournament Settings of QA-role-owner, then Access.<br>2. In the Team card, enter the email of a confirmed new user account that has no club.<br>3. Choose the Organizer role and click Add.<br>4. Ask that user to refresh and open the tournament settings. | "Team member added" shows. The new user can open the settings of this tournament. |
 | ROLE-21 | P1 | new user | 1. After ROLE-20, open Tournaments.<br>2. Type the address of Lakeside Autumn Classic 2026 with /settings at the end. | Your list shows only QA-role-owner. The settings of Lakeside Autumn Classic 2026 do not open. |
-| ROLE-22 | P2 | lakeside-owner | 1. Click Add organizer.<br>2. Enter an email that has no account.<br>3. Click Add. | "No signed-up user has this email." shows. Nobody is added. |
-| ROLE-23 | P1 | lakeside-owner | 1. Remove the new user from Co-Organizers.<br>2. Ask the user to refresh the tournament settings page. | "Organizer removed" shows. The new user can no longer open the settings. |
-| ROLE-24 | P2 | lakeside-owner | 1. Open Co-Organizers when only one organizer is left.<br>2. Try to remove that person. | The remove button is disabled. A tournament always has at least one organizer. |
+| ROLE-22 | P2 | lakeside-owner | 1. In the Team card, enter an email that has no account.<br>2. Click Add. | A message says that no signed-up user has this email. Nobody is added. |
+| ROLE-23 | P1 | lakeside-owner | 1. Remove the new user from the Team card.<br>2. Ask the user to refresh the tournament settings page. | "Team member removed" shows. The new user can no longer open the settings. |
+| ROLE-24 | P2 | lakeside-owner | 1. Open the Team card and find the person marked Owner.<br>2. Try to remove that person. | You cannot remove the only owner. A tournament always keeps its owner. |
 
 ## Clubs cannot see each other
 | ID | Priority | Login | Steps | What should happen |

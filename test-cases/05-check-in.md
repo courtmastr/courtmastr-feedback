@@ -40,7 +40,7 @@ This area covers marking players as present at the venue: at the front desk, by 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
 | CHK-13 | P1 | organizer | 1. Click "Bulk".<br>2. Tick 3 players.<br>3. Click "Check In Selected (3)". | You see "3 participants checked in". Only those 3 change. Each has a bib. |
-| CHK-14 | P1 | organizer | 1. Check in 2 players with Bulk.<br>2. Click "Undo Bulk" within 10 seconds. | You see "Bulk undo complete (2 restored)". Both players are Approved again and can be ticked. |
+| CHK-14 | P1 | organizer | 1. Check in 2 players with Bulk.<br>2. Click "Undo Bulk" within 10 seconds. | You see "2 check-ins undone". Both players are Approved again and can be ticked. |
 | CHK-15 | P3 | organizer | 1. Open Bulk with nobody ticked.<br>2. Look at a player who is already checked in. | "Check In Selected (0)" cannot be clicked. The checked-in player has no tick box. |
 
 ## Check-in from Registrations
@@ -63,6 +63,7 @@ This area covers marking players as present at the venue: at the front desk, by 
 | CHK-22 | P1 | organizer | 1. Open the tournament settings, then the Access tab.<br>2. On the Check-in card, click "Generate PIN".<br>3. Copy the PIN and the link.<br>4. Refresh the page. | You see "New Check-in PIN generated. It is shown only once." After the refresh the PIN is no longer shown. |
 | CHK-23 | P1 | check-in PIN | 1. Signed out, open the link from CHK-22.<br>2. Enter the PIN.<br>3. Click "Enter Volunteer Mode". | The check-in desk opens without an account. The page shows the tournament's name and "Volunteer mode". |
 | CHK-24 | P1 | check-in PIN | 1. Search for a player and click "Check In".<br>2. Click "Undo" in "Recent Check-ins". | The count goes up by 1, then down by 1. The player can be checked in again. |
+| CHK-40 | P2 | check-in PIN | 1. Sign in with a check-in PIN.<br>2. Look for a History tab. | There is no History tab for a PIN. Check-in and undo still work. |
 | CHK-25 | P1 | check-in PIN | 1. On the PIN page, enter a wrong 6-digit PIN. | You see "The tournament, role or PIN is not valid." You stay on the PIN page. |
 | CHK-26 | P3 | check-in PIN | 1. Enter only 4 digits.<br>2. Click "Enter Volunteer Mode". | You see "PIN must be 6 to 8 digits". |
 | CHK-27 | P2 | check-in PIN | 1. Do this case last, because it can block PIN sign-in from your office for up to 15 minutes.<br>2. Enter a wrong 6-digit PIN 5 times, one after the other.<br>3. Enter the right PIN. | You see "Too many failed PIN attempts. Try again later or ask an organizer." The right PIN works again after at most 15 minutes. |
