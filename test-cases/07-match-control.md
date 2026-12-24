@@ -57,7 +57,7 @@ This area covers running the matches on the day: the waiting list, courts, calli
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| CTRL-27 | P1 | organizer | 1. Put a match on court.<br>2. Press Enter final score on the court card.<br>3. Enter 21-15 and 21-18. Leave game 3 empty. Press Save Scores. | You see "Scores saved". The match is finished with the right winner. The court is free and the draw shows the result. |
+| CTRL-27 | P1 | organizer | 1. Put a match on court.<br>2. Press Enter final score on the court card. It is there before and after the match starts.<br>3. Enter 21-15 and 21-18. Leave game 3 empty. Press Save Scores. | You see "Scores saved". The match is finished with the right winner. The court is free and the draw shows the result. |
 | CTRL-28 | P1 | organizer | 1. Open Enter final score for a match on court.<br>2. Enter 20-15 in game 1 and press Save Scores.<br>3. Change it to 25-10 and press Save Scores. | Both are refused. For 20-15 you see that game 1 is not finished. For 25-10 you see that it is not a possible score. The match is still on court. |
 | CTRL-29 | P2 | organizer | 1. Open Enter final score for a match on court.<br>2. Enter 30-29 and 22-20 for the same player. Press Save Scores. | The scores are accepted. 30 is the highest score in a game. From 20-20, a player must lead by 2 or reach 30 first. |
 | CTRL-30 | P2 | organizer | 1. Open Enter final score.<br>2. Enter 21-10, 21-10 and 21-10. Try to save.<br>3. Clear game 2 and game 3. Try to save. | First you see that game 3 was not needed. Then you see "Enter enough games for one side to win 2." Nothing is saved. |

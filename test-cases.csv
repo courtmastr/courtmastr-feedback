@@ -94,7 +94,7 @@ AUTH-09,P3,Accounts and sign-in,Sign up,signed out,"1. Type a password in both p
 3. Click it again.","Both passwords become readable, then hidden again.",,,,,,
 AUTH-10,P1,Accounts and sign-in,Sign up,signed out,"1. Open the sign-up page.
 2. Use the email of an account you already confirmed.
-3. Click Create Account.","The message ""This email is already registered"" shows. No second account is made.",,,,,,
+3. Click Create Account.","The message ""You already have an account with this email"" shows, with the buttons Sign in and Reset password. The form keeps what you typed. No second account is made.",,,,,,
 AUTH-11,P2,Accounts and sign-in,Sign up,signed out,"1. On the sign-up page, fill in some fields.
 2. Click the Terms of Service link, then the Privacy Policy link.
 3. Go back to the sign-up tab.",Each link opens in a new tab. Your typed text is still on the sign-up page.,,,,,,
@@ -118,10 +118,10 @@ AUTH-16,P1,Accounts and sign-in,Sign in and sign out,organizer,"1. Open the sign
 2. Sign in.","The Tournaments page opens, not the player dashboard.",,,,,,
 AUTH-17,P1,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
 2. Type your new user email and a wrong password.
-3. Click Sign In.","""Invalid email or password"" shows. You stay on the sign-in page.",,,,,,
+3. Click Sign In.","""Invalid email or password"" shows, with the line ""Used the old site? Your old password still works here."" You stay on the sign-in page.",,,,,,
 AUTH-18,P2,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
 2. Type an email that has no account and any password of 8 characters.
-3. Click Sign In.",You are not signed in. The message does not tell you if the email has an account.,,,,,,
+3. Click Sign In.","You are not signed in. The message is the same as for a wrong password, and does not tell you if the email has an account.",,,,,,
 AUTH-19,P3,Accounts and sign-in,Sign in and sign out,new user,"1. Sign in, but type your email in CAPITAL letters with a space at the end.",Sign-in works. The same account opens.,,,,,,
 AUTH-20,P2,Accounts and sign-in,Sign in and sign out,signed out,"1. Open the sign-in page.
 2. Leave Email or Password empty.",Sign In is disabled.,,,,,,
@@ -147,6 +147,9 @@ AUTH-25,P2,Accounts and sign-in,Staying signed in and protected pages,new user,"
 AUTH-26,P1,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in and open two tabs.
 2. Click Logout in the first tab.
 3. Refresh the second tab.","After the refresh, the second tab is signed out too.",,,,,,
+AUTH-53,P1,Accounts and sign-in,Staying signed in and protected pages,new user,"1. Sign in and open the site in two tabs.
+2. Leave both open for more than one hour.
+3. Open another page in each tab, then refresh.","You are still signed in, in both tabs. No page shows an error.",,,,,,
 AUTH-27,P1,Accounts and sign-in,Staying signed in and protected pages,signed out,"1. Type the address of the site followed by /profile.
 2. Sign in as new user.","The sign-in page opens first. After sign-in, the Account page opens.",,,,,,
 AUTH-28,P2,Accounts and sign-in,Staying signed in and protected pages,signed out,"1. Type the address of the site followed by /tournaments.
@@ -172,7 +175,10 @@ AUTH-36,P1,Accounts and sign-in,"Account page: details, password and language",n
 2. Click Change password.
 3. Type your current password and a new one twice.
 4. Click Save password.
-5. Sign out, then sign in with the new password.","""Password changed."" shows. The new password works. The old password does not work.",,,,,,
+5. Sign out, then sign in with the new password.","You see ""Password changed. Other devices are signed out within an hour."" You stay signed in here until you sign out. The new password works. The old password does not work.",,,,,,
+AUTH-52,P1,Accounts and sign-in,"Account page: details, password and language",new user,"1. Sign in on two different browsers or devices.
+2. On the first one, change your password, or reset it with Forgot password?
+3. Wait a little over one hour, then refresh the page on the second one.","The second browser is signed out and asks you to sign in. Only the new password works. Before the hour is over it may still be signed in, which is not a bug.",,,,,,
 AUTH-37,P2,Accounts and sign-in,"Account page: details, password and language",new user,"1. Open Change password.
 2. Type a wrong Current password and a valid new one twice.
 3. Click Save password.","""That is not your current password."" shows. The password is not changed.",,,,,,
@@ -272,9 +278,13 @@ CLUB-22,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Invite an e
 4. Sign up with that email.","Cancel keeps the invite. Confirm shows ""Invite removed"". The new account has no club.",,,,,,
 CLUB-23,P3,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, click Copy sign-in link.
 2. Paste it in a private window.","""Sign-in link copied"" shows. The link opens the sign-in page.",,,,,,
-CLUB-24,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Find a new user you added, who has not created a tournament.
-2. Click the remove button and confirm.
-3. Ask the user to refresh and open Tournaments.","""Staff member removed"" shows. The user no longer sees the club or its tournaments.",,,,,,
+CLUB-24,P1,Clubs and roles,Organization page: staff,summit-owner,"1. Find a new user you added to the club staff. Also add them to one of your QA- tournaments, in its Settings, Access.
+2. In the Staff tab click the remove button and read the window.
+3. Tick the QA- tournament and confirm.
+4. Ask the user to refresh and open Tournaments.","The window lists the tournaments of this club where they have a role. Nothing is ticked at first. ""Staff member removed"" shows. The user no longer sees the club or that tournament. A tournament you leave unticked stays open to them.",,,,,,
+CLUB-32,P2,Clubs and roles,Organization page: staff,summit-owner,"1. Ask a new user on your club staff to create a QA- tournament, so that they are its only owner.
+2. In the Staff tab click the remove button for that user.
+3. Look at that tournament in the window, then cancel.","That tournament cannot be ticked. The text says that they are the only owner, and to choose Make owner for another organizer first.",,,,,,
 CLUB-25,P1,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, find your own row.",There is no remove button on your own row. You cannot leave the club without an admin by mistake.,,,,,,
 CLUB-26,P2,Clubs and roles,Organization page: staff,summit-owner,"1. On the Staff tab, look at Tournament volunteers. Volunteers help at one tournament only.",The summit scorer and check-in logins are listed with their tournament and their role.,,,,,,
 CLUB-27,P2,Clubs and roles,Organization page: sponsors and tournaments,summit-owner,"1. Open Organization, then Sponsors.
@@ -330,7 +340,10 @@ ROLE-22,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. In the Team c
 ROLE-23,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. Remove the new user from the Team card.
 2. Ask the user to refresh the tournament settings page.","""Team member removed"" shows. The new user can no longer open the settings.",,,,,,
 ROLE-24,P2,Clubs and roles,Tournament organizer,lakeside-owner,"1. Open the Team card and find the person marked Owner.
-2. Try to remove that person.",You cannot remove the only owner. A tournament always keeps its owner.,,,,,,
+2. Try to remove that person.",You cannot remove the only owner. A tournament always keeps at least one owner.,,,,,,
+ROLE-34,P1,Clubs and roles,Tournament organizer,lakeside-owner,"1. In a QA- tournament that you created, add a new user as Organizer in the Team card.
+2. Press **Make owner** next to them and confirm.
+3. As the new owner, remove the first owner from the team.","A message says that the person is now an owner. Both people are owners after step 2. In step 3 the first owner can be removed, because there is another one.",,,,,,
 ROLE-25,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open Tournaments, then Organization and its Staff and Tournaments tabs.",Only Riverside tournaments and staff are shown. Nothing from Lakeside or Summit shows.,,,,,,
 ROLE-26,P1,Clubs and roles,Clubs cannot see each other,riverside-owner,"1. Open the address of Lakeside Autumn Classic 2026 with /settings, then /registrations, at the end.","Neither page opens. The message says ""That page is for tournament staff.""",,,,,,
 ROLE-27,P1,Clubs and roles,Clubs cannot see each other,riverside-scorer,1. Open the address of Lakeside Autumn Classic 2026 with /matches at the end.,The match list for scoring does not open.,,,,,,
@@ -487,7 +500,7 @@ SETUP-43,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-ow
 SETUP-44,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Team"" card, remove the new user that you added.
 2. As the new user, refresh the settings page of the tournament.","A message says ""Team member removed"". The new user can no longer open the settings.",,,,,,
 SETUP-45,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Team"" card of a QA tournament that you created.
-2. Try to remove yourself, the Owner.",You cannot remove the only owner.,,,,,,
+2. Try to remove yourself, the Owner.","You cannot remove the only owner. After you make another organizer an owner with **Make owner**, you can be removed.",,,,,,
 SETUP-75,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In Settings, note the start date, end date and registration deadline.
 2. Change only the description and save.
 3. Refresh the page. If you can, repeat on a computer set to a United States time zone.","All three dates are the same as before. Under the deadline you can read ""Entries close at 11:59 PM on this date"".",,,,,,
@@ -663,6 +676,10 @@ REG-33,P2,Players and registration,Change an entry,organizer,"1. Open the three-
 REG-34,P2,Players and registration,Change an entry,organizer,"1. Open the three-dot menu of a singles entry.
 2. Choose ""Reassign player"", which means give the entry to another player.
 3. Pick a player who is not in this event and click ""Save"".","You see ""Player reassigned"". The entry shows the new player.",,,,,,
+REG-54,P1,Players and registration,Change an entry,organizer,"1. Finish a match, then open the three-dot menu of one of its entries.
+2. Choose ""Reassign player"" and pick a player who is not in this event.
+3. Read the warning and press Cancel.
+4. Do it again and press ""Move results and swap"".","The warning says how many results will move, and from whom to whom. After Cancel nothing has changed. After step 4 the entry and its result show the new player.",,,,,,
 REG-35,P3,Players and registration,Change an entry,organizer,"1. Open ""Edit name"" for an entry.
 2. Change the name and click ""Cancel"".",The old name stays.,,,,,,
 REG-36,P2,Players and registration,Change an entry,organizer,"1. Open the details of an entry.
@@ -720,9 +737,9 @@ CHK-09,P2,Check-in,Front desk: Rapid,organizer,"1. Click ""Bib start"" and enter
 3. Check in one more.",The bibs are the next free numbers from 500 up. No two players have the same bib.,,,,,,
 CHK-10,P2,Check-in,Front desk: Rapid,organizer,"1. Check in two players.
 2. Refresh the page.","The count is the same. Both players are still in ""Recent Check-ins"".",,,,,,
-CHK-11,P1,Check-in,Doubles partners,organizer,"1. Check in one player of a doubles pair.
+CHK-11,P1,Check-in,Doubles partners,"organizer, then check-in PIN","1. Check in one player of a doubles pair.
 2. Read the message, then click ""Dismiss"".","The message says that the partner is not here yet. The partner stays absent, and the pair shows ""1 of 2 here"".",,,,,,
-CHK-12,P1,Check-in,Doubles partners,organizer,"1. Check in one player of another pair.
+CHK-12,P1,Check-in,Doubles partners,"organizer, then check-in PIN","1. Check in one player of another pair.
 2. Click ""Check in partner too"".",Both players are checked in. The count goes up by 2 in total.,,,,,,
 CHK-13,P1,Check-in,Front desk: Bulk,organizer,"1. Click ""Bulk"".
 2. Tick 3 players.
@@ -753,6 +770,10 @@ CHK-23,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Signed out, open the li
 3. Click ""Enter Volunteer Mode"".","The check-in desk opens without an account. The page shows the tournament's name and ""Volunteer mode"".",,,,,,
 CHK-24,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Search for a player and click ""Check In"".
 2. Click ""Undo"" in ""Recent Check-ins"".","The count goes up by 1, then down by 1. The player can be checked in again.",,,,,,
+CHK-41,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. Search for the surname of a player in a doubles pair.
+2. Click ""Check In"" for that player only.
+3. Click ""Check in partner too"".
+4. In ""Recent Check-ins"" click ""Undo"" for one of the two.","Each player of the pair has their own row. After step 2 you see ""1 of 2 here"" and a message that the partner is not here yet. After step 4 only that player is taken back. The partner stays checked in.",,,,,,
 CHK-40,P2,Check-in,Volunteer with a PIN,check-in PIN,"1. Sign in with a check-in PIN.
 2. Look for a History tab.",There is no History tab for a PIN. Check-in and undo still work.,,,,,,
 CHK-25,P1,Check-in,Volunteer with a PIN,check-in PIN,"1. On the PIN page, enter a wrong 6-digit PIN.","You see ""The tournament, role or PIN is not valid."" You stay on the PIN page.",,,,,,
@@ -852,8 +873,9 @@ DRAW-21,P2,Draws and schedule,Double elimination and round robin,organizer,"1. G
 DRAW-22,P1,Draws and schedule,Making a draw again,organizer,"1. Open the Categories page for a category with a Single Elimination draw. Its schedule must not be published.
 2. In its three-dot menu choose Regenerate Bracket.
 3. Read the window and press Cancel.","The window ""Regenerate Bracket?"" warns that every match of this draw is deleted with its scores and results. After Cancel, the draw and scores are the same as before.",,,,,,
-DRAW-23,P1,Draws and schedule,Making a draw again,organizer,"1. Generate a Single Elimination draw with 8 seeded players and enter one result.
-2. In the three-dot menu choose Regenerate Bracket, then confirm.","You see a message that starts with ""Bracket regenerated successfully!"". There is one new draw with the same 8 players and seeds. The old result is gone.",,,,,,
+DRAW-23,P1,Draws and schedule,Making a draw again,organizer,"1. Generate a Single Elimination draw with 8 seeded players. Do not start a match.
+2. In the three-dot menu choose Regenerate Bracket, then confirm.
+3. Enter one result, then open the three-dot menu again.","You see a message that starts with ""Bracket regenerated successfully!"". There is one new draw with the same 8 players and seeds. After the result, Regenerate Bracket is no longer in the menu and the result is still there.",,,,,,
 DRAW-24,P2,Draws and schedule,Making a draw again,organizer,"1. Generate a bracket and publish its schedule.
 2. Open the three-dot menu of the category.",Regenerate Bracket is not in the menu while the schedule is published.,,,,,,
 DRAW-25,P2,Draws and schedule,Making a draw again,organizer,"1. Generate a bracket for a category.
@@ -872,7 +894,7 @@ DRAW-29,P2,Draws and schedule,Pools and standings,organizer,"1. Generate pools, 
 2. In the three-dot menu choose Regenerate Pools.
 3. Confirm in the window.","The window warns that scores and schedule times will be lost. Then you see ""Pools regenerated successfully!"". Every player is in exactly one pool.",,,,,,
 DRAW-30,P1,Draws and schedule,Pools and standings,organizer,"1. Generate pools and finish one pool match.
-2. If Regenerate Pools is in the three-dot menu, choose it and confirm.","The pools do not change and the result is still there. If the choice was offered, you see an error message.",,,,,,
+2. Open the three-dot menu of the category.",Regenerate Pools is not in the menu. The pools and the result are still there.,,,,,,
 DRAW-31,P1,Draws and schedule,Pools and standings,organizer,"1. Make one pool of 3 players: A, B and C.
 2. Enter A beats B 21-10, 21-10.
 3. Enter B beats C 21-10, 21-10.
@@ -899,7 +921,11 @@ DRAW-36,P2,Draws and schedule,From pools to the knockout,organizer,"1. Create th
 DRAW-37,P3,Draws and schedule,From pools to the knockout,organizer,"1. Finish all pool matches in a Pool Play to Elimination category with 8 players, but do not create the knockout draw.
 2. Click the button Setup & Generate Levels. Levels split players into groups of similar strength.
 3. Set 2 levels and the mode Global Bands. Enter the counts 4 and 3.
-4. Change the counts to 4 and 4, then press Generate Levels.","With 4 and 3 there is a warning that the counts must total 8, and Generate Levels is off. With 4 and 4 you see ""Level brackets generated successfully"". The Brackets page then has a list named ""Select Level Bracket (Optional)"". (The other mode, By Pool Position, has a known problem. Do not report it.)",,,,,,
+4. Change the counts to 4 and 4, then press Generate Levels.","With 4 and 3 there is a warning that the counts must total 8, and Generate Levels is off. With 4 and 4 you see ""Level brackets generated successfully"". The Brackets page then has a list named ""Select Level Bracket (Optional)"".",,,,,,
+DRAW-41,P1,Draws and schedule,From pools to the knockout,organizer,"1. Finish all pool matches in another Pool Play to Elimination category with 8 players.
+2. Click Setup & Generate Levels, keep the mode By Pool Position and press Generate Levels.
+3. Before you publish or play a level match, open the three-dot menu and choose Remove Level Brackets. Confirm.
+4. Generate the levels again.","Step 2 shows ""Level brackets generated successfully"". Step 3 shows ""Level brackets removed. You can generate levels again."" The pool results are kept, and step 4 works.",,,,,,
 DRAW-38,P1,Draws and schedule,Looking at a draw,lakeside-scorer,"1. Open the Brackets page of Lakeside Autumn Classic 2026.
 2. Choose a category that has a draw.
 3. Look for a button that makes, changes or deletes a draw.","You can read the draw. There is no button to make, change or delete it.",,,,,,
@@ -1050,7 +1076,7 @@ CTRL-26,P2,Match control,Auto-assign and hold,organizer,"1. With Auto-assign on,
 2. Keep ""Hold this match (do not auto-assign it again)"" checked and press Release.
 3. Wait 1 minute, then press Resume on the match.",The match shows On hold and does not go back on court by itself. After Resume you see that it is back in the queue.,,,,,,
 CTRL-27,P1,Match control,Results from Match Control,organizer,"1. Put a match on court.
-2. Press Enter final score on the court card.
+2. Press Enter final score on the court card. It is there before and after the match starts.
 3. Enter 21-15 and 21-18. Leave game 3 empty. Press Save Scores.","You see ""Scores saved"". The match is finished with the right winner. The court is free and the draw shows the result.",,,,,,
 CTRL-28,P1,Match control,Results from Match Control,organizer,"1. Open Enter final score for a match on court.
 2. Enter 20-15 in game 1 and press Save Scores.
@@ -1183,16 +1209,17 @@ SCORE-40,P1,Scoring,Finishing a match,organizer,"1. Finish a first-round match.
 2. Open the draw and Match Control.",The winner is in the next round. The court is free again. The score is the same everywhere.,,,,,,
 SCORE-41,P2,Scoring,Finishing a match,scorekeeper PIN,"1. After ""Match Complete"", press **Back to Matches**.
 2. Press the browser's Back button to open the finished match again.",The finished match shows the winner and the score. You cannot add points.,,,,,,
-SCORE-42,P1,Scoring,Typing a final score,organizer,"1. In the match list, press **Enter final score** on a match in progress.
+SCORE-42,P1,Scoring,Typing a final score,organizer,"1. In the match list, press **Enter final score** on a match in progress. Then do the same on a match under ""Ready to Play"".
 2. Type 21-15 and 21-18 and leave game 3 empty.
-3. Press **Save Scores**.","You see ""Scores saved"". The match is completed and the winner goes to the next round.",,,,,,
+3. Press **Save Scores**.","You see ""Scores saved"". Each match is completed and its winner goes to the next round.",,,,,,
 SCORE-43,P1,Scoring,Typing a final score,organizer,"1. Open **Enter final score** for another match.
 2. In game 1 type 21-20, then 25-10, then 31-29. Leave the row after each one.","Each one shows an error under the game. For 25-10 it says ""is not a possible score"". **Save Scores** cannot be used.",,,,,,
 SCORE-44,P2,Scoring,Typing a final score,organizer,"1. In the same box, try these scores one at a time in game 1: 21-0, 21-19, 22-20, 30-28, 30-29.",All of them are accepted. No error is shown for the game.,,,,,,
 SCORE-45,P2,Scoring,Typing a final score,organizer,"1. Type 21-10 and 21-12 for the same side, and also 21-5 in game 3.
 2. Try to save.",It is refused. The message says game 3 was not needed.,,,,,,
-SCORE-46,P2,Scoring,Typing a final score,lakeside-scorer,"1. In the match list, press **Score** on a match under ""Ready to Play"".
-2. Press **Cancel**.","A box named ""Enter final score"" opens. After **Cancel** the match is still ready.",,,,,,
+SCORE-46,P1,Scoring,Typing a final score,lakeside-scorer,"1. In the match list, press **Score** on a match under ""Ready to Play"".
+2. Choose who serves first and press **Start Match**. Add one point.
+3. Go back, press **Enter final score** on another ready match, then press **Cancel**.","**Score** opens the score page with **Start Match**, not a box for the final score. The point counts. In step 3 the box ""Enter final score"" opens, and after **Cancel** that match is still ready.",,,,,,
 SCORE-47,P1,Scoring,Ending a match early,organizer,"1. Open **Manual Entry** on the score page of a match with no points yet.
 2. Press **End match early**.
 3. Choose the winner and press **Record walkover**.","""Walkover: one side did not play"" is chosen for you. The button works only after you choose a winner. The result is W/O and the winner goes to the next round.",,,,,,
@@ -1212,6 +1239,13 @@ SCORE-52,P2,Scoring,Correcting a finished score,organizer,"1. Open **Correct** o
 SCORE-53,P2,Scoring,Correcting a finished score,organizer,"1. Two people open **Correct** on the same finished match, one as organizer and one as lakeside-owner.
 2. Both type a different score. One saves, then the other saves.","The second person sees ""Someone else changed this result"" and can press **Start again from the current result**. The first change is not lost without a message.",,,,,,
 SCORE-54,P1,Scoring,Correcting a finished score,lakeside-scorer,1. Look at a completed match in the match list and open its score page if you can.,There is no **Correct** and no **Correct Score** button.,,,,,,
+SCORE-72,P1,Scoring,Correcting a finished score,organizer,"1. Finish a first-round match. Do not start the winner's next match.
+2. Press **Correct**, then **Clear result**.
+3. Choose a reason and confirm.
+4. Look at the draw and the public page, then play the match again.","You cannot clear without a reason. You see ""Result cleared. The match can be played again."" The winner is gone from the next match. The public page follows within about a minute. After the match is played again, only the new result counts.",,,,,,
+SCORE-73,P2,Scoring,Correcting a finished score,organizer,"1. Finish a first-round match and start the winner's next match.
+2. Open **Correct** on the first match and press **Clear result**. Choose a reason.
+3. Read the list before you confirm.","Before anything is cleared, you see which later matches have started and will be reset. If you go back, nothing changes.",,,,,,
 SCORE-55,P2,Scoring,Correcting a finished score,organizer,"1. Score some points in a match.
 2. In Match Control press **Release** on its court.
 3. Choose ""Clear scores and restart match"" and press **Release**.
@@ -1321,6 +1355,9 @@ PUB-26,P3,Public pages and displays,Tournament page: live updates and privacy,si
 PUB-27,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open the site address, then /tournaments/, the tournament ID of a live shared tournament, then /player.
 2. Type one letter in ""Search your name"".
 3. Type the full name of a player in that tournament.","With one letter, the page says ""Type at least 2 characters to search"". With the full name, it shows the next match of the player and ""Your Schedule"".",,,,,,
+PUB-43,P3,Public pages and displays,"Player lookup, player search and champions",signed out,"1. On the page from PUB-27, search for a name that is not in the tournament.
+2. As organizer, add a player with that name to an event.
+3. Search again now, and once more after two minutes.","The page says that no player was found, and that new entries can take a minute or two to show. After two minutes the new player is found.",,,,,,
 PUB-28,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open the site address followed by /find.
 2. Type the first letters of the last name of a player in a shared tournament.",Matching players appear by name. No email address or phone number is shown.,,,,,,
 PUB-29,P2,Public pages and displays,"Player lookup, player search and champions",signed out,"1. Open /find.
@@ -1525,10 +1562,18 @@ LEAGUE-15,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup.
 LEAGUE-16,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup and publish the fixtures. Do not start any.
 2. Click **Change lineup**.
 3. Replace one person with the late person.
-4. Lock the lineup again and publish if the button is there.","A message says ""Lineup open for changes. Results wait until it is locked again."" After the new lock the groups and the fixtures show the new person and not the old one.",,,,,,
+4. Lock the lineup again.
+5. Before you publish, try to put one of the old fixtures on a court.
+6. Click **Publish onto courts**.","A message says ""Lineup open for changes. Results wait until it is locked again."" The publish button is there after the new lock. In step 5 a fixture with the old person is refused. After publishing, the groups and the fixtures show the new person and not the old one.",,,,,,
 LEAGUE-34,P1,Leagues,Lineup,riverside-organizer,"1. Lock the lineup, publish the fixtures and do not start any.
 2. Click **Change lineup**, swap two people between groups and lock again.
 3. Click **Publish onto courts**.","The publish button is there after the second lock. After publishing, the fixtures show the new pairs.",,,,,,
+LEAGUE-35,P1,Leagues,Lineup,riverside-organizer,"1. Lock a lineup of 8 people and publish the fixtures. Do not start any.
+2. Click **Change lineup**, keep only 4 people and lock again.
+3. Click **Publish onto courts**.",Only the 3 fixtures of the one group are left. The others are gone from the session and from Match Control.,,,,,,
+LEAGUE-36,P1,Leagues,Lineup,riverside-organizer,"1. Lock a lineup and publish the fixtures.
+2. In the session, mark one person of a fixture that has not started as absent (the x next to their name).
+3. In Match Control, try to put that fixture on a court. Then use Auto-assign, if it is on.",The fixture does not go on a court. The message says that someone withdrew or is absent. Fixtures without that person can still be played.,,,,,,
 LEAGUE-17,P1,Leagues,Lineup,riverside-organizer,"1. Finish the first fixture of group 1.
 2. Click **Change lineup**.
 3. Move one person from group 1 to group 2 and try to lock.",The lock is refused. A message says that the lineup changes the pairs of a fixture that has already started. The finished result is not lost.,,,,,,

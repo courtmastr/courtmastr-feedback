@@ -77,7 +77,7 @@ This area covers how a club makes and prepares a tournament: the create steps, t
 | SETUP-42 | P1 | lakeside-owner | 1. Open the "Access" tab. Go to the "Team" card.<br>2. Type the email of your "new user" account, choose the Organizer role and click "Add".<br>3. Sign in as the new user in a private window and open "Tournaments". | A message says "Team member added". The new user sees your QA tournament and can open its settings. |
 | SETUP-43 | P2 | lakeside-owner | 1. In the "Team" card, type an email that has no account, for example nobody-qa@example.com.<br>2. Click "Add". | An error says that no signed-up user has this email. The list does not change. |
 | SETUP-44 | P1 | lakeside-owner | 1. In the "Team" card, remove the new user that you added.<br>2. As the new user, refresh the settings page of the tournament. | A message says "Team member removed". The new user can no longer open the settings. |
-| SETUP-45 | P2 | lakeside-owner | 1. Open the "Team" card of a QA tournament that you created.<br>2. Try to remove yourself, the Owner. | You cannot remove the only owner. |
+| SETUP-45 | P2 | lakeside-owner | 1. Open the "Team" card of a QA tournament that you created.<br>2. Try to remove yourself, the Owner. | You cannot remove the only owner. After you make another organizer an owner with **Make owner**, you can be removed. |
 | SETUP-75 | P1 | lakeside-owner | 1. In Settings, note the start date, end date and registration deadline.<br>2. Change only the description and save.<br>3. Refresh the page. If you can, repeat on a computer set to a United States time zone. | All three dates are the same as before. Under the deadline you can read "Entries close at 11:59 PM on this date". |
 
 ## Categories

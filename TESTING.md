@@ -22,19 +22,29 @@ The test site holds three made-up badminton clubs. Several people can test at on
 - The phone app is not part of this test. Use a phone browser.
 - Lakeside has older tournaments with names starting `QA` or `ZZ QA`. Ignore them.
 - Older tournaments can show dates one day early on the dashboard, the tournament list and the public page if your computer uses a United States time zone.
-- "Generate Levels" fails in the mode "By Pool Position". Use "Global Bands".
 
-### What changed on December 23, 2026
+### What changed on December 24, 2026
 
-The test site has a new version. Refresh the page before you continue.
+The test site has a new version. Refresh every page you have open before you continue, and reload check-in desks on every device.
 
-**New or fixed:** forgot password, a new sign-up code, confirming an account later, adding scorekeepers and check-in staff by account, clearing scores when a match restarts, emergency unlock of a draw, reinstating a rejected entry, import messages, reviews, and dates in the tournament settings.
+**New since the first version of this guide**
 
-**Test these first:** AUTH-48, AUTH-50, SCORE-02, SETUP-42, SETUP-75, REG-53, CTRL-11 and LEAGUE-34.
+- **Accounts:** forgot password, a new sign-up code, confirming an account later, clearer sign-up and sign-in messages. A new password signs out your other devices within an hour.
+- **Tournament team:** add scorekeepers and check-in staff by account. Make another organizer an owner.
+- **Clubs:** removing someone from the staff lists their tournaments, so you can remove them there too.
+- **Entries:** reinstate a rejected entry, see why an import row failed, and get a warning before results move to another player.
+- **Check-in with a PIN:** each player of a doubles pair has their own row.
+- **Draws:** a draw with a started match or a result cannot be made again. Generate Levels works in both modes, and level brackets can be removed.
+- **Scoring:** **Score** on a ready match opens **Start Match**. **Enter final score** is its own button. An organizer can clear one result.
+- **Leagues:** publishing after a changed lineup removes the old fixtures. A fixture with an absent person cannot go on a court.
 
-**The steps or the expected result changed:** AUTH-03, CLUB-07, ROLE-17, ROLE-20, ROLE-22, ROLE-23, ROLE-24, SETUP-07, SETUP-42 to SETUP-45, SETUP-72, SETUP-73, REG-20, REG-21, REG-23, CHK-14, DRAW-22, DRAW-37, SCORE-02, PUB-41 and PUB-42. If you already tested one of these, test it again.
+**Test these first:** AUTH-10, AUTH-50, AUTH-52, ROLE-34, REG-54, CHK-41, DRAW-23, DRAW-41, SCORE-46, SCORE-72, LEAGUE-35 and LEAGUE-36.
 
-**New cases:** AUTH-48 to AUTH-51, SETUP-74, SETUP-75, REG-53, CHK-40 and LEAGUE-34. **Removed:** REG-42.
+**The steps or the expected result changed:** AUTH-03, AUTH-10, AUTH-17, AUTH-18, AUTH-36, CLUB-07, CLUB-24, ROLE-17, ROLE-20, ROLE-22 to ROLE-24, SETUP-07, SETUP-42 to SETUP-45, SETUP-72, SETUP-73, REG-20, REG-21, REG-23, CHK-11, CHK-12, CHK-14, DRAW-22, DRAW-23, DRAW-30, DRAW-37, CTRL-27, SCORE-02, SCORE-42, SCORE-46, LEAGUE-16, PUB-41 and PUB-42. If you already tested one of these, test it again.
+
+**Please run again:** AUTH-24, AUTH-25, AUTH-26, SETUP-75, REG-53 and CTRL-11.
+
+**New cases:** AUTH-48 to AUTH-53, CLUB-32, ROLE-34, SETUP-74, SETUP-75, REG-53, REG-54, CHK-40, CHK-41, DRAW-41, SCORE-72, SCORE-73, PUB-43 and LEAGUE-34 to LEAGUE-36. **Removed:** REG-42.
 
 If you already have a results sheet, keep it. Add the new cases as new rows and copy the new text for the changed ones.
 
@@ -98,17 +108,17 @@ The times are a guess for a team of 4 to 6 people. Tell us if they are wrong.
 | File | What it covers | Cases |
 |---|---|---|
 | 00 | [End-to-end journeys](test-cases/00-journeys.md): new player, new organizer, new scorer, check-in, pools and knockout, full tournament day | 39 |
-| 01 | [Accounts and sign-in](test-cases/01-accounts.md): sign up, sign in and sign out, staying signed in and protected pages, account with no club, account page: details, password and language, alerts and the notification bell, delete an account | 47 |
-| 02 | [Clubs and roles](test-cases/02-clubs-and-roles.md): club dashboard and tournament list, organization page: profile, organization page: branding and sponsors, organization page: staff, organization page: sponsors and tournaments, public club page, what each role sees | 64 |
-| 03 | [Tournament setup](test-cases/03-tournament-setup.md): tournament list, create a tournament (4 steps), dashboard and Setup Checklist, settings: General, settings: Scoring and ranking, settings: Registration, settings: Logo and sponsors | 73 |
-| 04 | [Players and registration](test-cases/04-players-and-registration.md): player self-registration, adding players and entries by hand, import from a file, approve, reject, withdraw and reinstate, change an entry, search, filters and counts, participants page | 52 |
-| 05 | [Check-in](test-cases/05-check-in.md): front desk: Rapid, doubles partners, front desk: Bulk, check-in from Registrations, history and a new day, volunteer with a PIN, kiosk | 39 |
-| 06 | [Draws and schedule](test-cases/06-draws-and-schedule.md): seeding, single elimination and byes, double elimination and round robin, making a draw again, pools and standings, from pools to the knockout, looking at a draw | 66 |
+| 01 | [Accounts and sign-in](test-cases/01-accounts.md): sign up, sign in and sign out, staying signed in and protected pages, account with no club, account page: details, password and language, alerts and the notification bell, delete an account | 53 |
+| 02 | [Clubs and roles](test-cases/02-clubs-and-roles.md): club dashboard and tournament list, organization page: profile, organization page: branding and sponsors, organization page: staff, organization page: sponsors and tournaments, public club page, what each role sees | 66 |
+| 03 | [Tournament setup](test-cases/03-tournament-setup.md): tournament list, create a tournament (4 steps), dashboard and Setup Checklist, settings: General, settings: Scoring and ranking, settings: Registration, settings: Logo and sponsors | 75 |
+| 04 | [Players and registration](test-cases/04-players-and-registration.md): player self-registration, adding players and entries by hand, import from a file, approve, reject, withdraw and reinstate, change an entry, search, filters and counts, participants page | 53 |
+| 05 | [Check-in](test-cases/05-check-in.md): front desk: Rapid, doubles partners, front desk: Bulk, check-in from Registrations, history and a new day, volunteer with a PIN, kiosk | 41 |
+| 06 | [Draws and schedule](test-cases/06-draws-and-schedule.md): seeding, single elimination and byes, double elimination and round robin, making a draw again, pools and standings, from pools to the knockout, looking at a draw | 67 |
 | 07 | [Match control](test-cases/07-match-control.md): ready queue, putting a match on court, calling matches, blocked matches, auto-assign and hold, results from Match Control, maintenance, alerts and access | 38 |
-| 08 | [Scoring](test-cases/08-scoring.md): getting in to score, scorekeeper PIN, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 71 |
-| 09 | [Public pages and displays](test-cases/09-public-pages-and-displays.md): tournament page: open and header, tournament page: divisions and tabs, tournament page: search and sharing, tournament page: live updates and privacy, player lookup, player search and champions, club page and other links, home and information pages | 57 |
+| 08 | [Scoring](test-cases/08-scoring.md): getting in to score, scorekeeper PIN, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 73 |
+| 09 | [Public pages and displays](test-cases/09-public-pages-and-displays.md): tournament page: open and header, tournament page: divisions and tabs, tournament page: search and sharing, tournament page: live updates and privacy, player lookup, player search and champions, club page and other links, home and information pages | 58 |
 | 10 | [Results and reports](test-cases/10-results-and-reports.md): leaderboard, leaderboard export, reports, results after a correction, audit log and activity, finish, reopen and remove | 25 |
-| 11 | [Leagues](test-cases/11-leagues.md): create a league, players, sessions and attendance, lineup, fixtures and scores, close and reopen a session, season table and access | 33 |
+| 11 | [Leagues](test-cases/11-leagues.md): create a league, players, sessions and attendance, lineup, fixtures and scores, close and reopen a session, season table and access | 36 |
 | 12 | [Devices, connection and edge cases](test-cases/12-devices-and-edge-cases.md): phones, tablets and browsers, slow or lost connection, typing and data, doing things twice, or at the same time, larger tournaments, easy to use for everyone, the bug form inside the app | 35 |
 
 **Priorities:** P1 is a main feature, or a place where data could be lost. P2 is important. P3 is minor.

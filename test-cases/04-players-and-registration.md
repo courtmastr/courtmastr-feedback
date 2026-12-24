@@ -93,6 +93,7 @@ Frank,Goodrow,frank.goodrow@example.com,555-0206,5,Men's Singles,,,,,
 |---|---|---|---|---|
 | REG-33 | P2 | organizer | 1. Open the three-dot menu of a singles entry.<br>2. Choose "Edit name".<br>3. Change the last name and click "Save". | You see "Player name updated". The new name shows in the list, also after a refresh. |
 | REG-34 | P2 | organizer | 1. Open the three-dot menu of a singles entry.<br>2. Choose "Reassign player", which means give the entry to another player.<br>3. Pick a player who is not in this event and click "Save". | You see "Player reassigned". The entry shows the new player. |
+| REG-54 | P1 | organizer | 1. Finish a match, then open the three-dot menu of one of its entries.<br>2. Choose "Reassign player" and pick a player who is not in this event.<br>3. Read the warning and press Cancel.<br>4. Do it again and press "Move results and swap". | The warning says how many results will move, and from whom to whom. After Cancel nothing has changed. After step 4 the entry and its result show the new player. |
 | REG-35 | P3 | organizer | 1. Open "Edit name" for an entry.<br>2. Change the name and click "Cancel". | The old name stays. |
 | REG-36 | P2 | organizer | 1. Open the details of an entry.<br>2. Click the "unpaid" label next to Payment.<br>3. Click it again. | You see "Marked as paid", then "Marked as unpaid". The label changes each time. |
 

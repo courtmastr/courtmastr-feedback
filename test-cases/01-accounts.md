@@ -15,7 +15,7 @@ Players and organizers use the same sign-up page. An organizer is a person who r
 | AUTH-07 | P2 | signed out | 1. On the sign-up page, fill in every field correctly, but type only one letter in Display Name.<br>2. Add a second letter. | With one letter Create Account is disabled. With two letters it is enabled. |
 | AUTH-08 | P3 | signed out | 1. Type 8 small letters as the Password.<br>2. Add a capital letter.<br>3. Add a number and a symbol. | The strength text goes from "Weak" to "Fair" to "Strong". |
 | AUTH-09 | P3 | signed out | 1. Type a password in both password fields.<br>2. Click the eye icon.<br>3. Click it again. | Both passwords become readable, then hidden again. |
-| AUTH-10 | P1 | signed out | 1. Open the sign-up page.<br>2. Use the email of an account you already confirmed.<br>3. Click Create Account. | The message "This email is already registered" shows. No second account is made. |
+| AUTH-10 | P1 | signed out | 1. Open the sign-up page.<br>2. Use the email of an account you already confirmed.<br>3. Click Create Account. | The message "You already have an account with this email" shows, with the buttons Sign in and Reset password. The form keeps what you typed. No second account is made. |
 | AUTH-11 | P2 | signed out | 1. On the sign-up page, fill in some fields.<br>2. Click the Terms of Service link, then the Privacy Policy link.<br>3. Go back to the sign-up tab. | Each link opens in a new tab. Your typed text is still on the sign-up page. |
 | AUTH-12 | P2 | signed out | 1. Open the sign-up page as a person who wants to run a tournament.<br>2. Read the blue information box. | The box says to create your account first, then email the address shown with your club name. The email link opens a new message. Do not send it. |
 | AUTH-13 | P2 | signed out | 1. Sign up with a spare email, but do not type the code.<br>2. Open the sign-in page.<br>3. Sign in with that email and password. | You are not signed in. The message "Confirm your email address before signing in" shows. |
@@ -28,8 +28,8 @@ Players and organizers use the same sign-up page. An organizer is a person who r
 |---|---|---|---|---|
 | AUTH-15 | P1 | new user | 1. Open the sign-in page (Login button).<br>2. Type your email and password.<br>3. Click Sign In. | You are signed in and the dashboard opens. |
 | AUTH-16 | P1 | organizer | 1. Open the sign-in page.<br>2. Sign in. | The Tournaments page opens, not the player dashboard. |
-| AUTH-17 | P1 | signed out | 1. Open the sign-in page.<br>2. Type your new user email and a wrong password.<br>3. Click Sign In. | "Invalid email or password" shows. You stay on the sign-in page. |
-| AUTH-18 | P2 | signed out | 1. Open the sign-in page.<br>2. Type an email that has no account and any password of 8 characters.<br>3. Click Sign In. | You are not signed in. The message does not tell you if the email has an account. |
+| AUTH-17 | P1 | signed out | 1. Open the sign-in page.<br>2. Type your new user email and a wrong password.<br>3. Click Sign In. | "Invalid email or password" shows, with the line "Used the old site? Your old password still works here." You stay on the sign-in page. |
+| AUTH-18 | P2 | signed out | 1. Open the sign-in page.<br>2. Type an email that has no account and any password of 8 characters.<br>3. Click Sign In. | You are not signed in. The message is the same as for a wrong password, and does not tell you if the email has an account. |
 | AUTH-19 | P3 | new user | 1. Sign in, but type your email in CAPITAL letters with a space at the end. | Sign-in works. The same account opens. |
 | AUTH-20 | P2 | signed out | 1. Open the sign-in page.<br>2. Leave Email or Password empty. | Sign In is disabled. |
 | AUTH-21 | P1 | new user | 1. Open the user menu and click Logout.<br>2. Press the browser Back button. | The home page opens after Logout. Back does not show your private pages. |
@@ -46,6 +46,7 @@ A protected page is a page that needs sign-in.
 | AUTH-24 | P1 | new user | 1. Sign in.<br>2. Refresh the page.<br>3. Close the tab and open the site again in the same browser. | You are still signed in both times. |
 | AUTH-25 | P2 | new user | 1. Sign in.<br>2. Open the site in a second tab.<br>3. Open it in a private window too. | The second tab is signed in. The private window is signed out. |
 | AUTH-26 | P1 | new user | 1. Sign in and open two tabs.<br>2. Click Logout in the first tab.<br>3. Refresh the second tab. | After the refresh, the second tab is signed out too. |
+| AUTH-53 | P1 | new user | 1. Sign in and open the site in two tabs.<br>2. Leave both open for more than one hour.<br>3. Open another page in each tab, then refresh. | You are still signed in, in both tabs. No page shows an error. |
 | AUTH-27 | P1 | signed out | 1. Type the address of the site followed by /profile.<br>2. Sign in as new user. | The sign-in page opens first. After sign-in, the Account page opens. |
 | AUTH-28 | P2 | signed out | 1. Type the address of the site followed by /tournaments.<br>2. Sign in as new user. | The sign-in page opens first. After sign-in, the Tournaments page opens. |
 
@@ -63,7 +64,8 @@ A protected page is a page that needs sign-in.
 | AUTH-33 | P2 | new user | 1. Open the user menu (top right) and choose Account.<br>2. Clear First name.<br>3. Try to save. | "Enter your first name." shows. The old name is kept. |
 | AUTH-34 | P2 | new user | 1. Open the user menu (top right) and choose Account.<br>2. Change First name, but do not save.<br>3. Refresh the page. | The old name is back. |
 | AUTH-35 | P2 | new user | 1. Open the user menu (top right) and choose Account.<br>2. Try to change Email. | The email cannot be changed. The text says "Your sign-in email cannot be changed here." |
-| AUTH-36 | P1 | new user | 1. Open the user menu (top right) and choose Account.<br>2. Click Change password.<br>3. Type your current password and a new one twice.<br>4. Click Save password.<br>5. Sign out, then sign in with the new password. | "Password changed." shows. The new password works. The old password does not work. |
+| AUTH-36 | P1 | new user | 1. Open the user menu (top right) and choose Account.<br>2. Click Change password.<br>3. Type your current password and a new one twice.<br>4. Click Save password.<br>5. Sign out, then sign in with the new password. | You see "Password changed. Other devices are signed out within an hour." You stay signed in here until you sign out. The new password works. The old password does not work. |
+| AUTH-52 | P1 | new user | 1. Sign in on two different browsers or devices.<br>2. On the first one, change your password, or reset it with Forgot password?<br>3. Wait a little over one hour, then refresh the page on the second one. | The second browser is signed out and asks you to sign in. Only the new password works. Before the hour is over it may still be signed in, which is not a bug. |
 | AUTH-37 | P2 | new user | 1. Open Change password.<br>2. Type a wrong Current password and a valid new one twice.<br>3. Click Save password. | "That is not your current password." shows. The password is not changed. |
 | AUTH-38 | P2 | new user | 1. Open Change password.<br>2. Try a new password of 7 characters.<br>3. Then try two new passwords that are different. | First "Use at least 8 characters." shows. Then "The two new passwords do not match." shows. |
 | AUTH-39 | P3 | new user | 1. Open Change password and fill in the fields.<br>2. Click Cancel.<br>3. Open Change password again. | The fields are empty. Your password is not changed. |

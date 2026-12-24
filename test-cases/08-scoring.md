@@ -105,11 +105,11 @@ This area covers opening a match, scoring it point by point, typing a final scor
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| SCORE-42 | P1 | organizer | 1. In the match list, press **Enter final score** on a match in progress.<br>2. Type 21-15 and 21-18 and leave game 3 empty.<br>3. Press **Save Scores**. | You see "Scores saved". The match is completed and the winner goes to the next round. |
+| SCORE-42 | P1 | organizer | 1. In the match list, press **Enter final score** on a match in progress. Then do the same on a match under "Ready to Play".<br>2. Type 21-15 and 21-18 and leave game 3 empty.<br>3. Press **Save Scores**. | You see "Scores saved". Each match is completed and its winner goes to the next round. |
 | SCORE-43 | P1 | organizer | 1. Open **Enter final score** for another match.<br>2. In game 1 type 21-20, then 25-10, then 31-29. Leave the row after each one. | Each one shows an error under the game. For 25-10 it says "is not a possible score". **Save Scores** cannot be used. |
 | SCORE-44 | P2 | organizer | 1. In the same box, try these scores one at a time in game 1: 21-0, 21-19, 22-20, 30-28, 30-29. | All of them are accepted. No error is shown for the game. |
 | SCORE-45 | P2 | organizer | 1. Type 21-10 and 21-12 for the same side, and also 21-5 in game 3.<br>2. Try to save. | It is refused. The message says game 3 was not needed. |
-| SCORE-46 | P2 | lakeside-scorer | 1. In the match list, press **Score** on a match under "Ready to Play".<br>2. Press **Cancel**. | A box named "Enter final score" opens. After **Cancel** the match is still ready. |
+| SCORE-46 | P1 | lakeside-scorer | 1. In the match list, press **Score** on a match under "Ready to Play".<br>2. Choose who serves first and press **Start Match**. Add one point.<br>3. Go back, press **Enter final score** on another ready match, then press **Cancel**. | **Score** opens the score page with **Start Match**, not a box for the final score. The point counts. In step 3 the box "Enter final score" opens, and after **Cancel** that match is still ready. |
 
 ## Ending a match early
 
@@ -128,6 +128,8 @@ This area covers opening a match, scoring it point by point, typing a final scor
 | SCORE-52 | P2 | organizer | 1. Open **Correct** on a finished match.<br>2. Change a score but give no reason. Try to save.<br>3. Then put the old score back, choose a reason and try to save. | You cannot save without a reason. With the old score you see that the scores are the same as the current result. |
 | SCORE-53 | P2 | organizer | 1. Two people open **Correct** on the same finished match, one as organizer and one as lakeside-owner.<br>2. Both type a different score. One saves, then the other saves. | The second person sees "Someone else changed this result" and can press **Start again from the current result**. The first change is not lost without a message. |
 | SCORE-54 | P1 | lakeside-scorer | 1. Look at a completed match in the match list and open its score page if you can. | There is no **Correct** and no **Correct Score** button. |
+| SCORE-72 | P1 | organizer | 1. Finish a first-round match. Do not start the winner's next match.<br>2. Press **Correct**, then **Clear result**.<br>3. Choose a reason and confirm.<br>4. Look at the draw and the public page, then play the match again. | You cannot clear without a reason. You see "Result cleared. The match can be played again." The winner is gone from the next match. The public page follows within about a minute. After the match is played again, only the new result counts. |
+| SCORE-73 | P2 | organizer | 1. Finish a first-round match and start the winner's next match.<br>2. Open **Correct** on the first match and press **Clear result**. Choose a reason.<br>3. Read the list before you confirm. | Before anything is cleared, you see which later matches have started and will be reset. If you go back, nothing changes. |
 | SCORE-55 | P2 | organizer | 1. Score some points in a match.<br>2. In Match Control press **Release** on its court.<br>3. Choose "Clear scores and restart match" and press **Release**.<br>4. Assign the match to a court again. | The match is back in the queue. It starts again with no points. |
 
 ## Two devices, refresh and lost connection

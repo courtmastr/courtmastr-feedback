@@ -33,8 +33,8 @@ This area covers marking players as present at the venue: at the front desk, by 
 ## Doubles partners
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| CHK-11 | P1 | organizer | 1. Check in one player of a doubles pair.<br>2. Read the message, then click "Dismiss". | The message says that the partner is not here yet. The partner stays absent, and the pair shows "1 of 2 here". |
-| CHK-12 | P1 | organizer | 1. Check in one player of another pair.<br>2. Click "Check in partner too". | Both players are checked in. The count goes up by 2 in total. |
+| CHK-11 | P1 | organizer, then check-in PIN | 1. Check in one player of a doubles pair.<br>2. Read the message, then click "Dismiss". | The message says that the partner is not here yet. The partner stays absent, and the pair shows "1 of 2 here". |
+| CHK-12 | P1 | organizer, then check-in PIN | 1. Check in one player of another pair.<br>2. Click "Check in partner too". | Both players are checked in. The count goes up by 2 in total. |
 
 ## Front desk: Bulk
 | ID | Priority | Login | Steps | What should happen |
@@ -63,6 +63,7 @@ This area covers marking players as present at the venue: at the front desk, by 
 | CHK-22 | P1 | organizer | 1. Open the tournament settings, then the Access tab.<br>2. On the Check-in card, click "Generate PIN".<br>3. Copy the PIN and the link.<br>4. Refresh the page. | You see "New Check-in PIN generated. It is shown only once." After the refresh the PIN is no longer shown. |
 | CHK-23 | P1 | check-in PIN | 1. Signed out, open the link from CHK-22.<br>2. Enter the PIN.<br>3. Click "Enter Volunteer Mode". | The check-in desk opens without an account. The page shows the tournament's name and "Volunteer mode". |
 | CHK-24 | P1 | check-in PIN | 1. Search for a player and click "Check In".<br>2. Click "Undo" in "Recent Check-ins". | The count goes up by 1, then down by 1. The player can be checked in again. |
+| CHK-41 | P1 | check-in PIN | 1. Search for the surname of a player in a doubles pair.<br>2. Click "Check In" for that player only.<br>3. Click "Check in partner too".<br>4. In "Recent Check-ins" click "Undo" for one of the two. | Each player of the pair has their own row. After step 2 you see "1 of 2 here" and a message that the partner is not here yet. After step 4 only that player is taken back. The partner stays checked in. |
 | CHK-40 | P2 | check-in PIN | 1. Sign in with a check-in PIN.<br>2. Look for a History tab. | There is no History tab for a PIN. Check-in and undo still work. |
 | CHK-25 | P1 | check-in PIN | 1. On the PIN page, enter a wrong 6-digit PIN. | You see "The tournament, role or PIN is not valid." You stay on the PIN page. |
 | CHK-26 | P3 | check-in PIN | 1. Enter only 4 digits.<br>2. Click "Enter Volunteer Mode". | You see "PIN must be 6 to 8 digits". |
