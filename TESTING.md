@@ -4,6 +4,8 @@
 
 The test site holds three made-up badminton clubs. Several people can test at once, each with their own login.
 
+**New to CourtMastr?** Read the [module guide](modules/README.md) first. It explains what each part of the app does, who can use it, and which edge cases matter.
+
 ## 1. Before you start
 
 - You will get your login privately. Do not share it or post it anywhere.

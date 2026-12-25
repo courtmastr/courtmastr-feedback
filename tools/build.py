@@ -37,3 +37,15 @@ with open(root / "test-cases.csv", "w", newline="", encoding="utf-8-sig") as out
     writer.writerow(["ID", "Priority", "Area", "Feature", "Login", "Steps", "What should happen", "Result (Pass, Fail, Blocked, Skipped)", "Bug link", "Tester", "Date", "Device and browser", "Notes"])
     writer.writerows(rows)
 print(f"{len(rows)} test cases:", ", ".join(f"{p} {sum(r[1] == p for r in rows)}" for p in ("P1", "P2", "P3")))
+
+# courtmastr-for-ai.md: every page of modules/ in one file, for people who ask an AI chat about the app.
+def for_ai(path):
+    text = path.read_text().split("\n---\n")[0]
+    text = re.sub(r"^(!\[.*|Do you want to ask an AI chat.*)\n+", "", text, flags=re.M)
+    text = re.sub(r"\[([^\]]+)\]\((?!http)[^)]+\)", r"\1", text)
+    return re.sub(r"^#", "##", text, flags=re.M).strip()
+modules = root / "modules"
+pages = [modules / "README.md", *sorted(modules.glob("[0-9]*.md"))]
+intro = "# CourtMastr: the full guide in one file\n\nThis file explains the CourtMastr badminton tournament app to a tester or an AI assistant. It describes what the app should do. If the answer is not in this file, say so and do not guess. It is made from the pages in the `modules` folder by `tools/build.py`. Do not edit it by hand."
+(root / "courtmastr-for-ai.md").write_text("\n\n".join([intro, *map(for_ai, pages)]) + "\n")
+print(f"courtmastr-for-ai.md: {len(pages)} pages")

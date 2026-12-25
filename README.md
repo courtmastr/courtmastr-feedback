@@ -6,6 +6,8 @@ Report bugs in CourtMastr, the badminton tournament app, and find out how to tes
 
 | I want to | Go to |
 |---|---|
+| Understand the app first | [Module guide](modules/README.md) |
+| Ask an AI chat about the app | Give it [this one file](courtmastr-for-ai.md) |
 | Start testing | [Testing guide](TESTING.md) |
 | See every test case | [Test cases](test-cases/) |
 | Report a bug | [New bug report](https://github.com/courtmastr/courtmastr-feedback/issues/new/choose) |
@@ -15,7 +17,7 @@ You need a free GitHub account to report anything.
 
 ## Start here
 
-1. Read sections 1 to 3 of the [testing guide](TESTING.md).
+1. Read the [module guide](modules/README.md) to learn what each part of the app does. Then read sections 1 to 3 of the [testing guide](TESTING.md).
 2. Sign in to the test site with the login you were sent privately: https://d29e0184zifyr7.cloudfront.net
 3. Follow the [test plan](TESTING.md#4-test-plan) in rounds, on a laptop and on a phone.
 4. Record each result in the [results sheet](test-cases.csv).
