@@ -74,3 +74,21 @@ This area covers running the matches on the day: the waiting list, courts, calli
 | CTRL-36 | P3 | organizer | 1. Leave a match on court for more than 30 minutes.<br>2. Look at the Alerts panel. | There is an alert named "Match Running Long" for that match. |
 | CTRL-37 | P1 | lakeside-owner and organizer | 1. Open Match Control of the same `QA-` tournament in two browsers. Only one court is free.<br>2. In both browsers, press Assign on that court and choose different matches.<br>3. Confirm in both at almost the same time.<br>4. Refresh both. | Only one match goes on the court. The other person gets a clear message, and that match is still in the queue. Both browsers show the same thing. |
 | CTRL-38 | P1 | lakeside-scorer, then signed out | 1. Copy the address of Match Control of Lakeside Autumn Classic 2026 from an organizer.<br>2. Open it as lakeside-scorer.<br>3. Sign out and open it again. | The scorer cannot open Match Control. When signed out, you are sent to the sign-in page. |
+
+## Alerts to players
+
+These cases check that a player hears about their match. Use two browsers: `organizer` in one, and the player in the other. Match Control must be for your own running `QA-` tournament.
+
+- The player is your own "new user" account. The account must be linked to the player in the tournament. It is linked if you registered yourself (see REG-01), or if the organizer added the player with the same email as the account. This is the one place where you may type your own account email for a player.
+- The alert is in the bell at the top of the page. It can take about a minute. Refresh the page if you do not want to wait.
+- Alerts by phone, email or text message are not part of this test.
+
+| ID | Priority | Login | Steps | What should happen |
+|---|---|---|---|---|
+| CTRL-39 | P1 | organizer and new user | 1. As organizer, choose "Close Check-in" for the player's category in Categories, if check-in is open.<br>2. Choose "Open Check-in".<br>3. As the player, open the bell. | There is a new alert "Check-in is open" with the names of the tournament and the category. |
+| CTRL-40 | P1 | organizer and new user | 1. Make a draw where the player's match is second in the Ready Queue.<br>2. As the player, open the bell.<br>3. As organizer, call the first match in the queue to a court.<br>4. As the player, open the bell again. | Before the call there is no "You're next up" alert for this tournament. After the call there is one, and it says to stay near the courts. |
+| CTRL-41 | P1 | organizer and new user | 1. As organizer, press Call next on Court 1 and choose the player's match.<br>2. As the player, look at the number on the bell, then open it. | The number goes up by 1. There is a new alert "Your match is being called". It says to report to Court 1, the same court the organizer chose. |
+| CTRL-42 | P1 | organizer and new user | 1. Do this with another tester, so that you have two "new user" accounts.<br>2. As organizer, add both as players with the emails of their accounts, and enter them as one doubles pair.<br>3. Call their match to a court.<br>4. Each tester opens the bell. | Both partners have the alert "Your match is being called", with the same court. |
+| CTRL-43 | P1 | organizer and new user | 1. As organizer, call a match that the player does not play in.<br>2. Wait 1 minute.<br>3. As the player, open the bell. | The player has no "Your match is being called" alert for that match. |
+| CTRL-44 | P2 | organizer and new user | 1. As organizer, call the player's match to a court.<br>2. Press Undo, then call the same match to the same court again. Do this within 2 minutes of the first call.<br>3. As the player, open the bell. | There is only one "Your match is being called" alert, not two. |
+| CTRL-45 | P2 | organizer and new user | 1. Do not call the player's match. As organizer, press Assign on it and choose a free court.<br>2. Wait 1 minute.<br>3. As the player, open the bell. | The match is on the court, but the player has no alert that names the court. We know about this gap, so do not report it. Report it only if the match does not go on the court. |

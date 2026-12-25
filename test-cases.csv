@@ -1111,6 +1111,28 @@ CTRL-37,P1,Match control,"Maintenance, alerts and access",lakeside-owner and org
 CTRL-38,P1,Match control,"Maintenance, alerts and access","lakeside-scorer, then signed out","1. Copy the address of Match Control of Lakeside Autumn Classic 2026 from an organizer.
 2. Open it as lakeside-scorer.
 3. Sign out and open it again.","The scorer cannot open Match Control. When signed out, you are sent to the sign-in page.",,,,,,
+CTRL-39,P1,Match control,Alerts to players,organizer and new user,"1. As organizer, choose ""Close Check-in"" for the player's category in Categories, if check-in is open.
+2. Choose ""Open Check-in"".
+3. As the player, open the bell.","There is a new alert ""Check-in is open"" with the names of the tournament and the category.",,,,,,
+CTRL-40,P1,Match control,Alerts to players,organizer and new user,"1. Make a draw where the player's match is second in the Ready Queue.
+2. As the player, open the bell.
+3. As organizer, call the first match in the queue to a court.
+4. As the player, open the bell again.","Before the call there is no ""You're next up"" alert for this tournament. After the call there is one, and it says to stay near the courts.",,,,,,
+CTRL-41,P1,Match control,Alerts to players,organizer and new user,"1. As organizer, press Call next on Court 1 and choose the player's match.
+2. As the player, look at the number on the bell, then open it.","The number goes up by 1. There is a new alert ""Your match is being called"". It says to report to Court 1, the same court the organizer chose.",,,,,,
+CTRL-42,P1,Match control,Alerts to players,organizer and new user,"1. Do this with another tester, so that you have two ""new user"" accounts.
+2. As organizer, add both as players with the emails of their accounts, and enter them as one doubles pair.
+3. Call their match to a court.
+4. Each tester opens the bell.","Both partners have the alert ""Your match is being called"", with the same court.",,,,,,
+CTRL-43,P1,Match control,Alerts to players,organizer and new user,"1. As organizer, call a match that the player does not play in.
+2. Wait 1 minute.
+3. As the player, open the bell.","The player has no ""Your match is being called"" alert for that match.",,,,,,
+CTRL-44,P2,Match control,Alerts to players,organizer and new user,"1. As organizer, call the player's match to a court.
+2. Press Undo, then call the same match to the same court again. Do this within 2 minutes of the first call.
+3. As the player, open the bell.","There is only one ""Your match is being called"" alert, not two.",,,,,,
+CTRL-45,P2,Match control,Alerts to players,organizer and new user,"1. Do not call the player's match. As organizer, press Assign on it and choose a free court.
+2. Wait 1 minute.
+3. As the player, open the bell.","The match is on the court, but the player has no alert that names the court. We know about this gap, so do not report it. Report it only if the match does not go on the court.",,,,,,
 SCORE-01,P1,Scoring,Getting in to score,scorekeeper PIN,"1. Use a phone where nobody is signed in. Open the scorekeeper Direct Access Link from the Access tab.
 2. Type the PIN and press **Enter Volunteer Mode**.
 3. Find a match under ""Ready to Play"" and press **Score**.

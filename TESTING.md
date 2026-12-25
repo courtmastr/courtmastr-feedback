@@ -46,7 +46,7 @@ The test site has a new version. Refresh every page you have open before you con
 
 **Please run again:** AUTH-24, AUTH-25, AUTH-26, SETUP-75, REG-53 and CTRL-11.
 
-**New cases:** AUTH-48 to AUTH-53, CLUB-32, ROLE-34, SETUP-74, SETUP-75, REG-53, REG-54, CHK-40, CHK-41, DRAW-41, SCORE-72, SCORE-73, PUB-43 and LEAGUE-34 to LEAGUE-36. **Removed:** REG-42.
+**New cases:** AUTH-48 to AUTH-53, CTRL-39 to CTRL-45, CLUB-32, ROLE-34, SETUP-74, SETUP-75, REG-53, REG-54, CHK-40, CHK-41, DRAW-41, SCORE-72, SCORE-73, PUB-43 and LEAGUE-34 to LEAGUE-36. **Removed:** REG-42.
 
 If you already have a results sheet, keep it. Add the new cases as new rows and copy the new text for the changed ones.
 
@@ -116,7 +116,7 @@ The times are a guess for a team of 4 to 6 people. Tell us if they are wrong.
 | 04 | [Players and registration](test-cases/04-players-and-registration.md): player self-registration, adding players and entries by hand, import from a file, approve, reject, withdraw and reinstate, change an entry, search, filters and counts, participants page | 53 |
 | 05 | [Check-in](test-cases/05-check-in.md): front desk: Rapid, doubles partners, front desk: Bulk, check-in from Registrations, history and a new day, volunteer with a PIN, kiosk | 41 |
 | 06 | [Draws and schedule](test-cases/06-draws-and-schedule.md): seeding, single elimination and byes, double elimination and round robin, making a draw again, pools and standings, from pools to the knockout, looking at a draw | 67 |
-| 07 | [Match control](test-cases/07-match-control.md): ready queue, putting a match on court, calling matches, blocked matches, auto-assign and hold, results from Match Control, maintenance, alerts and access | 38 |
+| 07 | [Match control](test-cases/07-match-control.md): ready queue, putting a match on court, calling matches, blocked matches, auto-assign and hold, results from Match Control, maintenance, alerts and access, alerts to players | 45 |
 | 08 | [Scoring](test-cases/08-scoring.md): getting in to score, scorekeeper PIN, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 73 |
 | 09 | [Public pages and displays](test-cases/09-public-pages-and-displays.md): tournament page: open and header, tournament page: divisions and tabs, tournament page: search and sharing, tournament page: live updates and privacy, player lookup, player search and champions, club page and other links, home and information pages | 58 |
 | 10 | [Results and reports](test-cases/10-results-and-reports.md): leaderboard, leaderboard export, reports, results after a correction, audit log and activity, finish, reopen and remove | 25 |
