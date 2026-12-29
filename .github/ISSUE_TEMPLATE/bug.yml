@@ -36,14 +36,15 @@ body:
     id: device
     attributes:
       label: Device and browser
-      placeholder: "iPhone 15, Safari 18 / Windows 11, Chrome 131"
+      description: For the phone app, give the phone model, the system version and the app version.
+      placeholder: "iPhone 15, iOS 18.2, app 1.0 (9) / Pixel 8, Android 15, app 1.0 / Windows 11, Chrome 131"
     validations:
       required: true
   - type: input
     id: url
     attributes:
-      label: Page address
-      placeholder: https://d29e0184zifyr7.cloudfront.net/...
+      label: Page address or app screen
+      placeholder: https://d29e0184zifyr7.cloudfront.net/... or "Phone app, Today"
     validations:
       required: true
   - type: input

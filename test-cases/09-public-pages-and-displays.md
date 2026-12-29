@@ -69,9 +69,9 @@ Words used here:
 ## Home and information pages
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| PUB-35 | P1 | signed out | 1. Open the home page.<br>2. Click **Start Free Beta**.<br>3. Go back and click **Sign In**. | The first button opens the sign-up page. The second opens the sign-in page. |
-| PUB-36 | P2 | new user | 1. Sign in.<br>2. Open the home page. | The page offers **Go to Dashboard** in place of the sign-in buttons. The button opens the dashboard. |
-| PUB-37 | P2 | signed out | 1. Open `/about`, `/pricing`, `/terms` and `/privacy`.<br>2. Scroll to the end of each page.<br>3. Read the browser tab title of each page. | Each page opens without sign-in. Terms and Privacy show a "Last updated" date. Pricing says "Free Beta Access". Each title fits its page. |
+| PUB-35 | P1 | signed out | 1. Open the home page.<br>2. Click **Create a free account**.<br>3. Go back and click **Sign in**. | The first button opens the sign-up page. The second opens the sign-in page. |
+| PUB-36 | P2 | new user | 1. Sign in.<br>2. Open the home page. | The page offers **Go to dashboard** in place of the sign-up button. The button opens your tournaments. |
+| PUB-37 | P2 | signed out | 1. Open `/about`, `/pricing`, `/terms` and `/privacy`.<br>2. Scroll to the end of each page.<br>3. Read the browser tab title of each page. | Each page opens without sign-in. Terms and Privacy show a "Last updated" date. Pricing says "Free during the beta". Each title fits its page. |
 | PUB-38 | P2 | signed out | 1. Open `/delete-account`.<br>2. Read the page.<br>3. Click **Sign in to delete**. Do not delete an account. | The page explains what is deleted and what is kept. The button opens the sign-in page. |
 
 ## Help center
@@ -83,7 +83,7 @@ Words used here:
 ## Reviews
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| PUB-41 | P2 | new user | 1. Signed out, open the home page and click **Leave a Review**.<br>2. Sign in from that window.<br>3. Choose a rating, type a name, and write a review of about 50 characters that starts with `QA test`.<br>4. Click **Submit Review**. | The window asks you to sign in first and brings you back afterwards. Then you see "Thank you for your review. We read each one before it is published." The review does not appear on the home page yet. |
+| PUB-41 | P2 | new user | 1. Signed out, open the home page and click **Leave a review** at the bottom.<br>2. Sign in from that window.<br>3. Choose a rating, type a name, and write a review of about 50 characters that starts with `QA test`.<br>4. Click **Submit Review**. | The window asks you to sign in first and brings you back afterwards. Then you see "Thank you for your review. We read each one before it is published." The review does not appear on the home page yet. |
 | PUB-42 | P3 | new user | 1. Open **Leave a Review**.<br>2. Leave the name empty and click **Submit Review**.<br>3. Type a name, write `ok` as the review, and submit again.<br>4. Click **Cancel**, then open the window again. | Step 2 shows "Please enter your name." Step 3 shows "Please write at least 10 characters." After step 4 the form is empty again and nothing was sent. |
 
 ## Overlays page

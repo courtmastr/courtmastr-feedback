@@ -40,6 +40,7 @@ They are in the same order as the left sidebar. Planner and Scoring are not in t
 |  | [Overlay Links](17-overlay-links.md) | Scores on a TV or a live video |
 | **Settings and leagues** | [Tournament Settings](18-tournament-settings.md) | The rules of the tournament |
 |  | [League](19-league.md) | Regular club nights over a season |
+| **On a phone** | [Phone app](21-phone-app.md) | Matches, alerts, scoring and stats on iPhone and Android |
 
 ## The whole app in one picture
 

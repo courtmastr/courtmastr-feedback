@@ -2,13 +2,13 @@
 
 **Why it is there.** The scorer adds each point during the match. The other screens use this score.
 
-**How to open it.** This is not in the sidebar. A scorekeeper uses the **Score matches** button. An organizer uses **Score** in Match Control. A volunteer uses the scoring link or the court's QR code, with a PIN.
+**How to open it.** This is not in the sidebar. A scorekeeper uses the **Score matches** button. An organizer uses **Score** in Match Control. A volunteer uses the scoring link or the court's QR code, with the court code. The [phone app](21-phone-app.md) also scores.
 
 > **Score Entry** in the sidebar opens the public page. It does not open scoring.
 
 ![Scoring screen for a match in play](images/score-pad.jpg)
 
-**What you can do.** Choose who serves first, start the match, tap the side that won the point, undo, swap sides, and confirm each game. A scorekeeper or organizer with an account can also type a final score (**Manual Entry**) or end a match early. A volunteer with a PIN cannot do these two things.
+**What you can do.** Choose who serves first, start the match, tap the side that won the point, undo, swap sides, and confirm each game. A scorekeeper or organizer with an account can also type a final score (**Manual Entry**) or end a match early. A volunteer with a court code cannot do these two things.
 
 **Special things here**
 

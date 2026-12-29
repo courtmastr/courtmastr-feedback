@@ -28,7 +28,7 @@ There are two levels. A **club role** is for the whole club. A **tournament role
 | Owner, Organizer | Tournament | Runs one tournament. The person who creates it is the owner. |
 | Scorekeeper | Tournament | Enters scores. |
 | Check-in | Tournament | Marks players as arrived. |
-| Volunteer with a PIN | Tournament | Has no account. Uses a PIN to do scoring **or** check-in, nothing else. |
+| Volunteer with a PIN | Tournament | Has no account. Uses a court code to score on one court, **or** a PIN to do check-in, nothing else. |
 | Player | None | Enters tournaments and sees their own entries. |
 | Visitor | None | Is not signed in. Sees public pages only. |
 

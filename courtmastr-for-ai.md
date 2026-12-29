@@ -42,6 +42,7 @@ They are in the same order as the left sidebar. Planner and Scoring are not in t
 |  | Overlay Links | Scores on a TV or a live video |
 | **Settings and leagues** | Tournament Settings | The rules of the tournament |
 |  | League | Regular club nights over a season |
+| **On a phone** | Phone app | Matches, alerts, scoring and stats on iPhone and Android |
 
 ### The whole app in one picture
 
@@ -128,7 +129,7 @@ There are two levels. A **club role** is for the whole club. A **tournament role
 | Owner, Organizer | Tournament | Runs one tournament. The person who creates it is the owner. |
 | Scorekeeper | Tournament | Enters scores. |
 | Check-in | Tournament | Marks players as arrived. |
-| Volunteer with a PIN | Tournament | Has no account. Uses a PIN to do scoring **or** check-in, nothing else. |
+| Volunteer with a PIN | Tournament | Has no account. Uses a court code to score on one court, **or** a PIN to do check-in, nothing else. |
 | Player | None | Enters tournaments and sees their own entries. |
 | Visitor | None | Is not signed in. Sees public pages only. |
 
@@ -434,11 +435,11 @@ flowchart LR
 
 **Why it is there.** The scorer adds each point during the match. The other screens use this score.
 
-**How to open it.** This is not in the sidebar. A scorekeeper uses the **Score matches** button. An organizer uses **Score** in Match Control. A volunteer uses the scoring link or the court's QR code, with a PIN.
+**How to open it.** This is not in the sidebar. A scorekeeper uses the **Score matches** button. An organizer uses **Score** in Match Control. A volunteer uses the scoring link or the court's QR code, with the court code. The phone app also scores.
 
 > **Score Entry** in the sidebar opens the public page. It does not open scoring.
 
-**What you can do.** Choose who serves first, start the match, tap the side that won the point, undo, swap sides, and confirm each game. A scorekeeper or organizer with an account can also type a final score (**Manual Entry**) or end a match early. A volunteer with a PIN cannot do these two things.
+**What you can do.** Choose who serves first, start the match, tap the side that won the point, undo, swap sides, and confirm each game. A scorekeeper or organizer with an account can also type a final score (**Manual Entry**) or end a match early. A volunteer with a court code cannot do these two things.
 
 **Special things here**
 
@@ -671,21 +672,22 @@ In the sidebar, click **Share & Stream** to open this part.
 | Scoring | Points in a game, number of games, ranking rules | Scoring, Leaderboard |
 | Registration | If players can enter by themselves, need approval, check themselves in, or must be checked in before a match | Registrations, Check-in, Match Control |
 | Public page | Logo and sponsors | Public page |
-| Access | PINs for volunteers, and the team | Sign in as that person, or use the PIN |
+| Access | Court codes, the check-in PIN, and the team | Sign in as that person, or use the PIN |
 
 **Special things here**
 
 - One category can have its own scoring. For example, singles to 21 and doubles to 15.
 - Pool matches can have different scoring from the knockout.
 - The scoring rules **lock** before play starts, so nobody can change them in the middle.
-- A PIN is shown once. A new PIN stops the old one.
+- The check-in PIN is shown once. A new PIN stops the old one.
+- Each court has its own code for scorers. **New codes** replaces all of them.
 - At the top, **Move to …** takes the tournament to the next state.
 - The **Save changes** bar tells you which parts are not saved.
 
 **Must always be true**
 
 - A change is saved only after you press **Save changes**. On the Access tab, generating a PIN and changing the team work at once.
-- A new PIN signs out volunteers who used the old one.
+- A new PIN or new court codes sign out volunteers who used the old ones.
 
 **Edge cases we worry about**
 
@@ -760,3 +762,43 @@ The test cases do not cover everything. In every module, ask these eight questio
 After every change, look at the **other** screens too: Match Control, Brackets, Leaderboard and the public page must agree.
 
 When you find a good new case, test it and add it as a new row in your results sheet.
+
+## Phone app
+
+**Why it is there.** Players see when and where they play. Scorers and referees score on their own phone. Organizers keep using the website.
+
+**How to open it.** Install **CourtMastr Staging** from TestFlight (iPhone) or Google Play (Android). The testing guide says how. It only shows the test site.
+
+**The screens**
+
+| Screen | Who sees it | What it is for |
+|---|---|---|
+| First screen | Signed out | Sign in, create an account, score with a court code, find or watch a tournament |
+| **Today** | Players | Your next match, check-in, referee turns, requests to score |
+| **Matches** | Players | Upcoming matches and results, **My day**, **Recap** |
+| **Score** | Staff, referees and people with a court code | Courts and the score pad |
+| **Me** | Everyone signed in | Alerts, player code, **My stats**, sign out, delete account |
+
+**What you can do.** Link your account to your entry with a player code. Check in. Get alerts when your court is ready. See your next match on the lock screen. Score a match, referee after you play, and follow your stats, badges and season place.
+
+**Special things here**
+
+- There are three ways to score: a staff login, a court code (one court only), or being asked to referee.
+- Players can score their own match only if the organizer allows it (in a league it is allowed unless turned off). The other side or an organizer then confirms.
+- The app is always dark.
+- Points scored with no connection are kept on the phone and sent later.
+
+**Must always be true**
+
+- Nobody except an organizer scores a match they play in, unless players are allowed to score their own match.
+- No point is lost or counted twice.
+- On a shared phone, the next person never sees the last person's matches or alerts.
+
+**Edge cases we worry about**
+
+- The connection drops while the last point is scored.
+- The app is closed, or the phone is locked, when your court is called.
+- Two phones score the same match.
+- Very large text, small phones, tablets, turning the phone.
+
+**Test cases:** Phone app, APP-01 to APP-46.

@@ -34,16 +34,16 @@ JB-10,P2,End-to-end journeys,Journey B: a new organizer runs a first tournament,
 JB-11,P1,End-to-end journeys,Journey B: a new organizer runs a first tournament,summit-owner,"1. Remove the new user in the Staff tab.
 2. Ask them to sign out, sign in and look for the club.",The new user no longer sees the club or any of its tournaments.,,,,,,
 JC-01,P1,End-to-end journeys,Journey C: a new scorer,summit-organizer,"1. Open the QA- tournament's Settings, then the Access tab.
-2. In the Scorekeeper card, click Generate PIN.
-3. Send the Direct Access Link and the PIN to the new scorer privately.","It is clear what to send, and to whom.",,,,,,
-JC-02,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. On the phone, open the link and type the PIN.",You reach the list of matches without an account and without help.,,,,,,
+2. Under **Volunteer Access**, switch on **Let helpers without an account score**.
+3. Send the link (**Copy link**) and one court's code to the new scorer privately.","It is clear what to send, and to whom.",,,,,,
+JC-02,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. On the phone, open the link and type the court code.",You reach the scoring pages without an account and without help.,,,,,,
 JC-03,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. Find the match on your court and start it.
 2. Score the whole match, point by point.
 3. Make one mistake and undo it.",Every tap counts once. The right player wins.,,,,,,
 JC-04,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,1. Go on to the next match on the same court.,"You can find it quickly, without asking the organizer.",,,,,,
 JC-05,P1,End-to-end journeys,Journey C: a new scorer,scorekeeper PIN,"1. Type the addresses of the tournament's settings, registrations and match control pages.",You cannot open them. A scorer only scores.,,,,,,
-JC-06,P1,End-to-end journeys,Journey C: a new scorer,summit-organizer,"1. When the scorer has finished, make a new Scorekeeper PIN.
-2. Ask the scorer to refresh and score one more point.","The old PIN no longer works, and the scorer cannot score.",,,,,,
+JC-06,P1,End-to-end journeys,Journey C: a new scorer,summit-organizer,"1. When the scorer has finished, tap **New codes** and confirm.
+2. Ask the scorer to refresh and score one more point.","The old code no longer works, and the scorer cannot score.",,,,,,
 JD-01,P1,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,"1. Signed out, open the check-in access page.
 2. Enter the PIN.",You reach check-in without an account.,,,,,,
 JD-02,P1,End-to-end journeys,Journey D: a check-in volunteer on a busy morning,check-in PIN,"1. Check in 10 players as fast as you can.
@@ -350,17 +350,17 @@ ROLE-27,P1,Clubs and roles,Clubs cannot see each other,riverside-scorer,1. Open 
 ROLE-28,P1,Clubs and roles,Clubs cannot see each other,summit-organizer,"1. Create a tournament named QA-role-summit.
 2. Ask riverside-organizer to look for it in Tournaments.",The Riverside organizer does not see the tournament.,,,,,,
 ROLE-29,P1,Clubs and roles,Volunteers with a PIN,scorekeeper PIN,"1. Open the /scoring-access page of your club's live tournament.
-2. Type the scorekeeper PIN and click Enter Volunteer Mode.",The scoring page opens. The top says Volunteer mode and the tournament name. There are no settings or registrations.,,,,,,
+2. Type a court code and click Enter Volunteer Mode.",The scoring page opens. The top says Volunteer mode and the tournament name. There are no settings or registrations. Only the match on that court can be scored.,,,,,,
 ROLE-30,P1,Clubs and roles,Volunteers with a PIN,check-in PIN,"1. Open the /checkin-access page of the live tournament.
 2. Type the check-in PIN and click Enter Volunteer Mode.
-3. Now open the /scoring-access page.",The check-in page opens. The scoring page asks for the Scorekeeper PIN; you cannot score.,,,,,,
+3. Now open the /scoring-access page.",The check-in page opens. The scoring page asks for a court code; you cannot score.,,,,,,
 ROLE-31,P2,Clubs and roles,Volunteers with a PIN,signed out,"1. Open the /scoring-access page.
-2. Type 5 digits and click Enter Volunteer Mode.","""PIN must be 6 to 8 digits"" shows. You do not get in.",,,,,,
+2. Type 5 digits and click Enter Volunteer Mode.","""A court code has 8 digits"" shows. You do not get in.",,,,,,
 ROLE-32,P1,Clubs and roles,Volunteers with a PIN,check-in PIN,"1. Open the /scoring-access page.
 2. Type the check-in PIN once and click Enter Volunteer Mode.","An error shows. You do not get in, because this PIN is for the other job.",,,,,,
-ROLE-33,P2,Clubs and roles,Volunteers with a PIN,scorekeeper PIN,"1. Enter volunteer mode with the PIN.
+ROLE-33,P2,Clubs and roles,Volunteers with a PIN,scorekeeper PIN,"1. Enter volunteer mode with a court code.
 2. Click Exit volunteer mode.
-3. Press the browser Back button.",The PIN page shows after you exit. Back does not let you score without the PIN.,,,,,,
+3. Press the browser Back button.",The code page shows after you exit. Back does not let you score without the code.,,,,,,
 SETUP-01,P1,Tournament setup,Tournament list,lakeside-owner,"1. Sign in.
 2. Click ""Tournaments"" in the left menu.","The page title is ""Tournaments"". Each row shows the name, dates, format, status label and a next step, for example ""Set up categories"" or ""Open match control"". The newest start date is first.",,,,,,
 SETUP-02,P1,Tournament setup,Tournament list,outsider,"1. Sign in.
@@ -478,30 +478,30 @@ SETUP-35,P2,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Clic
 SETUP-36,P3,Tournament setup,Settings: Logo and sponsors,lakeside-owner,"1. Add a sponsor with a name and a logo.
 2. Type hello in ""Website (Optional)"".
 3. Click ""Save changes"".",A message says that the sponsor needs a valid website URL. The sponsor is not saved.,,,,,,
-SETUP-37,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab of your QA tournament.
-2. In the ""Scorekeeper"" card click ""Generate PIN"".
-3. Refresh the page.","A new PIN is shown one time. A message says it is shown only once. After the refresh ""Current PIN"" shows ""Configured"" and not the PIN. (PIN: a short number code for volunteers who have no account.)",,,,,,
-SETUP-38,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Check-in"" card, type 5 digits in ""Set or Reset PIN"".
+SETUP-37,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. Open the ""Access"" tab of your QA tournament.
+2. In the ""Scorers"" card, switch on **Let helpers without an account score**.
+3. Refresh the page.",Each court has its own 8-digit code. The codes are the same after the refresh.,,,,,,
+SETUP-38,P2,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. In the ""Check-in"" card, type 5 digits in ""Set or Reset PIN"".
 2. Click ""Save PIN"".","The message ""PIN must be 6 to 8 digits"" is shown. The PIN is not saved.",,,,,,
-SETUP-39,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Check-in"" card, type the same digit 6 times.
+SETUP-39,P2,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. In the ""Check-in"" card, type the same digit 6 times.
 2. Click ""Save PIN"".",An error says to choose a PIN that is not one repeated digit or a run of digits. The PIN is not saved.,,,,,,
-SETUP-40,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper PIN,"1. Copy the Scorekeeper ""Direct Access Link"" of your QA tournament.
-2. Open it in a private window. Type the PIN of your QA tournament and click ""Enter Volunteer Mode"".
-3. In the first window, as the owner, click ""Generate PIN"" in the ""Scorekeeper"" card.
-4. Refresh the private window.","The first PIN opens volunteer mode. After the new PIN is made, the old volunteer session ends. The old PIN does not work. The new PIN works.",,,,,,
-SETUP-41,P1,Tournament setup,Settings: Volunteer PINs and organizers,scorekeeper PIN,"1. In a private window, sign in to your QA tournament with its Scorekeeper PIN.
-2. In the first window, as the owner, turn off ""Enable Scorekeeper access"".
-3. Refresh the private window.",The volunteer can no longer work in the tournament. The PIN is refused.,,,,,,
-SETUP-42,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Access"" tab. Go to the ""Team"" card.
+SETUP-40,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",scorekeeper PIN,"1. In the ""Scorers"" card click **Copy link**.
+2. Open it in a private window. Type a court code and click ""Enter Volunteer Mode"".
+3. In the first window, as the owner, click **New codes** and confirm.
+4. Refresh the private window.","The first code opens volunteer mode. After the new codes, the old volunteer session ends. The old code does not work. The new code works.",,,,,,
+SETUP-41,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",scorekeeper PIN,"1. In a private window, sign in to your QA tournament with a court code.
+2. In the first window, as the owner, switch off **Let helpers without an account score** and confirm.
+3. Refresh the private window.",The volunteer can no longer work in the tournament. The code is refused.,,,,,,
+SETUP-42,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. Open the ""Access"" tab. Go to the ""Team"" card.
 2. Type the email of your ""new user"" account, choose the Organizer role and click ""Add"".
 3. Sign in as the new user in a private window and open ""Tournaments"".","A message says ""Team member added"". The new user sees your QA tournament and can open its settings.",,,,,,
-SETUP-43,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Team"" card, type an email that has no account, for example nobody-qa@example.com.
+SETUP-43,P2,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. In the ""Team"" card, type an email that has no account, for example nobody-qa@example.com.
 2. Click ""Add"".",An error says that no signed-up user has this email. The list does not change.,,,,,,
-SETUP-44,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In the ""Team"" card, remove the new user that you added.
+SETUP-44,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. In the ""Team"" card, remove the new user that you added.
 2. As the new user, refresh the settings page of the tournament.","A message says ""Team member removed"". The new user can no longer open the settings.",,,,,,
-SETUP-45,P2,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. Open the ""Team"" card of a QA tournament that you created.
+SETUP-45,P2,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. Open the ""Team"" card of a QA tournament that you created.
 2. Try to remove yourself, the Owner.","You cannot remove the only owner. After you make another organizer an owner with **Make owner**, you can be removed.",,,,,,
-SETUP-75,P1,Tournament setup,Settings: Volunteer PINs and organizers,lakeside-owner,"1. In Settings, note the start date, end date and registration deadline.
+SETUP-75,P1,Tournament setup,"Settings: Court codes, check-in PIN and organizers",lakeside-owner,"1. In Settings, note the start date, end date and registration deadline.
 2. Change only the description and save.
 3. Refresh the page. If you can, repeat on a computer set to a United States time zone.","All three dates are the same as before. Under the deadline you can read ""Entries close at 11:59 PM on this date"".",,,,,,
 SETUP-46,P1,Tournament setup,Categories,lakeside-owner,"1. Open ""Categories"" in the left menu of your QA tournament.
@@ -574,7 +574,7 @@ SETUP-67,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use the QA tou
 2. Try to change the tournament ""Scoring Preset"".",The tournament scoring fields are disabled. A message says the scoring format is locked in this state.,,,,,,
 SETUP-68,P2,Tournament setup,Tournament states,lakeside-owner,"1. Use the QA tournament that is Live.
 2. Open the ""Manage"" menu on the dashboard and click ""Share Scoring Link"".
-3. Copy the link and open it in a private window.","A message says ""Scoring link copied!"". The link opens the ""Scorekeeper PIN"" page of your QA tournament.",,,,,,
+3. Copy the link and open it in a private window.","A message says ""Scoring link copied!"". The link opens the ""Court code"" page of your QA tournament.",,,,,,
 SETUP-69,P1,Tournament setup,Tournament states,lakeside-owner,"1. Use a QA tournament that is Live and has matches that are not played. No match is on a court.
 2. On ""Tournament Settings"" click the button to move to Completed.
 3. Try to confirm without the tick.
@@ -1133,11 +1133,11 @@ CTRL-44,P2,Match control,Alerts to players,organizer and new user,"1. As organiz
 CTRL-45,P2,Match control,Alerts to players,organizer and new user,"1. Do not call the player's match. As organizer, press Assign on it and choose a free court.
 2. Wait 1 minute.
 3. As the player, open the bell.","The match is on the court, but the player has no alert that names the court. We know about this gap, so do not report it. Report it only if the match does not go on the court.",,,,,,
-SCORE-01,P1,Scoring,Getting in to score,scorekeeper PIN,"1. Use a phone where nobody is signed in. Open the scorekeeper Direct Access Link from the Access tab.
-2. Type the PIN and press **Enter Volunteer Mode**.
-3. Find a match under ""Ready to Play"" and press **Score**.
+SCORE-01,P1,Scoring,Getting in to score,scorekeeper PIN,"1. Use a phone where nobody is signed in. Open the scoring link from the Access tab (**Copy link**).
+2. Type the court code and press **Enter Volunteer Mode**.
+3. Find the match on that court and press **Score**.
 4. Choose who serves first and press **Start Match**.
-5. Score the match to the end.","You need no account and no help. The page says ""Scorekeeper PIN"" and shows your tournament name. After the PIN you see ""Score matches"". At the end you see ""Match Complete"" and the right winner.",,,,,,
+5. Score the match to the end.","You need no account and no help. The page shows your tournament name. At the end you see ""Match Complete"" and the right winner.",,,,,,
 SCORE-02,P1,Scoring,Getting in to score,new user,"1. Sign up with a new test email. Sign out.
 2. As lakeside-owner, open Settings of your QA- tournament, Access tab, Team card. Type the new email, choose the Scorekeeper role and press **Add**.
 3. Sign in as the new user and open the tournament.
@@ -1155,28 +1155,28 @@ SCORE-06,P1,Scoring,Getting in to score,lakeside-scorer,"1. Copy the address of 
 SCORE-07,P1,Scoring,Getting in to score,outsider,"1. Copy the address of a score page from an organizer's browser.
 2. Open it.",You cannot score. You are sent to another page.,,,,,,
 SCORE-08,P1,Scoring,Getting in to score,signed out,1. Open the address of a score page that an organizer used.,The sign-in page opens. No score can be changed.,,,,,,
-SCORE-09,P2,Scoring,Scorekeeper PIN,signed out,"1. Open the scorekeeper Direct Access Link of your QA- tournament.
-2. Leave the PIN empty.
-3. Type 5 digits and press **Enter Volunteer Mode**.","The button cannot be pressed while the PIN is empty. With 5 digits you see ""PIN must be 6 to 8 digits"".",,,,,,
-SCORE-10,P1,Scoring,Scorekeeper PIN,signed out,"1. Open the same link.
-2. Type a wrong 6-digit PIN once and press **Enter Volunteer Mode**.
-3. Type the right PIN.","The wrong PIN shows ""The tournament, role or PIN is not valid."" The right PIN then works.",,,,,,
-SCORE-11,P2,Scoring,Scorekeeper PIN,signed out,"1. Do this last: it can block other testers on the same internet connection for up to 15 minutes.
-2. Type a wrong PIN 5 times in your QA- tournament.
-3. Type the right PIN.","The right PIN is refused with ""Too many failed PIN attempts. Try again later or ask an organizer."" It works again within 15 minutes.",,,,,,
-SCORE-12,P2,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Press **Exit volunteer mode**.
-2. Press the browser's Back button.",You are out. You must type the PIN before you can score again.,,,,,,
-SCORE-13,P1,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Start scoring a match.
-2. On another device, as organizer, press **Generate PIN** for Scorekeeper in Settings, Access.
-3. On the first device add a point.","A box named ""Session expired"" opens and asks for the PIN. It cannot be closed without a PIN.",,,,,,
-SCORE-14,P1,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. In the ""Session expired"" box, type the old PIN.
-2. Then type the new PIN and press **Renew session**.","The old PIN is refused. With the new PIN you see ""Session renewed. Points saved on this device are syncing now."" The point you added is kept, once.",,,,,,
-SCORE-15,P2,Scoring,Scorekeeper PIN,scorekeeper PIN,"1. Open a match on the score page that is in progress.
+SCORE-09,P2,Scoring,Court codes,signed out,"1. Open the scoring link of your QA- tournament.
+2. Leave the code empty.
+3. Type 5 digits and press **Enter Volunteer Mode**.","The button cannot be pressed while the code is empty. With 5 digits you see ""A court code has 8 digits"".",,,,,,
+SCORE-10,P1,Scoring,Court codes,signed out,"1. Open the same link.
+2. Type a wrong 8-digit code once and press **Enter Volunteer Mode**.
+3. Type a right court code.","The wrong code shows ""The tournament, role or PIN is not valid."" The right code then works.",,,,,,
+SCORE-11,P2,Scoring,Court codes,signed out,"1. Do this last: it can block other testers on the same internet connection for up to 15 minutes.
+2. Type a wrong 8-digit code 5 times in your QA- tournament.
+3. Type a right court code.","The right code is refused with ""Too many failed PIN attempts. Try again later or ask an organizer."" It works again within 15 minutes.",,,,,,
+SCORE-12,P2,Scoring,Court codes,scorekeeper PIN,"1. Press **Exit volunteer mode**.
+2. Press the browser's Back button.",You are out. You must type a court code before you can score again.,,,,,,
+SCORE-13,P1,Scoring,Court codes,scorekeeper PIN,"1. Start scoring a match.
+2. On another device, as organizer, press **New codes** in Settings, Access, and confirm.
+3. On the first device add a point.","A box named ""Session expired"" opens and asks for the court code. It cannot be closed without one.",,,,,,
+SCORE-14,P1,Scoring,Court codes,scorekeeper PIN,"1. In the ""Session expired"" box, type the old code.
+2. Then type the new code of the same court and press **Renew session**.","The old code is refused. With the new code you see ""Session renewed. Points saved on this device are syncing now."" The point you added is kept, once.",,,,,,
+SCORE-15,P2,Scoring,Court codes,scorekeeper PIN,"1. Open a match on the score page that is in progress.
 2. Look for ways to type a final score, end the match early or correct a result.","There are none. You see ""Need to fix a result or record a walkover? Ask the organizer.""",,,,,,
 SCORE-16,P1,Scoring,Court QR code,organizer,"1. Open your tournament's dashboard menu and choose **Mobile App QR Codes**.
 2. Choose **Court stickers**, pick 24 hours and press **Print**.","A new tab opens with one QR code for each court, each with its court name.",,,,,,
 SCORE-17,P1,Scoring,Court QR code,scorekeeper PIN,"1. Scan the QR code of a court that has a match, with a phone camera.
-2. Press **Score on the web with the PIN** and type the PIN.","The page is named ""Score"" and the court name. After the PIN, the match on that court opens for scoring.",,,,,,
+2. Press **Score on the web with the court code** and type the code.","The page is named ""Score"" and the court name. After the code, the match on that court opens for scoring.",,,,,,
 SCORE-18,P2,Scoring,Court QR code,scorekeeper PIN,"1. Open the page of a court that has no match.
 2. On another device, as organizer, assign a match to that court.
 3. Wait. Do not refresh.","First you see ""Waiting for match assignment"". Then the match appears by itself.",,,,,,
@@ -1285,7 +1285,7 @@ SCORE-60,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"
 2. Turn on the internet and wait up to 30 seconds.","The pending message goes away. The score is right, with each point counted once. Another device shows the same score.",,,,,,
 SCORE-61,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. Turn off the internet and add 2 points.
 2. Close the tab.
-3. Turn on the internet, open the PIN link in the same browser, type the PIN and open the match.",The 2 points are still there and are sent. They are counted once.,,,,,,
+3. Turn on the internet, open the scoring link in the same browser, type the court code and open the match.",The 2 points are still there and are sent. They are counted once.,,,,,,
 SCORE-62,P1,Scoring,"Two devices, refresh and lost connection",scorekeeper PIN,"1. At 20-10, turn off the internet and add the last point.
 2. Try to confirm the game.
 3. Turn on the internet and wait.","Offline the game cannot be confirmed. You see that a point is still syncing. When the internet is back and the point is sent, the confirm button works.",,,,,,
@@ -1395,13 +1395,13 @@ PUB-33,P2,Public pages and displays,Club page and other links,signed out,"1. Ope
 PUB-34,P2,Public pages and displays,Club page and other links,signed out,"1. Open the site address followed by /abc/def.
 2. Click **Go to home**.","The page says ""Page not found"" and ""The link may be old or mistyped."" The button opens the home page.",,,,,,
 PUB-35,P1,Public pages and displays,Home and information pages,signed out,"1. Open the home page.
-2. Click **Start Free Beta**.
-3. Go back and click **Sign In**.",The first button opens the sign-up page. The second opens the sign-in page.,,,,,,
+2. Click **Create a free account**.
+3. Go back and click **Sign in**.",The first button opens the sign-up page. The second opens the sign-in page.,,,,,,
 PUB-36,P2,Public pages and displays,Home and information pages,new user,"1. Sign in.
-2. Open the home page.",The page offers **Go to Dashboard** in place of the sign-in buttons. The button opens the dashboard.,,,,,,
+2. Open the home page.",The page offers **Go to dashboard** in place of the sign-up button. The button opens your tournaments.,,,,,,
 PUB-37,P2,Public pages and displays,Home and information pages,signed out,"1. Open /about, /pricing, /terms and /privacy.
 2. Scroll to the end of each page.
-3. Read the browser tab title of each page.","Each page opens without sign-in. Terms and Privacy show a ""Last updated"" date. Pricing says ""Free Beta Access"". Each title fits its page.",,,,,,
+3. Read the browser tab title of each page.","Each page opens without sign-in. Terms and Privacy show a ""Last updated"" date. Pricing says ""Free during the beta"". Each title fits its page.",,,,,,
 PUB-38,P2,Public pages and displays,Home and information pages,signed out,"1. Open /delete-account.
 2. Read the page.
 3. Click **Sign in to delete**. Do not delete an account.",The page explains what is deleted and what is kept. The button opens the sign-in page.,,,,,,
@@ -1413,7 +1413,7 @@ PUB-40,P2,Public pages and displays,Help center,signed out,"1. Open /help.
 2. Under ""Filter by role"", choose **Players**.
 3. Type zzzz in the search box.
 4. Click **Clear filters**.","Only topics for players stay after step 2. After step 3 the page says ""No help topics found"". After step 4 all topics are back.",,,,,,
-PUB-41,P2,Public pages and displays,Reviews,new user,"1. Signed out, open the home page and click **Leave a Review**.
+PUB-41,P2,Public pages and displays,Reviews,new user,"1. Signed out, open the home page and click **Leave a review** at the bottom.
 2. Sign in from that window.
 3. Choose a rating, type a name, and write a review of about 50 characters that starts with QA test.
 4. Click **Submit Review**.","The window asks you to sign in first and brings you back afterwards. Then you see ""Thank you for your review. We read each one before it is published."" The review does not appear on the home page yet.",,,,,,
@@ -1697,3 +1697,95 @@ FORM-03,P2,"Devices, connection and edge cases",The bug form inside the app,orga
 2. Add a screenshot smaller than 5 MB and send the form.",You see the picture before you send it. The report is sent.,,,,,,
 FORM-04,P3,"Devices, connection and edge cases",The bug form inside the app,organizer,"1. Choose a picture larger than 5 MB.
 2. Choose a PDF file.","Neither is accepted, and you are told why.",,,,,,
+APP-01,P1,Phone app,Accounts and linking,new user,"1. Open the app and tap **Create an account**.
+2. Fill in **Name**, **Email**, **Password** and **Confirm password**, accept the terms and tap **Create account**.
+3. Enter the code from your email and tap **Confirm**.
+4. Sign in if the app asks.","You are signed in. The tabs include **Today**, **Matches** and **Me**.",,,,,,
+APP-02,P2,Phone app,Accounts and linking,signed out,"1. On the sign-up screen, try a one-letter name, two different passwords, and no tick on the terms.
+2. Open **Read the terms** and **Read the privacy policy**.",Each mistake shows a clear message and keeps what you typed. Both documents open.,,,,,,
+APP-03,P1,Phone app,Accounts and linking,new user,"1. Sign out. On the sign-in screen tap **Forgot password?**
+2. Enter your email, tap **Send code**, then enter the code and a new password.
+3. Tap **Save new password** and sign in.","You see ""Your password is changed. Sign in with the new one."" The new password works.",,,,,,
+APP-04,P1,Phone app,Accounts and linking,new user,"1. In **Me**, tap **Enter player code** and type the code from the organizer.
+2. Tap **Link my entry**.","A message says ""Linked to"", with the player and the tournament. **Today** shows that player's matches.",,,,,,
+APP-05,P2,Phone app,Accounts and linking,new user,"1. Type a code with 5 characters.
+2. Type a wrong code with 8 characters.
+3. With a second account, type a code that is already used.",Each time you get a clear message and nothing is linked.,,,,,,
+APP-06,P1,Phone app,Without an account,signed out,"1. On the first screen tap **Find a tournament**.
+2. Open a tournament, then close it.","The page opens inside the app, with a close button. You come back to the app.",,,,,,
+APP-07,P2,Phone app,Without an account,signed out,"1. Under **Watch a tournament**, type the last part of a public page address, such as summit-grand-prix-2026, and tap **Open**.
+2. Type hello!! and tap **Open**.",The first opens the public page inside the app. The second says it is not a CourtMastr tournament or court code.,,,,,,
+APP-08,P1,Phone app,My matches,new user,"1. After linking, open **Today** and **Matches**, both **Upcoming** and **Results**.
+2. Tap a match, then **Tournament page**.","Times, courts and opponents match the website.",,,,,,
+APP-09,P1,Phone app,My matches,"organizer, then new user","1. Keep **Today** open on the phone.
+2. On the website, call the player's match to a court. Do not refresh the app.","The call shows by itself, with the court.",,,,,,
+APP-10,P1,Phone app,My matches,"organizer, then new user","1. On the website, open check-in for the player's event.
+2. In the app tap **Check in**, then **I am here**.","You see ""You are checked in."" The front desk on the website shows the same.",,,,,,
+APP-11,P2,Phone app,My matches,"organizer, then new user","1. Open the tournament's dashboard menu, **Mobile App QR Codes**, and print the venue check-in poster.
+2. In the app tap **Check in**, then **Scan venue QR**, and scan the poster.
+3. For another match, scan a court sticker instead.",The poster checks you in. The court sticker is refused as not the venue check-in code.,,,,,,
+APP-12,P2,Phone app,My matches,new user,"1. On the day of the tournament, open **Matches** and tap **My day**.","It lists your check-in, matches and referee turns with times.",,,,,,
+APP-13,P1,Phone app,Alerts,new user,"1. When the app asks ""Get court alerts?"", tap **Turn on** and allow notifications. If it does not ask, tap **Turn on alerts**.","Alerts are on. **Me** no longer says ""Alerts are off on this phone"".",,,,,,
+APP-14,P1,Phone app,Alerts,"organizer, then new user","1. Close the app fully and lock the phone.
+2. On the website, call your match to a court.
+3. Tap the notification.",The notification arrives and names the court. Tapping it opens your match.,,,,,,
+APP-15,P2,Phone app,Alerts,new user,"1. In **Me**, under **Tell me when**, turn off **Court ready**.
+2. Ask the organizer to call your match.","No ""Court ready"" notification arrives. The setting is still off after you close and open the app.",,,,,,
+APP-16,P2,Phone app,Alerts,new user,"1. Turn off the app's notifications in the phone's settings.
+2. Open **Me**.","It says ""Alerts are off on this phone"" and how to turn them on.",,,,,,
+APP-17,P2,Phone app,Alerts,"organizer, then new user","1. On your next match, tap **Show on lock screen**, if the button is there.
+2. Lock the phone. Ask the organizer to call the match, then score it.
+3. Tap **Stop showing on lock screen**.",A match card on the lock screen shows the court and then the result. The last step removes it.,,,,,,
+APP-18,P1,Phone app,Scoring with a court code or as staff,scorekeeper PIN,"1. Organizer: in Settings, under **Volunteer Access**, switch on **Let helpers without an account score**, and put a match on a court.
+2. In the app tap **I'm scoring a match**.
+3. Enter the **Tournament code** and **Court code**, then tap **Start scoring**.",The match on that court opens. You need no account.,,,,,,
+APP-19,P1,Phone app,Scoring with a court code or as staff,signed out,"1. Tap **I'm scoring a match**, then **Scan QR code**, and scan a printed court sticker.
+2. Type the code of another court, then the code of this court.",The other court's code is refused. The right code opens the match on that court.,,,,,,
+APP-20,P1,Phone app,Scoring with a court code or as staff,organizer,"1. Sign in to the app. In **Score**, open your QA- tournament, then a court with a match.
+2. Choose who serves first and tap **Start match**.
+3. Score to the end, using **Undo** once, and confirm each game.","Each tap adds one point. The website shows the same score. At the end you see **Match complete** and ""Result sent.""",,,,,,
+APP-21,P2,Phone app,Scoring with a court code or as staff,organizer,"1. Open a match on a court that has not started.
+2. Tap **A side did not come** and follow the steps.","A walkover is recorded, and the side you chose wins.",,,,,,
+APP-22,P1,Phone app,Scoring with a court code or as staff,organizer,"1. During a game, turn the phone sideways and back.
+2. Lock the phone for 5 minutes, then unlock it and add a point.",The score stays right. All score buttons can be reached.,,,,,,
+APP-23,P1,Phone app,Players score their own match,"organizer, then new user","1. In your tournament's Settings, switch on **Players can score their own match** and save.
+2. Put your player's match on a court.
+3. In the app tap **Score this match**, score it and tap **Send result**.","The match says ""Waiting for the other side to confirm the result."" The result is not final yet.",,,,,,
+APP-24,P1,Phone app,Players score their own match,new user,"1. The other player, signed in on a second phone, answers ""Is this result right?"" with **Yes, it is right**.","They see ""Result confirmed."" The result is final on both phones and on the website.",,,,,,
+APP-25,P1,Phone app,Players score their own match,new user,"1. Score another match. The other player taps **No, it is wrong**.",The last game opens again. The result is not final.,,,,,,
+APP-26,P2,Phone app,Players score their own match,organizer,1. Let a player score a match where the other player has no account.,The organizer is asked to confirm the result on the website.,,,,,,
+APP-27,P1,Phone app,Players score their own match,"organizer, then new user","1. Switch **Players can score their own match** off.
+2. Look at your next match in the app.",There is no **Score this match** button.,,,,,,
+APP-28,P1,Phone app,Referee turns,"organizer, then new user","1. In Match Control, on a match your player is not in, choose **Ask a player to referee** and pick your player.
+2. In the app, open **Today**.","You see ""Can you referee this match?"" with **Yes, I will** and **I can't**.",,,,,,
+APP-29,P1,Phone app,Referee turns,new user,"1. Tap **Yes, I will**. When the app asks ""Are you here to referee?"", tap **I'm here**.
+2. Tap **Open score pad** and score.",You can score this match without a court code.,,,,,,
+APP-30,P1,Phone app,Referee turns,new user,"1. Say yes to another request, then tap **I can't** and then **Stop refereeing**.",The organizer is asked to find someone else. You can no longer score that match.,,,,,,
+APP-31,P1,Phone app,Referee turns,"organizer, then new user","1. Before the tournament starts, open the **Planner**, switch on **Referee after you play** and finish the setup.
+2. Publish the match times, start the tournament and look at **Today**.",Near your own match you see **Then referee one match** or your referee turn. It is never at the same time as your own match.,,,,,,
+APP-32,P2,Phone app,Referee turns,new user,"1. On a referee turn, tap **I can't make it** and confirm.
+2. Tap **I'm away for a while**, choose **30 minutes**, then tap **I'm back**.",You still play your own match. While you are away nobody asks you to referee.,,,,,,
+APP-33,P2,Phone app,Referee turns,"organizer, then new user","1. With referees on, have every person who is asked tap **I can't**, until nobody else is free to be asked.","A free player sees ""A referee is needed"". The first who taps **I'm here, I will referee** gets the match.",,,,,,
+APP-34,P1,Phone app,"Results, stats and leagues",new user,"1. After your tournament is completed, open **Matches**, then **Recap**.","Matches won, scores and point-by-point charts match what happened.",,,,,,
+APP-35,P2,Phone app,"Results, stats and leagues",new user,"1. In **Me**, open **My stats**.
+2. Tap a badge.",Numbers match your finished tournaments. A badge shows its levels. Badges you have not earned are grey.,,,,,,
+APP-36,P3,Phone app,"Results, stats and leagues",new user,"1. When you earn a badge or finish a tournament, tap **Share as a picture**.",The phone's share window opens with a picture. A badge picture does not show your name.,,,,,,
+APP-37,P2,Phone app,"Results, stats and leagues",new user,1. Win a final.,"The match, the alert and the recap call you **Champion**.",,,,,,
+APP-38,P2,Phone app,"Results, stats and leagues","lakeside-owner, then new user","1. On the website, in **Organization**, under **Season**, start a season that covers your completed QA- tournament.
+2. In the app tap **See the season table**.",Your place and points match the club's season table.,,,,,,
+APP-39,P2,Phone app,"Results, stats and leagues","organizer, then new user","1. Make a QA- league, add your player, mark them present and lock the lineup.
+2. Publish the fixtures and open **Today**.","A card shows the session, ""In the lineup"" and your fixtures.",,,,,,
+APP-40,P1,Phone app,"Connection, screens and account",organizer,"1. Turn on flight mode in the middle of a game.
+2. Add 3 points, close the app and open it again.
+3. Turn flight mode off and open the match.","With no connection the pad shows ""Offline"" and the number saved. After you reconnect it shows ""Synced"". Each point is counted once.",,,,,,
+APP-41,P1,Phone app,"Connection, screens and account",new user,"1. Close the app, turn on flight mode and open it.
+2. Turn flight mode off.",The app says there is no connection. It does not treat you as signed out. Your matches come back.,,,,,,
+APP-42,P2,Phone app,"Connection, screens and account",new user,"1. Set the largest text size in the phone's settings.
+2. Open **Today**, **Me**, **My day** and the sign-in screen.","Names, alert switches and buttons are not cut off.",,,,,,
+APP-43,P2,Phone app,"Connection, screens and account",new user,"1. Use the app with the phone in light mode, then dark mode.",The app stays dark in both and all text can be read.,,,,,,
+APP-44,P2,Phone app,"Connection, screens and account",new user,"1. Turn each screen sideways and back.
+2. Repeat on the smallest and largest phone or tablet you have.",Nothing is cut off or hidden behind the edge of the screen.,,,,,,
+APP-45,P1,Phone app,"Connection, screens and account",new user,"1. In **Me**, tap **Sign out** and confirm.
+2. Ask the organizer to call your match.",You return to the first screen. No alert for that account arrives on this phone.,,,,,,
+APP-46,P1,Phone app,"Connection, screens and account",new user,"1. Do this last. In **Me**, tap **Delete account**.
+2. Type something else, then try again and type DELETE.",The wrong word does not delete. DELETE deletes the account and you can no longer sign in.,,,,,,

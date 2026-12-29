@@ -4,13 +4,15 @@
 
 The test site holds three made-up badminton clubs. Several people can test at once, each with their own login.
 
+**Testing the phone app?** Go to [section 9](#9-test-the-phone-app).
+
 **New to CourtMastr?** Read the [module guide](modules/README.md) first. It explains what each part of the app does, who can use it, and which edge cases matter.
 
 ## 1. Before you start
 
 - You will get your login privately. Do not share it or post it anywhere.
-- Your QA lead has the volunteer PINs. They change when the test data is refreshed.
-- Use a laptop (about 1440 wide) and a phone browser (about 390 wide).
+- Your QA lead has the check-in PINs and court codes. They can change when the test data is refreshed.
+- Use a laptop (about 1440 wide), a phone browser (about 390 wide) and the phone app.
 - Start the name of everything you create with `QA-`, and delete it when you finish.
 - Leave tournaments you did not create in place, unless a step says otherwise.
 - Use made-up names and `example.com` emails only. The one exception is signing up as a new user (see section 5), which needs an inbox you can open.
@@ -21,9 +23,27 @@ The test site holds three made-up badminton clubs. Several people can test at on
 - The first page or score can be slow after a quiet period.
 - A suspended club is read-only: its pages load, but changes are refused.
 - Passwords must have at least 8 characters.
-- The phone app is not part of this test. Use a phone browser.
-- Lakeside has older tournaments with names starting `QA` or `ZZ QA`. Ignore them.
+- You may see old tournaments with names starting `QA` or `ZZ QA`. Ignore them, unless you made them yourself.
 - Older tournaments can show dates one day early on the dashboard, the tournament list and the public page if your computer uses a United States time zone.
+
+### What changed on December 29, 2026
+
+The test site has a new version, and there is now a phone app (see [section 9](#9-test-the-phone-app)). Refresh every page you have open.
+
+**What you will notice on the website**
+
+- **Court codes:** the single scorekeeper PIN is gone. Each court has its own 8-digit code, in Settings, Access. A code opens only the match on that court. The check-in PIN still works.
+- **Your own matches:** only an organizer can score a match they play in. An organizer can also let players score their own match; the other side then confirms.
+- **Referees:** ask a player to referee from Match Control, or switch on **Referee after you play** in the Planner.
+- **Results:** match results show who scored them. Players see their own stats on their web profile.
+- **Season table:** a club can start a season under Organization.
+- **Home and public pages:** new design for the home, About and Pricing pages.
+
+**Test these first:** APP-01, APP-04, APP-08, APP-14, APP-20, APP-23, APP-28 and APP-40.
+
+**The steps or the expected result changed:** JC-01, JC-02, JC-06, ROLE-29 to ROLE-31, ROLE-33, SETUP-37, SETUP-40, SETUP-41, SETUP-68, SCORE-01, SCORE-09 to SCORE-14, SCORE-17, SCORE-61, PUB-35 to PUB-37 and PUB-41. If you already tested one of these, test it again.
+
+**New cases:** APP-01 to APP-46.
 
 ### What changed on December 24, 2026
 
@@ -66,6 +86,19 @@ If you already have a results sheet, keep it. Add the new cases as new rows and 
 
 Each tournament has a public page, for example
 [Summit Grand Prix 2026](https://d29e0184zifyr7.cloudfront.net/t/summit-grand-prix-2026).
+
+### Large tournaments (coming soon)
+
+These are not on the test site yet. We will tell you when they are loaded. Until then, do not report them as missing.
+
+| Tournament | About | State | What to look at |
+|---|---|---|---|
+| Lakeside Mega Open 2027 | 280 players | **Live** | Referee turns and players scoring their own match |
+| Riverside Junior Festival 2027 | 220 players | Sign-ups waiting for approval | Age groups |
+| Summit Championships 2026 | 240 players | Completed | Results and stats |
+| Summit Club League 2027 | | League | Season table |
+
+The first three mix single elimination, double elimination, round robin, and pools followed by a knockout.
 
 Event names: MS and WS are men's and women's singles, MD and WD are men's and women's doubles, XD is mixed doubles.
 
@@ -117,11 +150,12 @@ The times are a guess for a team of 4 to 6 people. Tell us if they are wrong.
 | 05 | [Check-in](test-cases/05-check-in.md): front desk: Rapid, doubles partners, front desk: Bulk, check-in from Registrations, history and a new day, volunteer with a PIN, kiosk | 41 |
 | 06 | [Draws and schedule](test-cases/06-draws-and-schedule.md): seeding, single elimination and byes, double elimination and round robin, making a draw again, pools and standings, from pools to the knockout, looking at a draw | 67 |
 | 07 | [Match control](test-cases/07-match-control.md): ready queue, putting a match on court, calling matches, blocked matches, auto-assign and hold, results from Match Control, maintenance, alerts and access, alerts to players | 45 |
-| 08 | [Scoring](test-cases/08-scoring.md): getting in to score, scorekeeper PIN, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 73 |
+| 08 | [Scoring](test-cases/08-scoring.md): getting in to score, court codes, court QR code, match list, starting a match and serving, adding points and undo, end of a game: exact limits | 73 |
 | 09 | [Public pages and displays](test-cases/09-public-pages-and-displays.md): tournament page: open and header, tournament page: divisions and tabs, tournament page: search and sharing, tournament page: live updates and privacy, player lookup, player search and champions, club page and other links, home and information pages | 58 |
 | 10 | [Results and reports](test-cases/10-results-and-reports.md): leaderboard, leaderboard export, reports, results after a correction, audit log and activity, finish, reopen and remove | 25 |
 | 11 | [Leagues](test-cases/11-leagues.md): create a league, players, sessions and attendance, lineup, fixtures and scores, close and reopen a session, season table and access | 36 |
 | 12 | [Devices, connection and edge cases](test-cases/12-devices-and-edge-cases.md): phones, tablets and browsers, slow or lost connection, typing and data, doing things twice, or at the same time, larger tournaments, easy to use for everyone, the bug form inside the app | 35 |
+| 13 | [Phone app](test-cases/13-phone-app.md): accounts and linking, matches, alerts, scoring, players scoring, referee turns, stats and leagues, connection and screens | 46 |
 
 **Priorities:** P1 is a main feature, or a place where data could be lost. P2 is important. P3 is minor.
 
@@ -131,10 +165,11 @@ The times are a guess for a team of 4 to 6 people. Tell us if they are wrong.
 |---|---|---|
 | Tester 1 | `lakeside-owner` | 03, 04 |
 | Tester 2 | `summit-organizer` | 06, 07 |
-| Tester 3 | `organizer`, `lakeside-scorer`, scorekeeper PIN | 08 |
+| Tester 3 | `organizer`, `lakeside-scorer`, court codes | 08 |
 | Tester 4 | `riverside-organizer`, `riverside-checkin` | 05, 11 |
 | Tester 5 | `summit-owner`, `outsider`, a new user | 01, 02 |
 | Tester 6 | `riverside-owner`, signed out | 09, 10, 12 |
+| Phone testers (iPhone and Android) | own player account, `summit-scorer` | 13 |
 
 - Many cases say `organizer`. Use your own main login instead, in your own `QA-` tournament, so that two people do not share one login.
 - Keep the exact login when a case is about one club, one role or one named tournament. Agree with your team who uses it, and when.
@@ -170,7 +205,7 @@ If a code does not arrive, look in your spam folder. If it is not there, try aga
 - Tests that change a club's profile, logo or staff must be undone afterwards. Write down the old values first.
 - If a permission or privacy test fails, use the [private report form](https://github.com/courtmastr/courtmastr-feedback/security/advisories/new), not a public bug. This is every case that starts with ROLE, and any case where someone sees or changes something they should not.
 
-**Not part of this test:** the phone app, signing in with Google, paid plans, keys for other systems, and pages for the CourtMastr team.
+**Not part of this test:** the live CourtMastr phone app, signing in with Google, paid plans, keys for other systems, and pages for the CourtMastr team.
 
 ## 7. Report a bug
 
@@ -195,3 +230,32 @@ Bugs are only half of what we need. When you finish, each tester sends the QA le
 4. Which page felt slow?
 5. What did you expect to find, but it was not there?
 6. Would you trust this app to run a real tournament with 100 players? If not, what must change first?
+
+## 9. Test the phone app
+
+**What it is.** A test copy of the app, called **CourtMastr Staging**, with **CM Staging** under a blue icon. It only shows the test site. It is not the live CourtMastr app. Do not test with the live app.
+
+**Install**
+
+| Phone | How |
+|---|---|
+| iPhone | Through Apple's **TestFlight** app. The iPhone version is waiting for Apple's review. Your invitation arrives by email when it is ready. Install TestFlight from the App Store, open the invitation and tap Install. |
+| Android | Through **Google Play internal testing**. The opt-in link is sent to you privately. Open it with the Google account you gave us, join, then install from Google Play. It can take a while to appear. |
+
+Never post an invitation or opt-in link.
+
+**Update.** On iPhone, open TestFlight and tap **Update**. On Android, open the app's page in Google Play and tap **Update**. Turn on automatic updates if you can.
+
+**Find the version number.** On iPhone, TestFlight shows the version and build number on the app's page, for example 1.0 (9). On Android, open the phone's Settings, then Apps, then CM Staging. The number there does not change with every update yet, so also write the date you last updated.
+
+**Sign in.** Players create an account in the app (**Create an account**, then the code from your email) and link to a player with a player code. Scorers can sign in with the scorer logins in section 3, or use a court code without an account.
+
+**What to test.** The [phone app cases](test-cases/13-phone-app.md). Read the [phone app page](modules/21-phone-app.md) first. Use both iPhone and Android, a small and a large phone, and your real mobile connection as well as Wi-Fi.
+
+**Report a phone bug** with the normal [bug form](https://github.com/courtmastr/courtmastr-feedback/issues/new/choose). Add:
+
+- the phone model, for example iPhone 13 or Samsung Galaxy S23
+- the system version, for example iOS 18.2 or Android 15
+- the app version, and on Android the date you updated
+- the screen you were on
+- a screenshot or a screen recording. Check that it shows no password, court code or real email.

@@ -123,12 +123,12 @@ A tournament organizer runs one tournament. This is set in Tournament Settings, 
 | ROLE-28 | P1 | summit-organizer | 1. Create a tournament named QA-role-summit.<br>2. Ask `riverside-organizer` to look for it in Tournaments. | The Riverside organizer does not see the tournament. |
 
 ## Volunteers with a PIN
-A PIN is a number that lets a helper work without an account. Use a private window. Open the tournament address with /scoring-access or /checkin-access at the end.
+A check-in PIN or a court code lets a helper work without an account. "scorekeeper PIN" in the Login column means a court code. Use a private window. Open the tournament address with /scoring-access or /checkin-access at the end.
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| ROLE-29 | P1 | scorekeeper PIN | 1. Open the /scoring-access page of your club's live tournament.<br>2. Type the scorekeeper PIN and click Enter Volunteer Mode. | The scoring page opens. The top says Volunteer mode and the tournament name. There are no settings or registrations. |
-| ROLE-30 | P1 | check-in PIN | 1. Open the /checkin-access page of the live tournament.<br>2. Type the check-in PIN and click Enter Volunteer Mode.<br>3. Now open the /scoring-access page. | The check-in page opens. The scoring page asks for the Scorekeeper PIN; you cannot score. |
-| ROLE-31 | P2 | signed out | 1. Open the /scoring-access page.<br>2. Type 5 digits and click Enter Volunteer Mode. | "PIN must be 6 to 8 digits" shows. You do not get in. |
+| ROLE-29 | P1 | scorekeeper PIN | 1. Open the /scoring-access page of your club's live tournament.<br>2. Type a court code and click Enter Volunteer Mode. | The scoring page opens. The top says Volunteer mode and the tournament name. There are no settings or registrations. Only the match on that court can be scored. |
+| ROLE-30 | P1 | check-in PIN | 1. Open the /checkin-access page of the live tournament.<br>2. Type the check-in PIN and click Enter Volunteer Mode.<br>3. Now open the /scoring-access page. | The check-in page opens. The scoring page asks for a court code; you cannot score. |
+| ROLE-31 | P2 | signed out | 1. Open the /scoring-access page.<br>2. Type 5 digits and click Enter Volunteer Mode. | "A court code has 8 digits" shows. You do not get in. |
 | ROLE-32 | P1 | check-in PIN | 1. Open the /scoring-access page.<br>2. Type the check-in PIN once and click Enter Volunteer Mode. | An error shows. You do not get in, because this PIN is for the other job. |
-| ROLE-33 | P2 | scorekeeper PIN | 1. Enter volunteer mode with the PIN.<br>2. Click Exit volunteer mode.<br>3. Press the browser Back button. | The PIN page shows after you exit. Back does not let you score without the PIN. |
+| ROLE-33 | P2 | scorekeeper PIN | 1. Enter volunteer mode with a court code.<br>2. Click Exit volunteer mode.<br>3. Press the browser Back button. | The code page shows after you exit. Back does not let you score without the code. |

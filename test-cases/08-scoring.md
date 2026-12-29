@@ -1,5 +1,5 @@
 # Scoring
-This area covers opening a match, scoring it point by point, typing a final score, ending a match early and correcting a result. Use `organizer`, `lakeside-owner`, `lakeside-scorer`, `outsider`, a `new user` and the scorekeeper PIN.
+This area covers opening a match, scoring it point by point, typing a final score, ending a match early and correcting a result. Use `organizer`, `lakeside-owner`, `lakeside-scorer`, `outsider`, a `new user` and a court code.
 
 > **Badminton scoring in one minute**
 >
@@ -15,7 +15,7 @@ This area covers opening a match, scoring it point by point, typing a final scor
 ## Before you start
 
 1. As `organizer`, make your own tournament named `QA-...` with the default scoring. Add one singles event with at least 4 players and one doubles event with at least 4 pairs. Make knockout draws (the loser is out, the winner goes to the next round) and start the tournament.
-2. In the tournament open Settings, then the Access tab. Under Scorekeeper, switch on access and press **Generate PIN**. Write the PIN down: it is shown only once. "Scorekeeper PIN" in the cases below means this PIN, in your own tournament.
+2. In the tournament open Settings, then the Access tab. Under **Volunteer Access**, switch on **Let helpers without an account score**. Each court shows an 8-digit code. "scorekeeper PIN" in the cases below means the code of the court your match is on, in your own tournament. A code opens that court only.
 3. To make a match ready, open Match Control and assign it to a court. It then appears under "Ready to Play" in the match list.
 4. "Score page" means the page with two large score boxes. "Match list" means the page named "Score matches".
 5. `lakeside-scorer` can only score in Lakeside Autumn Classic 2026, which is shared. In that tournament score only a match you agreed with your team, and do not test wrong results there.
@@ -24,7 +24,7 @@ This area covers opening a match, scoring it point by point, typing a final scor
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| SCORE-01 | P1 | scorekeeper PIN | 1. Use a phone where nobody is signed in. Open the scorekeeper Direct Access Link from the Access tab.<br>2. Type the PIN and press **Enter Volunteer Mode**.<br>3. Find a match under "Ready to Play" and press **Score**.<br>4. Choose who serves first and press **Start Match**.<br>5. Score the match to the end. | You need no account and no help. The page says "Scorekeeper PIN" and shows your tournament name. After the PIN you see "Score matches". At the end you see "Match Complete" and the right winner. |
+| SCORE-01 | P1 | scorekeeper PIN | 1. Use a phone where nobody is signed in. Open the scoring link from the Access tab (**Copy link**).<br>2. Type the court code and press **Enter Volunteer Mode**.<br>3. Find the match on that court and press **Score**.<br>4. Choose who serves first and press **Start Match**.<br>5. Score the match to the end. | You need no account and no help. The page shows your tournament name. At the end you see "Match Complete" and the right winner. |
 | SCORE-02 | P1 | new user | 1. Sign up with a new test email. Sign out.<br>2. As lakeside-owner, open Settings of your `QA-` tournament, Access tab, Team card. Type the new email, choose the Scorekeeper role and press **Add**.<br>3. Sign in as the new user and open the tournament.<br>4. Open a match that is in progress and score one point.<br>5. Try to open the tournament settings. | The new user is in the Team list as a scorekeeper. They can open the score page and add the point. They cannot change the settings. |
 | SCORE-03 | P1 | lakeside-scorer | 1. Sign in.<br>2. Open Lakeside Autumn Classic 2026.<br>3. Press **Score matches**. | The match list opens with the title "Score matches". |
 | SCORE-04 | P1 | lakeside-scorer | 1. In the match list, press **Score** on a match under "In Progress".<br>2. Press the back arrow. | The score page opens with two large score boxes. The back arrow returns you to the match list. |
@@ -33,16 +33,16 @@ This area covers opening a match, scoring it point by point, typing a final scor
 | SCORE-07 | P1 | outsider | 1. Copy the address of a score page from an organizer's browser.<br>2. Open it. | You cannot score. You are sent to another page. |
 | SCORE-08 | P1 | signed out | 1. Open the address of a score page that an organizer used. | The sign-in page opens. No score can be changed. |
 
-## Scorekeeper PIN
+## Court codes
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| SCORE-09 | P2 | signed out | 1. Open the scorekeeper Direct Access Link of your `QA-` tournament.<br>2. Leave the PIN empty.<br>3. Type 5 digits and press **Enter Volunteer Mode**. | The button cannot be pressed while the PIN is empty. With 5 digits you see "PIN must be 6 to 8 digits". |
-| SCORE-10 | P1 | signed out | 1. Open the same link.<br>2. Type a wrong 6-digit PIN once and press **Enter Volunteer Mode**.<br>3. Type the right PIN. | The wrong PIN shows "The tournament, role or PIN is not valid." The right PIN then works. |
-| SCORE-11 | P2 | signed out | 1. Do this last: it can block other testers on the same internet connection for up to 15 minutes.<br>2. Type a wrong PIN 5 times in your `QA-` tournament.<br>3. Type the right PIN. | The right PIN is refused with "Too many failed PIN attempts. Try again later or ask an organizer." It works again within 15 minutes. |
-| SCORE-12 | P2 | scorekeeper PIN | 1. Press **Exit volunteer mode**.<br>2. Press the browser's Back button. | You are out. You must type the PIN before you can score again. |
-| SCORE-13 | P1 | scorekeeper PIN | 1. Start scoring a match.<br>2. On another device, as organizer, press **Generate PIN** for Scorekeeper in Settings, Access.<br>3. On the first device add a point. | A box named "Session expired" opens and asks for the PIN. It cannot be closed without a PIN. |
-| SCORE-14 | P1 | scorekeeper PIN | 1. In the "Session expired" box, type the old PIN.<br>2. Then type the new PIN and press **Renew session**. | The old PIN is refused. With the new PIN you see "Session renewed. Points saved on this device are syncing now." The point you added is kept, once. |
+| SCORE-09 | P2 | signed out | 1. Open the scoring link of your `QA-` tournament.<br>2. Leave the code empty.<br>3. Type 5 digits and press **Enter Volunteer Mode**. | The button cannot be pressed while the code is empty. With 5 digits you see "A court code has 8 digits". |
+| SCORE-10 | P1 | signed out | 1. Open the same link.<br>2. Type a wrong 8-digit code once and press **Enter Volunteer Mode**.<br>3. Type a right court code. | The wrong code shows "The tournament, role or PIN is not valid." The right code then works. |
+| SCORE-11 | P2 | signed out | 1. Do this last: it can block other testers on the same internet connection for up to 15 minutes.<br>2. Type a wrong 8-digit code 5 times in your `QA-` tournament.<br>3. Type a right court code. | The right code is refused with "Too many failed PIN attempts. Try again later or ask an organizer." It works again within 15 minutes. |
+| SCORE-12 | P2 | scorekeeper PIN | 1. Press **Exit volunteer mode**.<br>2. Press the browser's Back button. | You are out. You must type a court code before you can score again. |
+| SCORE-13 | P1 | scorekeeper PIN | 1. Start scoring a match.<br>2. On another device, as organizer, press **New codes** in Settings, Access, and confirm.<br>3. On the first device add a point. | A box named "Session expired" opens and asks for the court code. It cannot be closed without one. |
+| SCORE-14 | P1 | scorekeeper PIN | 1. In the "Session expired" box, type the old code.<br>2. Then type the new code of the same court and press **Renew session**. | The old code is refused. With the new code you see "Session renewed. Points saved on this device are syncing now." The point you added is kept, once. |
 | SCORE-15 | P2 | scorekeeper PIN | 1. Open a match on the score page that is in progress.<br>2. Look for ways to type a final score, end the match early or correct a result. | There are none. You see "Need to fix a result or record a walkover? Ask the organizer." |
 
 ## Court QR code
@@ -50,7 +50,7 @@ This area covers opening a match, scoring it point by point, typing a final scor
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
 | SCORE-16 | P1 | organizer | 1. Open your tournament's dashboard menu and choose **Mobile App QR Codes**.<br>2. Choose **Court stickers**, pick 24 hours and press **Print**. | A new tab opens with one QR code for each court, each with its court name. |
-| SCORE-17 | P1 | scorekeeper PIN | 1. Scan the QR code of a court that has a match, with a phone camera.<br>2. Press **Score on the web with the PIN** and type the PIN. | The page is named "Score" and the court name. After the PIN, the match on that court opens for scoring. |
+| SCORE-17 | P1 | scorekeeper PIN | 1. Scan the QR code of a court that has a match, with a phone camera.<br>2. Press **Score on the web with the court code** and type the code. | The page is named "Score" and the court name. After the code, the match on that court opens for scoring. |
 | SCORE-18 | P2 | scorekeeper PIN | 1. Open the page of a court that has no match.<br>2. On another device, as organizer, assign a match to that court.<br>3. Wait. Do not refresh. | First you see "Waiting for match assignment". Then the match appears by itself. |
 | SCORE-19 | P1 | scorekeeper PIN | 1. On the court page, score the match to the end.<br>2. As organizer, assign the next match to the same court. | The page moves to the next match by itself. It starts at 0-0 with the new names. The finished score does not change. |
 
@@ -141,7 +141,7 @@ This area covers opening a match, scoring it point by point, typing a final scor
 | SCORE-58 | P1 | scorekeeper PIN | 1. In the middle of a game, refresh the page. | The score, the games, the server and the players' places are the same as before. |
 | SCORE-59 | P1 | scorekeeper PIN | 1. Turn off the internet in the middle of a game.<br>2. Add 3 points. | The score goes up at once. You see a message that starts "Offline: points are saved on this device" and "3 points pending sync". |
 | SCORE-60 | P1 | scorekeeper PIN | 1. After the case above, press **Undo last point** once.<br>2. Turn on the internet and wait up to 30 seconds. | The pending message goes away. The score is right, with each point counted once. Another device shows the same score. |
-| SCORE-61 | P1 | scorekeeper PIN | 1. Turn off the internet and add 2 points.<br>2. Close the tab.<br>3. Turn on the internet, open the PIN link in the same browser, type the PIN and open the match. | The 2 points are still there and are sent. They are counted once. |
+| SCORE-61 | P1 | scorekeeper PIN | 1. Turn off the internet and add 2 points.<br>2. Close the tab.<br>3. Turn on the internet, open the scoring link in the same browser, type the court code and open the match. | The 2 points are still there and are sent. They are counted once. |
 | SCORE-62 | P1 | scorekeeper PIN | 1. At 20-10, turn off the internet and add the last point.<br>2. Try to confirm the game.<br>3. Turn on the internet and wait. | Offline the game cannot be confirmed. You see that a point is still syncing. When the internet is back and the point is sent, the confirm button works. |
 | SCORE-63 | P2 | scorekeeper PIN | 1. On device 1, turn off the internet and add 2 points.<br>2. On device 2, add 1 point to the same match.<br>3. Turn on the internet on device 1. | Device 1 shows the score from device 2 and says that 2 points were not applied. Both devices show the same score. |
 | SCORE-64 | P1 | scorekeeper PIN | 1. Open a match on device 1.<br>2. As organizer on device 2, finish the match with a final score.<br>3. On device 1 tap a score box. | The point is not added. Device 1 shows the finished result or a message that the match is already final. |

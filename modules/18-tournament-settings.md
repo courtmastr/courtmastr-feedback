@@ -8,21 +8,22 @@
 | Scoring | Points in a game, number of games, ranking rules | Scoring, Leaderboard |
 | Registration | If players can enter by themselves, need approval, check themselves in, or must be checked in before a match | Registrations, Check-in, Match Control |
 | Public page | Logo and sponsors | Public page |
-| Access | PINs for volunteers, and the team | Sign in as that person, or use the PIN |
+| Access | Court codes, the check-in PIN, and the team | Sign in as that person, or use the PIN |
 
 **Special things here**
 
 - One category can have its own scoring. For example, singles to 21 and doubles to 15.
 - Pool matches can have different scoring from the knockout.
 - The scoring rules **lock** before play starts, so nobody can change them in the middle.
-- A PIN is shown once. A new PIN stops the old one.
+- The check-in PIN is shown once. A new PIN stops the old one.
+- Each court has its own code for scorers. **New codes** replaces all of them.
 - At the top, **Move to …** takes the tournament to the next state.
 - The **Save changes** bar tells you which parts are not saved.
 
 **Must always be true**
 
 - A change is saved only after you press **Save changes**. On the Access tab, generating a PIN and changing the team work at once.
-- A new PIN signs out volunteers who used the old one.
+- A new PIN or new court codes sign out volunteers who used the old ones.
 
 **Edge cases we worry about**
 

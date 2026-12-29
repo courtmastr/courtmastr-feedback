@@ -40,18 +40,18 @@ A new account cannot create tournaments until a club adds it. This is expected. 
 
 ## Journey C: a new scorer
 
-Scorers on the website do not need an account. They use a PIN (a short number code) that the organizer makes for one tournament.
+Scorers on the website do not need an account. They use a court code: 8 digits that open the match on one court. "scorekeeper PIN" in the Login column means this court code.
 
 Needs: a phone where nobody is signed in, `summit-organizer`, and a `QA-` tournament with matches ready to play.
 
 | ID | Priority | Login | Steps | What should happen |
 |---|---|---|---|---|
-| JC-01 | P1 | summit-organizer | 1. Open the `QA-` tournament's Settings, then the Access tab.<br>2. In the Scorekeeper card, click Generate PIN.<br>3. Send the Direct Access Link and the PIN to the new scorer privately. | It is clear what to send, and to whom. |
-| JC-02 | P1 | scorekeeper PIN | 1. On the phone, open the link and type the PIN. | You reach the list of matches without an account and without help. |
+| JC-01 | P1 | summit-organizer | 1. Open the `QA-` tournament's Settings, then the Access tab.<br>2. Under **Volunteer Access**, switch on **Let helpers without an account score**.<br>3. Send the link (**Copy link**) and one court's code to the new scorer privately. | It is clear what to send, and to whom. |
+| JC-02 | P1 | scorekeeper PIN | 1. On the phone, open the link and type the court code. | You reach the scoring pages without an account and without help. |
 | JC-03 | P1 | scorekeeper PIN | 1. Find the match on your court and start it.<br>2. Score the whole match, point by point.<br>3. Make one mistake and undo it. | Every tap counts once. The right player wins. |
 | JC-04 | P1 | scorekeeper PIN | 1. Go on to the next match on the same court. | You can find it quickly, without asking the organizer. |
 | JC-05 | P1 | scorekeeper PIN | 1. Type the addresses of the tournament's settings, registrations and match control pages. | You cannot open them. A scorer only scores. |
-| JC-06 | P1 | summit-organizer | 1. When the scorer has finished, make a new Scorekeeper PIN.<br>2. Ask the scorer to refresh and score one more point. | The old PIN no longer works, and the scorer cannot score. |
+| JC-06 | P1 | summit-organizer | 1. When the scorer has finished, tap **New codes** and confirm.<br>2. Ask the scorer to refresh and score one more point. | The old code no longer works, and the scorer cannot score. |
 
 ## Journey D: a check-in volunteer on a busy morning
 
