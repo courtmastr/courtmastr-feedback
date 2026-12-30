@@ -87,9 +87,9 @@ If you already have a results sheet, keep it. Add the new cases as new rows and 
 Each tournament has a public page, for example
 [Summit Grand Prix 2026](https://d29e0184zifyr7.cloudfront.net/t/summit-grand-prix-2026).
 
-### Large tournaments (coming soon)
+### Large tournaments
 
-These are not on the test site yet. We will tell you when they are loaded. Until then, do not report them as missing.
+Use these to test how the site handles a big event.
 
 | Tournament | About | State | What to look at |
 |---|---|---|---|
